@@ -1,0 +1,43 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Turn sequences into a table",
+ "key": "seq-convert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "table_of_the_3_sequences": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a4d1b43801df84909",
+  "readAt": "2026-12-01T00:18:41.948Z",
+  "runEndedAt": "2026-11-29T03:37:48.600Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765ec23d98b08f1e8c8",
+    "tool": "CONVERTER_fasta_to_tabular",
+    "state": "ok",
+    "created": "2026-11-29T03:18:06.286151"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 4,
+  "replies": 1,
+  "input": 46672,
+  "cachedInput": 42462,
+  "cacheWrite": 3363,
+  "cacheWriteIs": "derived from the charge",
+  "output": 942,
+  "reasoning": 218
+ },
+ "modelCostUsd": 0.001401,
+ "files": [
+  "seq-convert.answer.md",
+  "seq-convert.events.jsonl.gz",
+  "seq-convert.prompt.txt"
+ ]
+}

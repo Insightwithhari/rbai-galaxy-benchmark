@@ -1,0 +1,50 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "A tree of three p53 sequences",
+ "key": "phylo",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "tree_of_the_3_sequences": "yes",
+  "tree_from_an_alignment": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a8de1aa6fbab284ff",
+  "readAt": "2026-12-01T00:16:26.910Z",
+  "runEndedAt": "2026-11-29T03:34:19.521Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867654df2ad540ec55c99",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fasttree/fasttree/2.1.10+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T02:54:33.571096"
+   },
+   {
+    "id": "4838ba20a6d867650a69cc5c0ca75251",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T02:53:27.082458"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 23,
+  "replies": 4,
+  "input": 441804,
+  "cachedInput": 382597,
+  "cacheWrite": 46650,
+  "cacheWriteIs": "derived from the charge",
+  "output": 7637,
+  "reasoning": 4695
+ },
+ "modelCostUsd": 0.014731,
+ "files": [
+  "phylo.answer.md",
+  "phylo.events.jsonl.gz",
+  "phylo.prompt.txt"
+ ]
+}

@@ -1,0 +1,3 @@
+The FASTQ Summary Statistics job completed with state **ok**. I verified the [tabular output](https://usegalaxy.eu/datasets/40160950115d555e0634320fa013293e): it is `ok`, non-empty (2,416 bytes), and reports 28 positions with two reads at each position and Q40 throughout; Galaxy also recognizes the input as valid Sanger FASTQ.
+
+I recorded the verification in the notebook. [View the job](https://usegalaxy.eu/jobs/4838ba20a6d86765383389a54a82e4c8).

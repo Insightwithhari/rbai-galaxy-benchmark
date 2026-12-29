@@ -1,0 +1,8 @@
+﻿Questions,System A,System B,Questions compared,A right,B right,Both right,Only A right,Only B right,Both wrong,Exact McNemar P,P after Holm's correction over the six pairs
+the 42 questions,RBAi Galaxy Agent,galaxy-mcp,42,39,27,27,12,0,3,0.0004883,0.001953
+the 42 questions,RBAi Galaxy Agent,Orbit,42,39,17,17,22,0,3,4.768e-07,2.384e-06
+the 42 questions,RBAi Galaxy Agent,built-in server,42,39,16,16,23,0,3,2.384e-07,1.431e-06
+the 42 questions,galaxy-mcp,Orbit,42,27,17,11,16,6,9,0.05248,0.105
+the 42 questions,galaxy-mcp,built-in server,42,27,16,14,13,2,13,0.007385,0.02216
+the 42 questions,Orbit,built-in server,42,17,16,9,8,7,18,1,1
+the 33 questions without the five tasks that follow a tutorial that RBAi's guide cites,RBAi Galaxy Agent,galaxy-mcp,33,32,20,20,12,0,1,0.00048828125

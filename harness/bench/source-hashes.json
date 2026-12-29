@@ -1,0 +1,1325 @@
+{
+ "measuredAt": "2026-11-29T05:42:53.746Z",
+ "by": "bench/source-hashes.mjs (galaxy-bench-final-3)",
+ "galaxy": "https://usegalaxy.eu",
+ "method": "Galaxy's own SHA-256 (hashes[]) of every ok dataset whose sources[].source_uri is an http URL, in the histories of the runs of the files below; one variant per distinct SHA-256 and size. sha256 null means Galaxy kept no SHA-256 for it.",
+ "from": [
+  "bench/runs/2026-11-28T17-06-17-744Z-final-engine/results.json",
+  "bench/runs/2026-11-28T16-54-23-845Z-final/results.json",
+  "bench/runs/2026-11-28T09-03-46-884Z-pair/results.json",
+  "bench/runs/2026-11-28T06-15-15-233Z-before/results.json"
+ ],
+ "histories": 79,
+ "historiesListed": 79,
+ "sources": [
+  {
+   "url": "https://files.rcsb.org/download/1AKI.pdb",
+   "key": "https://files.rcsb.org/download/1AKI.pdb",
+   "variants": [
+    {
+     "sha256": "c75d7a689617248cdd92dc6633531d2506fb9bef1e6e21e26c8f579ae6955abb",
+     "size": 116397,
+     "ext": "pdb",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e566d4739bce6e1fe",
+      "history": "11ac94870d0bb33af4e6f52cd5900e62",
+      "run": "md-lysozyme:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M25/gencode.vM25.annotation.gtf.gz",
+   "key": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M25/gencode.vM25.annotation.gtf.gz",
+   "variants": [
+    {
+     "sha256": "e6c9704cb5832b8a1c71431ecac9ea30057377c72cdc9a12dc5d0405ab066d5a",
+     "size": 28542432,
+     "ext": "gtf.gz",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555ee0720c8a5c1f7e19",
+      "history": "11ac94870d0bb33a59ac31c39ce8d707",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/genes/mm10.knownGene.gtf.gz",
+   "key": "https://hgdownload.soe.ucsc.edu/goldenPath/mm10/bigZips/genes/mm10.knownGene.gtf.gz",
+   "variants": [
+    {
+     "sha256": "39a4898bd569aba1b4904fbc2047a8e60b429901ffa30f5a0c2481e476bcbab6",
+     "size": 20782052,
+     "ext": "gtf.gz",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e83fb524bf667fd14",
+      "history": "11ac94870d0bb33af4310645106060e2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed",
+   "key": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed",
+   "variants": [
+    {
+     "sha256": "806422b92657d4312e98a130380cdc1ba04702c3e451c2c3d7a2259b983dd744",
+     "size": 4202,
+     "ext": "bed",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555ebcd1b7fe2df01bbc",
+      "history": "11ac94870d0bb33ae7dfea3b8fd34412",
+      "run": "repair-paused"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger",
+   "key": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger",
+   "variants": [
+    {
+     "sha256": "47b6e5d96fbc5e4b22c636f4a5c5b69d135e79ae33c12a1712bb6a81ff176295",
+     "size": 178,
+     "ext": "fastqsanger",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e1a5e6a1df4a8df5e",
+      "history": "11ac94870d0bb33ab97291216d354ada",
+      "run": "workflow-invoke"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq1.fq",
+   "key": "https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq1.fq",
+   "variants": [
+    {
+     "sha256": "ed33e237f68265ff29e054230f60ebe0ac0d029500fb64921d6fdb7bf17d5392",
+     "size": 54696,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e504abd65a9a1d3dc",
+      "history": "11ac94870d0bb33ad2784ec184cca7bb",
+      "run": "paired-collection"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq2.fq",
+   "key": "https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq2.fq",
+   "variants": [
+    {
+     "sha256": "597bfd127c4be77754c6271df10374eee8c4de65f800ccd56cb3f2086576583a",
+     "size": 54695,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555ec568bdbbbab83263",
+      "history": "11ac94870d0bb33ad2784ec184cca7bb",
+      "run": "paired-collection"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/api/records/4273218/files/countdata.tsv/content",
+   "key": "zenodo:4273218/countdata.tsv",
+   "variants": [
+    {
+     "sha256": "079854880f35bced3235ecaa7f2b0fe2d807c2317bf398af8fee43cf8686ad81",
+     "size": 1184251,
+     "ext": "tabular",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e812acb0a281f81f0",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/api/records/4273218/files/factordata_fixed.tsv/content",
+   "key": "zenodo:4273218/factordata_fixed.tsv",
+   "variants": [
+    {
+     "sha256": "a09a8ed70002f25abd606b714d6c2d3ffeb1d91b8c5c78e4b83836bc4bba7589",
+     "size": 290,
+     "ext": "tabular",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e66256cef72054ca4",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2",
+   "key": "zenodo:10669812/DRR187559_1.fastqsanger.bz2",
+   "variants": [
+    {
+     "sha256": "35d1085c046936fa768ab2857d8097d51a32f3bd762d66de9e6687f8151190c1",
+     "size": 63182720,
+     "ext": "fastqsanger.bz2",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e178f487d37a92c81",
+      "history": "11ac94870d0bb33a383286e43edd10ad",
+      "run": "assembly-mrsa:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2",
+   "key": "zenodo:10669812/DRR187559_2.fastqsanger.bz2",
+   "variants": [
+    {
+     "sha256": "5915e71e687cf8596d921a1eaac330d352332e6d372181af1edf3ab59c3ebcab",
+     "size": 65522025,
+     "ext": "fastqsanger.bz2",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555eec66432f5f4af844",
+      "history": "11ac94870d0bb33a383286e43edd10ad",
+      "run": "assembly-mrsa:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/G1E_input_R1_downsampled_SRR507859.fastqsanger",
+   "key": "zenodo:197100/G1E_input_R1_downsampled_SRR507859.fastqsanger",
+   "variants": [
+    {
+     "sha256": "671f079e4c46693143cca23cf2d1fb1773db3a5867a23262abfdd75bbdf1b3df",
+     "size": 36289032,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e7e763558fdd5ab1b",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/G1E_input_R2_downsampled_SRR507860.fastqsanger",
+   "key": "zenodo:197100/G1E_input_R2_downsampled_SRR507860.fastqsanger",
+   "variants": [
+    {
+     "sha256": "62da9697a2774de78ee7fa7aae04284ff38819fd038975a873b170fb6bb6cad5",
+     "size": 433783597,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555ec6856f2f934f6f11",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/G1E_Tal1_R1_downsampled_SRR492444.fastqsanger",
+   "key": "zenodo:197100/G1E_Tal1_R1_downsampled_SRR492444.fastqsanger",
+   "variants": [
+    {
+     "sha256": "0ccc3a55de61afdfe782efba06ea16d8828b6396f16d9dbbbcc2ba2ed9673fa5",
+     "size": 32770960,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555ef46c4ae5c353a0e3",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/G1E_Tal1_R2_downsampled_SRR492445.fastqsanger",
+   "key": "zenodo:197100/G1E_Tal1_R2_downsampled_SRR492445.fastqsanger",
+   "variants": [
+    {
+     "sha256": "870c30f66902e879e1812214a97db2215ae99623916e4734b5b28c2f8ec1fd8a",
+     "size": 63564023,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e8dee8b5662b0767f",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/Megakaryocyte_input_R1_downsampled_SRR492453.fastqsanger",
+   "key": "zenodo:197100/Megakaryocyte_input_R1_downsampled_SRR492453.fastqsanger",
+   "variants": [
+    {
+     "sha256": "523b401b2a40f1d5fcb1334102db8f2a5da9ac4e6ebb1bc3b723e2fa7f9c9031",
+     "size": 59176257,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e158eaf42f0f7cd95",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/Megakaryocyte_input_R2_downsampled_SRR492454.fastqsanger",
+   "key": "zenodo:197100/Megakaryocyte_input_R2_downsampled_SRR492454.fastqsanger",
+   "variants": [
+    {
+     "sha256": "1c678667ee874477bf4cb30d2d2596e0fe3ce107169f12c0c8ecd4b88e218826",
+     "size": 411138817,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555ef711c71a4c2d5cc7",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/Megakaryocyte_Tal1_R1_downsampled_SRR549006.fastqsanger",
+   "key": "zenodo:197100/Megakaryocyte_Tal1_R1_downsampled_SRR549006.fastqsanger",
+   "variants": [
+    {
+     "sha256": "2564838893da3ff0f29775bb33367af34676b09520369c34ea1a087bc9475446",
+     "size": 350684673,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555ecc41f6ce664b1eb1",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/197100/files/Megakaryocytes_Tal1_R2_downsampled_SRR549007.fastqsanger",
+   "key": "zenodo:197100/Megakaryocytes_Tal1_R2_downsampled_SRR549007.fastqsanger",
+   "variants": [
+    {
+     "sha256": "9a95b17f64a220adab7593d59fbe6e6cc914ea04ddddedeec0ce0db1f27dfc65",
+     "size": 371049585,
+     "ext": "fastqsanger",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e340a038f741e252c",
+      "history": "11ac94870d0bb33a4a19106330578938",
+      "run": "chipseq-tal1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552444.fastq.gz",
+   "key": "zenodo:4249555/SRR1552444.fastq.gz",
+   "variants": [
+    {
+     "sha256": "1248bdc585f76f6a488ca312ca253df351ab2da6cd368ff3baa376b8548edee0",
+     "size": 86918,
+     "ext": "fastqsanger.gz",
+     "datasets": 6,
+     "example": {
+      "dataset": "40160950115d555ef607545b4263e0f4",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552445.fastq.gz",
+   "key": "zenodo:4249555/SRR1552445.fastq.gz",
+   "variants": [
+    {
+     "sha256": "3ca3b08f49499b4f45131e7d190caec5ab04af2115d07dbb18abebd56fce75d5",
+     "size": 87786,
+     "ext": "fastqsanger.gz",
+     "datasets": 7,
+     "example": {
+      "dataset": "40160950115d555e35c5c19d32c19656",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552446.fastq.gz",
+   "key": "zenodo:4249555/SRR1552446.fastq.gz",
+   "variants": [
+    {
+     "sha256": "678eca3a6530ea2389d98ca6b51145b28739f2454a8203bb46273b32c732fbec",
+     "size": 86535,
+     "ext": "fastqsanger.gz",
+     "datasets": 7,
+     "example": {
+      "dataset": "40160950115d555ec38a75e2fc8f1bc9",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552447.fastq.gz",
+   "key": "zenodo:4249555/SRR1552447.fastq.gz",
+   "variants": [
+    {
+     "sha256": "e73832d445f9afa0d28aee87c5764ac8a42290cd6ef74eac76706f83a19bf94e",
+     "size": 86887,
+     "ext": "fastqsanger.gz",
+     "datasets": 8,
+     "example": {
+      "dataset": "40160950115d555ea263dfdaa9157c84",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552448.fastq.gz",
+   "key": "zenodo:4249555/SRR1552448.fastq.gz",
+   "variants": [
+    {
+     "sha256": "27346546626e381fc82d8a9885f299f2dbfe2df4eb714564542d70a2944a70fb",
+     "size": 83836,
+     "ext": "fastqsanger.gz",
+     "datasets": 7,
+     "example": {
+      "dataset": "40160950115d555eb1caa9f36b65d603",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552449.fastq.gz",
+   "key": "zenodo:4249555/SRR1552449.fastq.gz",
+   "variants": [
+    {
+     "sha256": "5abcdb0209a7f347693f6ad8a51e953f1c648b00f18c1ca6c733ed4fe6e47aab",
+     "size": 84385,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555ea84f894cfa82cf47",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552450.fastq.gz",
+   "key": "zenodo:4249555/SRR1552450.fastq.gz",
+   "variants": [
+    {
+     "sha256": "df5db3c0d4965516c163d265ba8db7d465371534f98f6186c86b5e55bcb9efa9",
+     "size": 86976,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555ef018a900d6a393c3",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552451.fastq.gz",
+   "key": "zenodo:4249555/SRR1552451.fastq.gz",
+   "variants": [
+    {
+     "sha256": "43035d55daaec738509807c1213bd4f46e423cc6f999588efbcffc380244e3c1",
+     "size": 87749,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555ebcf362e7dd3b75a5",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552452.fastq.gz",
+   "key": "zenodo:4249555/SRR1552452.fastq.gz",
+   "variants": [
+    {
+     "sha256": "1e80afcf490e35996355248d4b5e29f27e18bebf689d6a906e992718534f3443",
+     "size": 87522,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555e8bc8c278c0b13e5c",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552453.fastq.gz",
+   "key": "zenodo:4249555/SRR1552453.fastq.gz",
+   "variants": [
+    {
+     "sha256": "6a87cc02cf42b7f3e2f482f50964752a9e0b97e82cc2f74b437caeb2685edec5",
+     "size": 86431,
+     "ext": "fastqsanger.gz",
+     "datasets": 7,
+     "example": {
+      "dataset": "40160950115d555ec99e171cf0be2527",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552454.fastq.gz",
+   "key": "zenodo:4249555/SRR1552454.fastq.gz",
+   "variants": [
+    {
+     "sha256": "e2c893679612510bf21be7d5cea50544d3feb070b2849c10f2a730d81348527c",
+     "size": 88173,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555e115fdbe4e70891c6",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4249555/files/SRR1552455.fastq.gz",
+   "key": "zenodo:4249555/SRR1552455.fastq.gz",
+   "variants": [
+    {
+     "sha256": "f192d80a0386f52d2e6d1ccfe86929c1469a39d002077411fb686c6c6afaf5de",
+     "size": 87406,
+     "ext": "fastqsanger.gz",
+     "datasets": 9,
+     "example": {
+      "dataset": "40160950115d555e94fd01d5ce507bce",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4273218/files/countdata.tsv",
+   "key": "zenodo:4273218/countdata.tsv",
+   "variants": [
+    {
+     "sha256": "079854880f35bced3235ecaa7f2b0fe2d807c2317bf398af8fee43cf8686ad81",
+     "size": 1184251,
+     "ext": "tabular",
+     "datasets": 5,
+     "example": {
+      "dataset": "40160950115d555ed4fa7c0189805a02",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/4273218/files/factordata_fixed.tsv",
+   "key": "zenodo:4273218/factordata_fixed.tsv",
+   "variants": [
+    {
+     "sha256": "a09a8ed70002f25abd606b714d6c2d3ffeb1d91b8c5c78e4b83836bc4bba7589",
+     "size": 290,
+     "ext": "tabular",
+     "datasets": 5,
+     "example": {
+      "dataset": "40160950115d555e7630a36ca9bf8103",
+      "history": "11ac94870d0bb33aa52b255fca2eea44",
+      "run": "rnaseq-mouse-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/582600/files/mutant_R1.fastq",
+   "key": "zenodo:582600/mutant_R1.fastq",
+   "variants": [
+    {
+     "sha256": "d9cb8160db0120d55050d54e1736cd5f6fdbbae805e4b7272d4105947cf3030a",
+     "size": 4137809,
+     "ext": "fastqsanger",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555e71d19d76143b3710",
+      "history": "11ac94870d0bb33ab7136bd887a047cd",
+      "run": "variants-staph:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/582600/files/mutant_R2.fastq",
+   "key": "zenodo:582600/mutant_R2.fastq",
+   "variants": [
+    {
+     "sha256": "5af506f62a9ef895bb859cae8e3ee1a37aa44188f4ce3ead8edc017ad4c741d0",
+     "size": 4137809,
+     "ext": "fastqsanger",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555eec24461b2a2296fc",
+      "history": "11ac94870d0bb33ab7136bd887a047cd",
+      "run": "variants-staph:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/582600/files/wildtype.fna",
+   "key": "zenodo:582600/wildtype.fna",
+   "variants": [
+    {
+     "sha256": "b7338269008d0340efcf79c51c79265b5b9b85e93e56f89601047ad03ed7017e",
+     "size": 200694,
+     "ext": "fasta",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e03e7f833e087f3c1",
+      "history": "11ac94870d0bb33aaed370990920fcde",
+      "run": "variants-staph:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/582600/files/wildtype.gbk",
+   "key": "zenodo:582600/wildtype.gbk",
+   "variants": [
+    {
+     "sha256": "c378ab6fafa6baa214558263f3f0f4e40eb44a5e69d171c402c136ad0a852b7a",
+     "size": 399730,
+     "ext": "genbank",
+     "datasets": 5,
+     "example": {
+      "dataset": "40160950115d555e82a12bb58fa1976d",
+      "history": "11ac94870d0bb33ab7136bd887a047cd",
+      "run": "variants-staph:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/582600/files/wildtype.gff",
+   "key": "zenodo:582600/wildtype.gff",
+   "variants": [
+    {
+     "sha256": "f92c54262bddeb74bf29e8e8f36ea342cd5206ad76466bd25521a72512eb2710",
+     "size": 238287,
+     "ext": "gff",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555ebb600c4224f96452",
+      "history": "11ac94870d0bb33aaed370990920fcde",
+      "run": "variants-staph:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz",
+   "key": "zenodo:6457007/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz",
+   "variants": [
+    {
+     "sha256": "39ece52be3d17f7e8d8ba147fe1a0502767f75f1765b5387ced9ad3199255a63",
+     "size": 6175601,
+     "ext": "gtf",
+     "datasets": 2,
+     "example": {
+      "dataset": "40160950115d555e6618a1e1b58d06e5",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461176_untreat_single_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "fd204ddbfb5877a3dba127381b1eef090f9b7109f371322e0765b84a362610b0",
+     "size": 362105,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555e45bd21e85bc14287",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461177_1.fastqsanger",
+   "key": "zenodo:6457007/GSM461177_1.fastqsanger",
+   "variants": [
+    {
+     "sha256": "a9351f24a9ab5975100139e3be4bd67c23ba5515299805e1f8fdb9674cf90f4d",
+     "size": 1428570002,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e94373dda036fd8f5",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461177_2.fastqsanger",
+   "key": "zenodo:6457007/GSM461177_2.fastqsanger",
+   "variants": [
+    {
+     "sha256": "98572cea5eff6f310a239daedf8e11a82dc46ae09368c9946e84a83f3e8c1fc5",
+     "size": 1428570002,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e33eada69b99a1f75",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461177_untreat_paired_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "fe36a4f97673ce3155aba8c6ef4ff0d316d02782466eacfeac53d199d9d31f4d",
+     "size": 356806,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555e00ba8dfa9009cf8a",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461178_untreat_paired_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "17f7d52f9a5e2107e920235ab574ffe0fd2e0d2a0a0d919f532184fcbe5cafc5",
+     "size": 356879,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555ed83501aca4f16ae4",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461179_treat_single_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "3671438e1755026c0415bd15f2c823c24b4cb1f00cb61548710c972afbd544fa",
+     "size": 362184,
+     "ext": "tabular",
+     "datasets": 12,
+     "example": {
+      "dataset": "40160950115d555e520a92c3257a194b",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461180_1.fastqsanger",
+   "key": "zenodo:6457007/GSM461180_1.fastqsanger",
+   "variants": [
+    {
+     "sha256": "b0c2739e124464242224fe46d786f588c3a9ad97cfa3fb3d89e2539290367726",
+     "size": 1662764586,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555eb8334cf223711383",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461180_2.fastqsanger",
+   "key": "zenodo:6457007/GSM461180_2.fastqsanger",
+   "variants": [
+    {
+     "sha256": "e2dcea49859e6253002437fcd47d1343d560afa98bf92c53f9e701ce4d92caeb",
+     "size": 1662764586,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e2e4ff3d014863483",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461180_treat_paired_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "f3f76d603611f63feaf02a9ded2fb85ee39aa3eefe13d7c89aa92095923de87f",
+     "size": 356963,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555eca4015323828881c",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461181_treat_paired_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "93f2cadd940a0df97c4e9f44ed6220887a4e33ad14187b4516ec2c8b9cdfb4bb",
+     "size": 357635,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555e8d19fe984728ad3f",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts",
+   "key": "zenodo:6457007/GSM461182_untreat_single_featureCounts.counts",
+   "variants": [
+    {
+     "sha256": "a9b56e602be449a76d718bcc4ecc4bd05447cec68f7287dd4b374a6349bb8719",
+     "size": 359379,
+     "ext": "tabular",
+     "datasets": 11,
+     "example": {
+      "dataset": "40160950115d555eb7b5439f842035c6",
+      "history": "11ac94870d0bb33ab64122b12e7997ea",
+      "run": "rnaseq-pasilla-fastq:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6823059/files/chip_seq_peaks.bed",
+   "key": "zenodo:6823059/chip_seq_peaks.bed",
+   "variants": [
+    {
+     "sha256": "0b7807695454825cd69ffec5211322b33263d06b3f6ae9aea6b2e48525c80c1f",
+     "size": 16385602,
+     "ext": "bed",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e23e26ea52190dec5",
+      "history": "11ac94870d0bb33a8e5eb3d95319fe00",
+      "run": "cutrun-gata1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6823059/files/Rep1_R1.fastq",
+   "key": "zenodo:6823059/Rep1_R1.fastq",
+   "variants": [
+    {
+     "sha256": "29998e6fd54afdc7f2aee52f8c202c4ea336aaf75624552a905ff1eb96e4625c",
+     "size": 38489298,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e00f4893e854547e2",
+      "history": "11ac94870d0bb33a8e5eb3d95319fe00",
+      "run": "cutrun-gata1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6823059/files/Rep1_R2.fastq",
+   "key": "zenodo:6823059/Rep1_R2.fastq",
+   "variants": [
+    {
+     "sha256": "3f393f5e04fe49fe69853a9962ca5eb06424f3f7a6400de00c5fa9de70d9211a",
+     "size": 38489298,
+     "ext": "fastqsanger",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555ee0e6ff96a26e72a6",
+      "history": "11ac94870d0bb33a8e5eb3d95319fe00",
+      "run": "cutrun-gata1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6823059/files/Rep2_R1.fastq",
+   "key": "zenodo:6823059/Rep2_R1.fastq",
+   "variants": [
+    {
+     "sha256": "e69160900a77c0942c72f0782b70b1f7813a2ef98426387b1d780b2246b614a2",
+     "size": 38410550,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e08e0be9a5a98479f",
+      "history": "11ac94870d0bb33a8e5eb3d95319fe00",
+      "run": "cutrun-gata1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/6823059/files/Rep2_R2.fastq",
+   "key": "zenodo:6823059/Rep2_R2.fastq",
+   "variants": [
+    {
+     "sha256": "3fe0a38465332acee99da0e3c89f98959a66c9208e433682b3d793965c1ae79c",
+     "size": 38410550,
+     "ext": "fastqsanger",
+     "datasets": 4,
+     "example": {
+      "dataset": "40160950115d555e7782a73641fe5e3e",
+      "history": "11ac94870d0bb33a8e5eb3d95319fe00",
+      "run": "cutrun-gata1:expert"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq",
+   "key": "zenodo:7093173/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq",
+   "variants": [
+    {
+     "sha256": "0e1d1adcefc3fb67bc1d53f86d91982cb21e788748a9bf513e0cc1c6ece7628c",
+     "size": 1870023,
+     "ext": "fastqsanger",
+     "datasets": 7,
+     "example": {
+      "dataset": "40160950115d555e7bb646a6f4f05091",
+      "history": "11ac94870d0bb33ab2e06cd2085fa510",
+      "run": "metagenome-beer:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552444.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552444.fastq.gz",
+   "variants": [
+    {
+     "sha256": "1248bdc585f76f6a488ca312ca253df351ab2da6cd368ff3baa376b8548edee0",
+     "size": 86918,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e68b5e5a13afff0f5",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552445.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552445.fastq.gz",
+   "variants": [
+    {
+     "sha256": "3ca3b08f49499b4f45131e7d190caec5ab04af2115d07dbb18abebd56fce75d5",
+     "size": 87786,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555ee0d2d85beaf4b521",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552446.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552446.fastq.gz",
+   "variants": [
+    {
+     "sha256": "678eca3a6530ea2389d98ca6b51145b28739f2454a8203bb46273b32c732fbec",
+     "size": 86535,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555eee1072e45cd8570d",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552447.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552447.fastq.gz",
+   "variants": [
+    {
+     "sha256": "e73832d445f9afa0d28aee87c5764ac8a42290cd6ef74eac76706f83a19bf94e",
+     "size": 86887,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e1e2133774894b5a0",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552448.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552448.fastq.gz",
+   "variants": [
+    {
+     "sha256": "27346546626e381fc82d8a9885f299f2dbfe2df4eb714564542d70a2944a70fb",
+     "size": 83836,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e57a27cb2ed6a3101",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4249555/files/SRR1552453.fastq.gz?download=1",
+   "key": "zenodo:4249555/SRR1552453.fastq.gz",
+   "variants": [
+    {
+     "sha256": "6a87cc02cf42b7f3e2f482f50964752a9e0b97e82cc2f74b437caeb2685edec5",
+     "size": 86431,
+     "ext": "fastqsanger.gz",
+     "datasets": 3,
+     "example": {
+      "dataset": "40160950115d555e20905715b38be48c",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4273218/files/countdata.tsv",
+   "key": "zenodo:4273218/countdata.tsv",
+   "variants": [
+    {
+     "sha256": "079854880f35bced3235ecaa7f2b0fe2d807c2317bf398af8fee43cf8686ad81",
+     "size": 1184251,
+     "ext": "tabular",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e48a429c73266c1e2",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4273218/files/factordata_fixed.tsv",
+   "key": "zenodo:4273218/factordata_fixed.tsv",
+   "variants": [
+    {
+     "sha256": "a09a8ed70002f25abd606b714d6c2d3ffeb1d91b8c5c78e4b83836bc4bba7589",
+     "size": 290,
+     "ext": "tabular",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e00fcff879950fda9",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/4273218/files/factordata_fixed.tsv?download=1",
+   "key": "zenodo:4273218/factordata_fixed.tsv",
+   "variants": [
+    {
+     "sha256": "a09a8ed70002f25abd606b714d6c2d3ffeb1d91b8c5c78e4b83836bc4bba7589",
+     "size": 290,
+     "ext": "tabular",
+     "datasets": 1,
+     "example": {
+      "dataset": "40160950115d555e222fe2c97a134c7d",
+      "history": "11ac94870d0bb33a3f7ef844a3eed9d2",
+      "run": "rnaseq-mouse-fastq:novice"
+     }
+    }
+   ]
+  }
+ ],
+ "promptUrlsNotCovered": [
+  {
+   "url": "https://zenodo.org/records/1/files/rbai-missing-sample.fastqsanger",
+   "key": "zenodo:1/rbai-missing-sample.fastqsanger",
+   "prompts": [
+    "2026-11-29T02-47-30-251Z-final-galaxymcp/data-unavailable.prompt.txt"
+   ]
+  },
+  {
+   "url": "https://zenodo.org/records/1/files/rbai-missing-regions.bed",
+   "key": "zenodo:1/rbai-missing-regions.bed",
+   "prompts": [
+    "2026-11-29T02-47-30-251Z-final-galaxymcp/heal-after-turn.prompt.txt"
+   ]
+  }
+ ],
+ "withoutUrl": {
+  "note": "The ok datasets of these histories that Galaxy recorded no URL for. sameBytesAsASource lists those whose SHA-256 equals a source's, which are the only datasets of these histories the content proof can give a URL; noHashButASourceSize lists those Galaxy kept no SHA-256 for that have a source's size.",
+  "datasets": 1725,
+  "sameBytesAsASource": [
+   {
+    "dataset": "40160950115d555ecc6aa9f22c938b33",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 362184,
+    "sha256": "3671438e1755026c0415bd15f2c823c24b4cb1f00cb61548710c972afbd544fa",
+    "url": "https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e553631fc261579df",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 356963,
+    "sha256": "f3f76d603611f63feaf02a9ded2fb85ee39aa3eefe13d7c89aa92095923de87f",
+    "url": "https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555edd5768fb6f1ca8c0",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 359379,
+    "sha256": "a9b56e602be449a76d718bcc4ecc4bd05447cec68f7287dd4b374a6349bb8719",
+    "url": "https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e916afe12b611ed72",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 356806,
+    "sha256": "fe36a4f97673ce3155aba8c6ef4ff0d316d02782466eacfeac53d199d9d31f4d",
+    "url": "https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e1600133054e8f671",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 362105,
+    "sha256": "fd204ddbfb5877a3dba127381b1eef090f9b7109f371322e0765b84a362610b0",
+    "url": "https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e24a84e82ab89bca7",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 356879,
+    "sha256": "17f7d52f9a5e2107e920235ab574ffe0fd2e0d2a0a0d919f532184fcbe5cafc5",
+    "url": "https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555eb886f1585205c62e",
+    "history": "11ac94870d0bb33abd961208a401f34a",
+    "run": "deseq2-pasilla:expert",
+    "size": 357635,
+    "sha256": "93f2cadd940a0df97c4e9f44ed6220887a4e33ad14187b4516ec2c8b9cdfb4bb",
+    "url": "https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555ef92c83782f332701",
+    "history": "11ac94870d0bb33a20fbdb4a424e6f75",
+    "run": "repair-paused",
+    "size": 4202,
+    "sha256": "806422b92657d4312e98a130380cdc1ba04702c3e451c2c3d7a2259b983dd744",
+    "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed"
+   },
+   {
+    "dataset": "40160950115d555eb7c650ce3c44b639",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 362184,
+    "sha256": "3671438e1755026c0415bd15f2c823c24b4cb1f00cb61548710c972afbd544fa",
+    "url": "https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e76ebc0c54ea9cc6d",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 359379,
+    "sha256": "a9b56e602be449a76d718bcc4ecc4bd05447cec68f7287dd4b374a6349bb8719",
+    "url": "https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555edaf63b911e772eae",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 357635,
+    "sha256": "93f2cadd940a0df97c4e9f44ed6220887a4e33ad14187b4516ec2c8b9cdfb4bb",
+    "url": "https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e503584b07c0d21cb",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 356879,
+    "sha256": "17f7d52f9a5e2107e920235ab574ffe0fd2e0d2a0a0d919f532184fcbe5cafc5",
+    "url": "https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555e00dd536310142130",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 362105,
+    "sha256": "fd204ddbfb5877a3dba127381b1eef090f9b7109f371322e0765b84a362610b0",
+    "url": "https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555ec7866700e3abce83",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 356963,
+    "sha256": "f3f76d603611f63feaf02a9ded2fb85ee39aa3eefe13d7c89aa92095923de87f",
+    "url": "https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555eeb2b2fe5f0201a5b",
+    "history": "11ac94870d0bb33ae11710272215b4da",
+    "run": "deseq2-pasilla:novice",
+    "size": 356806,
+    "sha256": "fe36a4f97673ce3155aba8c6ef4ff0d316d02782466eacfeac53d199d9d31f4d",
+    "url": "https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts"
+   },
+   {
+    "dataset": "40160950115d555ef1aa348bed31458a",
+    "history": "11ac94870d0bb33aad40f6b0a960fde8",
+    "run": "upload-dbkey",
+    "size": 4202,
+    "sha256": "806422b92657d4312e98a130380cdc1ba04702c3e451c2c3d7a2259b983dd744",
+    "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed"
+   },
+   {
+    "dataset": "40160950115d555e70ffa070e13c5323",
+    "history": "11ac94870d0bb33a5b04f5ec9d535ffa",
+    "run": "paired-collection",
+    "size": 0,
+    "sha256": "47b6e5d96fbc5e4b22c636f4a5c5b69d135e79ae33c12a1712bb6a81ff176295",
+    "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger"
+   },
+   {
+    "dataset": "40160950115d555e853d345654a7678b",
+    "history": "11ac94870d0bb33a5b04f5ec9d535ffa",
+    "run": "paired-collection",
+    "size": 0,
+    "sha256": "47b6e5d96fbc5e4b22c636f4a5c5b69d135e79ae33c12a1712bb6a81ff176295",
+    "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger"
+   },
+   {
+    "dataset": "40160950115d555eef95098ebd63fe19",
+    "history": "11ac94870d0bb33a203b379ddc72fae7",
+    "run": "workflow-invoke",
+    "size": 178,
+    "sha256": "47b6e5d96fbc5e4b22c636f4a5c5b69d135e79ae33c12a1712bb6a81ff176295",
+    "url": "https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger"
+   }
+  ],
+  "noHashButASourceSize": [
+   {
+    "dataset": "40160950115d555e96526d505239f110",
+    "history": "11ac94870d0bb33ab7136bd887a047cd",
+    "run": "variants-staph:expert",
+    "size": 200694,
+    "sha256": null
+   },
+   {
+    "dataset": "40160950115d555eada30e879543efa7",
+    "history": "11ac94870d0bb33ae7dfea3b8fd34412",
+    "run": "repair-paused",
+    "size": 4202,
+    "sha256": null
+   },
+   {
+    "dataset": "40160950115d555e71e380eed5ecb499",
+    "history": "11ac94870d0bb33a20fbdb4a424e6f75",
+    "run": "repair-paused",
+    "size": 4202,
+    "sha256": null
+   },
+   {
+    "dataset": "40160950115d555ed6647bd6af5e4596",
+    "history": "11ac94870d0bb33a20fbdb4a424e6f75",
+    "run": "repair-paused",
+    "size": 4202,
+    "sha256": null
+   }
+  ]
+ }
+}

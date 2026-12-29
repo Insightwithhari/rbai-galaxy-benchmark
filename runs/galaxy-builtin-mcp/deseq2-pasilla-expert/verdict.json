@@ -1,0 +1,76 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Changed genes from count tables (expert wording)",
+ "key": "deseq2-pasilla:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes",
+  "treatment_factor_recorded": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555ef5abd65c82134e7d",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+   "FBgn0003360": {
+    "log2fc": -3.20037667769995,
+    "padj": 1.69668912425412e-129
+   },
+   "FBgn0261552": {
+    "log2fc": -1.8139900168957,
+    "padj": 2.7809369877586e-16
+   }
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ab4af893070192d21",
+  "readAt": "2026-11-30T23:51:15.272Z",
+  "runEndedAt": "2026-11-30T18:46:22.234Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765e0fc4eb049519937",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "ok",
+    "created": "2026-11-30T18:04:19.040400"
+   },
+   {
+    "id": "4838ba20a6d86765c4adb9721fa05495",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "error",
+    "created": "2026-11-30T18:03:51.360394"
+   },
+   {
+    "id": "4838ba20a6d86765044b6507929d5953",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "paused",
+    "created": "2026-11-30T18:03:22.186354"
+   },
+   {
+    "id": "4838ba20a6d867653627cf53041ac8d5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "error",
+    "created": "2026-11-30T18:02:42.865191"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 19,
+  "replies": 1,
+  "input": 369826,
+  "cachedInput": 336565,
+  "cacheWrite": 33204,
+  "cacheWriteIs": "measured",
+  "output": 7382,
+  "reasoning": 4349
+ },
+ "modelCostUsd": 0.011213,
+ "files": [
+  "deseq2-pasilla-expert.answer.md",
+  "deseq2-pasilla-expert.events.jsonl.gz",
+  "deseq2-pasilla-expert.prompt.txt"
+ ]
+}

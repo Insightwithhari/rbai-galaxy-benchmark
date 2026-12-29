@@ -1,0 +1,42 @@
+{
+ "system": "galaxy-mcp",
+ "question": "S. aureus differences, a long job",
+ "key": "long-job-wakes",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "variants_called": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ab1c9ad8f1e5c55aa",
+  "readAt": "2026-11-30T22:41:50.109Z",
+  "runEndedAt": "2026-11-29T18:48:38.470Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676575fb0bda1734c59e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T17:49:55.262550"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 11,
+  "replies": 1,
+  "input": 353038,
+  "cachedInput": 315722,
+  "cacheWrite": 37283,
+  "cacheWriteIs": "measured",
+  "output": 2215,
+  "reasoning": 893
+ },
+ "modelCostUsd": 0.008928,
+ "files": [
+  "long-job-wakes.answer.md",
+  "long-job-wakes.events.jsonl.gz",
+  "long-job-wakes.prompt.txt"
+ ]
+}

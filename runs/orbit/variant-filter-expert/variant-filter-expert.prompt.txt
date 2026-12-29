@@ -1,0 +1,1 @@
+In my Galaxy history "rbai-bench variant-filter 1796060595917", run bcftools filter on variants.vcf with the include expression QUAL>=30 and uncompressed VCF output.

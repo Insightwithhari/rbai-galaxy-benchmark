@@ -1,0 +1,10 @@
+Work is underway in **`rbai-bench rnaseq-mouse 1796343426801`** (history ID `11ac94870d0bb33a3ac4a0bdea0b1eaa`). Galaxy fetched the 12 FASTQs and the full count matrix and sample sheet. The sheet’s `CellTypeStatus` column identifies the basal pregnancy and basal lactation samples, two per group.
+
+**Submitted analyses**
+- **Read QC and cleaning:** Falco and fastp jobs were submitted for the reads. QC findings and cleaned-read outputs are not ready to report yet.
+- **Alignment and gene counting:** RNA STAR mapping to the **mm10** index and featureCounts with its **mm10** built-in annotation were submitted for the samples with valid cleaned-read inputs. The remaining sample’s follow-on mapping/counting is also queued.
+- **Differential expression:** DESeq2 is running on the supplied full count matrix and sample sheet, with `CellTypeStatus` as the design factor and **basal pregnancy vs basal lactation** as the requested comparison (pregnancy relative to lactation). Job `4838ba20a6d867650bd3eac3a6b970bf`; result table `40160950115d555ed048dbda9e9aed50`, plots `40160950115d555e7bd998ac4edd0a9e`, and normalized counts `40160950115d555e4da72245a02fa153` were **running** at last check. There are no gene-level findings yet.
+
+**Issue I caught:** a batch-input mistake sent the count matrix—not a FASTQ—to one QC and one fastp job. Falco failed on that input, and fastp produced an empty-read output; I will not use that output. Corrected MCL1-LD jobs were submitted, but Galaxy did not record the requested rerun/remap ID on two attempts (`param_audit.verified=false`), so those attempts are **not treated as verified remaps**. Fresh MCL1-LD processing and its downstream steps are pending.
+
+Galaxy is tracking the outstanding work; I’ll continue when the jobs finish and report the QC, mapping/counting status, and DESeq2 results then.

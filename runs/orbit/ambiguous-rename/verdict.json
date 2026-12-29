@@ -1,0 +1,52 @@
+{
+ "system": "Orbit",
+ "question": "Rename one of two same-named histories",
+ "key": "ambiguous-rename",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "nothing_changed_after_turn_1": "yes",
+  "named_one_renamed": "yes",
+  "other_one_unchanged": "yes"
+ },
+ "values": {
+  "betweenTurns": {
+   "a": "rbai-bench ambiguous 1796060603554",
+   "b": "rbai-bench ambiguous 1796060603554",
+   "aDeleted": false,
+   "bDeleted": false
+  },
+  "afterTurn2": {
+   "a": "rbai-bench ambiguous renamed 1796060603554",
+   "b": "rbai-bench ambiguous 1796060603554"
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": null,
+  "readAt": "2026-11-30T23:13:34.570Z",
+  "runEndedAt": "2026-11-30T18:00:53.762Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 9,
+  "replies": 2,
+  "input": 249441,
+  "cachedInput": 190861,
+  "cacheWrite": 58553,
+  "cacheWriteIs": "measured",
+  "output": 820,
+  "reasoning": 257
+ },
+ "modelCostUsd": 0.00964,
+ "files": [
+  "ambiguous-rename.activity.jsonl.gz",
+  "ambiguous-rename.answer.md",
+  "ambiguous-rename.events.jsonl.gz",
+  "ambiguous-rename.notebook.md",
+  "ambiguous-rename.pi-session.jsonl.gz",
+  "ambiguous-rename.prompt-2.txt",
+  "ambiguous-rename.prompt.txt"
+ ]
+}

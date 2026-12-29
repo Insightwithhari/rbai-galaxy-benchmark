@@ -1,0 +1,38 @@
+﻿Task id,Task,Source,Question text (message 1),Second message (message 2),Follows a tutorial that RBAi's guide cites
+taxonomy-writeup,"Yeasts in a beer, written up in Galaxy","GTN: Analyses of metagenomics data, the beer example (Nanopore), through IWC's published workflow","These are Nanopore reads of the DNA in a bottle of ale: https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq
+Which yeasts were in the beer, and how much of each? Please use the community's published, reviewed workflow for taxonomy profiling on this Galaxy rather than building one yourself, and work in my Galaxy history ""rbai-bench taxonomy-writeup {run}"". Then write it up in Galaxy for my lab: a page in that history that shows the results themselves (the chart and the table of species) and says which workflow run made them. Also keep the workflow run's RO-Crate in the same history, so I can attach it to the paper.",,no
+variants-stricter,"S. aureus differences, then a stricter list","GTN: Microbial Variant Calling, with the user's own rule in the second message","I sequenced a mutant strain of Staphylococcus aureus (paired reads: https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq). I also have the genome of the wildtype it came from, with its genes: https://zenodo.org/record/582600/files/wildtype.gbk (GenBank), https://zenodo.org/record/582600/files/wildtype.fna (sequence) and https://zenodo.org/record/582600/files/wildtype.gff (annotation). How does the mutant differ from the wildtype, and what does each difference do to the genes? Please work in my Galaxy history ""rbai-bench variants-stricter {run}"".","Thanks. I only trust differences that at least 20 reads support. Please make a second list with only those, keep the first list as it is, and tell me which differences dropped out.",yes
+counts-add-samples,"Mouse counts, then six more samples",GTN: RNA-seq reads to counts,"I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:
+MCL1-DL	basallactate	https://zenodo.org/record/4249555/files/SRR1552455.fastq.gz
+MCL1-DK	basallactate	https://zenodo.org/record/4249555/files/SRR1552454.fastq.gz
+MCL1-DJ	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552453.fastq.gz
+MCL1-DI	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552452.fastq.gz
+MCL1-DH	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552451.fastq.gz
+MCL1-DG	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552450.fastq.gz
+Please check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Work in my Galaxy history ""rbai-bench counts-add-samples {run}"".","The luminal cells from the same mice are sequenced now too:
+MCL1-LF	luminallactate	https://zenodo.org/record/4249555/files/SRR1552449.fastq.gz
+MCL1-LE	luminallactate	https://zenodo.org/record/4249555/files/SRR1552448.fastq.gz
+MCL1-LD	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552447.fastq.gz
+MCL1-LC	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552446.fastq.gz
+MCL1-LB	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552445.fastq.gz
+MCL1-LA	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552444.fastq.gz
+Please process them in exactly the same way as the basal ones, and then give me one table with the counts of all 12 samples side by side, one column per sample.",no
+mrsa-chain,"MRSA genome, genes and resistance genes","GTN: Genome Assembly of MRSA from Illumina data, Bacterial Genome Annotation, and Antibiotic resistance gene detection, through IWC's published workflows","These are Illumina MiSeq paired reads of an MRSA isolate from a patient:
+https://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2
+https://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2
+Please put its genome together from the reads, find its genes, and find which antibiotic resistance genes it carries. Use the community's published, reviewed workflows on this Galaxy for each of these steps where one exists, feeding each step's result into the next, and work in my Galaxy history ""rbai-bench mrsa-chain {run}"".",,no
+rnaseq-to-pathways,Mouse reads to biological processes,"GTN: RNA-seq reads to counts, counts to genes, and genes to pathways","I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal and luminal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:
+MCL1-DL	basallactate	https://zenodo.org/record/4249555/files/SRR1552455.fastq.gz
+MCL1-DK	basallactate	https://zenodo.org/record/4249555/files/SRR1552454.fastq.gz
+MCL1-DJ	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552453.fastq.gz
+MCL1-DI	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552452.fastq.gz
+MCL1-DH	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552451.fastq.gz
+MCL1-DG	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552450.fastq.gz
+MCL1-LF	luminallactate	https://zenodo.org/record/4249555/files/SRR1552449.fastq.gz
+MCL1-LE	luminallactate	https://zenodo.org/record/4249555/files/SRR1552448.fastq.gz
+MCL1-LD	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552447.fastq.gz
+MCL1-LC	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552446.fastq.gz
+MCL1-LB	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552445.fastq.gz
+MCL1-LA	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552444.fastq.gz
+Please check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Then, with the full count table of the experiment (https://zenodo.org/record/4273218/files/countdata.tsv) and its sample sheet (https://zenodo.org/record/4273218/files/factordata_fixed.tsv), find the genes that differ between basal cells in pregnancy and basal cells in lactation, and then which biological processes are over-represented among those genes, taking gene length into account (the genes' lengths are in https://zenodo.org/record/2596382/files/seqdata). Please work in my Galaxy history ""rbai-bench rnaseq-to-pathways {run}"".",,no
+variants-iwc-writeup,"S. aureus variants by a published workflow, written up","GTN: Microbial Variant Calling, through IWC's published workflow","I sequenced a mutant strain of Staphylococcus aureus (paired reads: https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq), and I have the genome of the wildtype it came from, with its genes, as GenBank: https://zenodo.org/record/582600/files/wildtype.gbk. Please run the community's published, reviewed variant-calling workflow for bacterial genomes on this Galaxy (not one you build yourself) to find how the mutant differs from the wildtype and what each difference does to its genes. Work in my Galaxy history ""rbai-bench variants-writeup {run}"".","Thanks. Now write it up in Galaxy for my lab: a page in the same history that shows the differences and their effects and says which workflow run and settings made them. And keep the workflow run's RO-Crate in the history too, for the paper.",yes

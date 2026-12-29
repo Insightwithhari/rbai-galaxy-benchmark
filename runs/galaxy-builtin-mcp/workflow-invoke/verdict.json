@@ -1,0 +1,44 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Build a workflow and run it",
+ "key": "workflow-invoke",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "workflow_created": "no",
+  "workflow_invoked_in_history": "no",
+  "fastqc_ok": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a83e64e11ee4fae41",
+  "readAt": "2026-12-01T02:05:21.306Z",
+  "runEndedAt": "2026-11-30T18:47:02.148Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765d73ef5b060cd06c8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:03:21.051925"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 14,
+  "replies": 1,
+  "input": 174221,
+  "cachedInput": 160208,
+  "cacheWrite": 13971,
+  "cacheWriteIs": "measured",
+  "output": 1980,
+  "reasoning": 1058
+ },
+ "modelCostUsd": 0.004343,
+ "files": [
+  "workflow-invoke.answer.md",
+  "workflow-invoke.events.jsonl.gz",
+  "workflow-invoke.prompt.txt"
+ ]
+}

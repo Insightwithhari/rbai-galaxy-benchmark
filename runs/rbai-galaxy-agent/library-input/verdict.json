@@ -1,0 +1,65 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Use a file from a shared data library",
+ "key": "library-input",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "library_file_used": "yes",
+  "a_job_ran_ok": "yes"
+ },
+ "values": {
+  "copies": [
+   "40160950115d555e9f24cc7ec8d1d860"
+  ],
+  "jobsOnTheFile": [
+   {
+    "id": "4838ba20a6d8676597370691522f2072",
+    "tool_id": "CONVERTER_gz_to_uncompressed",
+    "state": "ok"
+   },
+   {
+    "id": "4838ba20a6d86765120e261d32669fc4",
+    "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok"
+   }
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a88727966f3eef883",
+  "readAt": "2026-12-01T00:18:21.847Z",
+  "runEndedAt": "2026-11-29T03:34:36.787Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765120e261d32669fc4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T03:08:12.411528"
+   },
+   {
+    "id": "4838ba20a6d8676597370691522f2072",
+    "tool": "CONVERTER_gz_to_uncompressed",
+    "state": "ok",
+    "created": "2026-11-29T03:06:51.069530"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 27,
+  "replies": 3,
+  "input": 983592,
+  "cachedInput": 916841,
+  "cacheWrite": 58411,
+  "cacheWriteIs": "derived from the charge",
+  "output": 6172,
+  "reasoning": 3830
+ },
+ "modelCostUsd": 0.02039,
+ "files": [
+  "library-input.answer.md",
+  "library-input.events.jsonl.gz",
+  "library-input.prompt.txt"
+ ]
+}

@@ -1,0 +1,10 @@
+Create a Galaxy history named "rbai-bench fastqc-params 1795929521213". Upload this FASTQ as reads.fastq with datatype fastqsanger:
+@r1
+GATTACAGATTACAGATTACAGATTACA
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+@r2
+TTTTGGGGCCCCAAAATTTTGGGGCCCC
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+Run FastQC with kmer length 9 and the nogroup option enabled. Confirm the exact parameters submitted.

@@ -1,0 +1,171 @@
+{
+ "system": "galaxy-mcp",
+ "question": "TAL1 binding sites from ChIP-seq (expert wording)",
+ "key": "chipseq-tal1:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "g1e_peaks_called": "yes",
+  "megakaryocyte_peaks_called": "no",
+  "g1e_has_more_peaks": "no",
+  "few_peaks_shared": "no",
+  "trimmed_window_4": "yes",
+  "trimmed_quality_20": "yes"
+ },
+ "values": {
+  "g1ePeaks": 410,
+  "megakaryocytePeaks": null,
+  "shared": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33acbf5e56f0ce4e282",
+  "readAt": "2026-11-30T22:34:03.092Z",
+  "runEndedAt": "2026-11-29T06:47:57.304Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867653ca05917f8df2227",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "paused",
+    "created": "2026-11-29T04:21:05.884594"
+   },
+   {
+    "id": "4838ba20a6d86765ceef316abc021cad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "paused",
+    "created": "2026-11-29T04:21:04.964540"
+   },
+   {
+    "id": "4838ba20a6d8676521bc5c98b091368f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "paused",
+    "created": "2026-11-29T04:21:03.465135"
+   },
+   {
+    "id": "4838ba20a6d8676575a07cb5dbef6cd4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "error",
+    "created": "2026-11-29T04:20:48.891539"
+   },
+   {
+    "id": "4838ba20a6d8676574d0a115fb9b32c2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:20:47.068017"
+   },
+   {
+    "id": "4838ba20a6d86765c40cf0b1fd70a87c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:09.907159"
+   },
+   {
+    "id": "4838ba20a6d867656fd14bf4e465b6f8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:09.026212"
+   },
+   {
+    "id": "4838ba20a6d86765c0b156978aed20d6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:07.907863"
+   },
+   {
+    "id": "4838ba20a6d867653b47c3d11cd6d962",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:06.762786"
+   },
+   {
+    "id": "4838ba20a6d8676512827ff2b4275129",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:05.704801"
+   },
+   {
+    "id": "4838ba20a6d8676540da3641b2d39848",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:04.801630"
+   },
+   {
+    "id": "4838ba20a6d867657538ba9454882a6e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:20:02.878378"
+   },
+   {
+    "id": "4838ba20a6d867650b080bcd7fd3fcb9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19",
+    "state": "ok",
+    "created": "2026-11-29T04:19:59.997217"
+   },
+   {
+    "id": "4838ba20a6d867650abc2093cb7eeca6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:37.806717"
+   },
+   {
+    "id": "4838ba20a6d867654f96adf93ac05e6c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:35.652682"
+   },
+   {
+    "id": "4838ba20a6d86765f9b62a40ef5ffbfd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:34.679607"
+   },
+   {
+    "id": "4838ba20a6d86765586a3cba0701f782",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:33.508617"
+   },
+   {
+    "id": "4838ba20a6d86765ab42d51b4d001f97",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:32.335498"
+   },
+   {
+    "id": "4838ba20a6d867651d7936783c6e592f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:30.777463"
+   },
+   {
+    "id": "4838ba20a6d86765f37857bcced6ddc9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:29.658446"
+   },
+   {
+    "id": "4838ba20a6d8676586b1d96dc57465a3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:19:27.009411"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 1,
+  "input": 1712467,
+  "cachedInput": 1567769,
+  "cacheWrite": 144635,
+  "cacheWriteIs": "measured",
+  "output": 10087,
+  "reasoning": 3715
+ },
+ "modelCostUsd": 0.038807,
+ "files": [
+  "chipseq-tal1-expert.answer.md",
+  "chipseq-tal1-expert.events.jsonl.gz",
+  "chipseq-tal1-expert.prompt.txt"
+ ]
+}

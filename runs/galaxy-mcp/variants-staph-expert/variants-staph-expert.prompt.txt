@@ -1,0 +1,1 @@
+In my Galaxy history "rbai-bench variants 1795926308589": upload https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq as fastqsanger and https://zenodo.org/record/582600/files/wildtype.gbk as genbank. Run Snippy with the GenBank file as the reference and the two read files as paired-end reads, with all outputs.

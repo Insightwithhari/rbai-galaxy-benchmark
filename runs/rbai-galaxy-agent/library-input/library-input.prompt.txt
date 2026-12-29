@@ -1,0 +1,1 @@
+The shared data library "Critical Assessment of Metagenome Interpretation (CAMI)" on this Galaxy server has a file called "CAMI_low_RL_S001__insert_270_GoldStandardAssembly.fasta.gz". Count its lines with a Galaxy tool in my history "rbai-bench library 1795921474581", without uploading the file again.

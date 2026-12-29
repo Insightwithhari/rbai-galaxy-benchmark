@@ -1,0 +1,46 @@
+{
+ "system": "Orbit",
+ "question": "Keep variants of quality 30 or more (expert wording)",
+ "key": "variant-filter:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "yes",
+  "include_expression_recorded": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9d38bafa5463bc31",
+  "readAt": "2026-11-30T23:14:09.710Z",
+  "runEndedAt": "2026-11-30T18:05:28.882Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765dea63ba155c3346c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:47:29.416775"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 20,
+  "replies": 1,
+  "input": 715938,
+  "cachedInput": 536675,
+  "cacheWrite": 179203,
+  "cacheWriteIs": "measured",
+  "output": 5016,
+  "reasoning": 2146
+ },
+ "modelCostUsd": 0.030281,
+ "files": [
+  "variant-filter-expert.activity.jsonl.gz",
+  "variant-filter-expert.answer.md",
+  "variant-filter-expert.events.jsonl.gz",
+  "variant-filter-expert.notebook.md",
+  "variant-filter-expert.pi-session.jsonl.gz",
+  "variant-filter-expert.prompt.txt"
+ ]
+}

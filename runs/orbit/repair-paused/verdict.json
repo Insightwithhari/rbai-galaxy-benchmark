@@ -1,0 +1,51 @@
+{
+ "system": "Orbit",
+ "question": "Finish work stuck on a missing file",
+ "key": "repair-paused",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "step_ran_ok_on_new_data": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ac469c7706fd3784a",
+  "readAt": "2026-11-30T23:13:39.138Z",
+  "runEndedAt": "2026-11-30T18:07:16.551Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867658be3f55c9f252fff",
+    "tool": "cat1",
+    "state": "ok",
+    "created": "2026-11-30T17:43:55.289560"
+   },
+   {
+    "id": "4838ba20a6d8676593e2377bda1f8eff",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-30T17:35:17.414676"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 31,
+  "replies": 1,
+  "input": 1193539,
+  "cachedInput": 879625,
+  "cacheWrite": 313821,
+  "cacheWriteIs": "measured",
+  "output": 6793,
+  "reasoning": 2401
+ },
+ "modelCostUsd": 0.05143,
+ "files": [
+  "repair-paused.activity.jsonl.gz",
+  "repair-paused.answer.md",
+  "repair-paused.events.jsonl.gz",
+  "repair-paused.notebook.md",
+  "repair-paused.pi-session.jsonl.gz",
+  "repair-paused.prompt.txt"
+ ]
+}

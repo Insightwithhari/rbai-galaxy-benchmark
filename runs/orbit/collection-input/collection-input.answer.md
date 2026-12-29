@@ -1,0 +1,3 @@
+Verified the LIST build job is `ok`, and the collection contains exactly two `fastqsanger` members. I inspected both member datasets: each is `ok`, 128 bytes, and previews the expected two FASTQ records; their SHA-256 checksums match.
+
+FastQC remains in progress for both samples: [sampleA job](https://usegalaxy.eu/jobs/4838ba20a6d86765baa54e1da83fa5f8) and [sampleB job](https://usegalaxy.eu/jobs/4838ba20a6d8676542c5268a6386ec12). I recorded the build verification in the notebook; FastQC output verification is still pending.

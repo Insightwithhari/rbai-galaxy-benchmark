@@ -1,0 +1,35 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Upload a BED file with its genome build",
+ "key": "upload-dbkey",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "dataset_with_hg38_bed": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33abcce4b86c7a54ae7",
+  "readAt": "2026-12-01T00:18:58.170Z",
+  "runEndedAt": "2026-11-29T03:42:52.971Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 4,
+  "replies": 2,
+  "input": 40281,
+  "cachedInput": 37916,
+  "cacheWrite": 1520,
+  "cacheWriteIs": "derived from the charge",
+  "output": 496,
+  "reasoning": 210
+ },
+ "modelCostUsd": 0.000902,
+ "files": [
+  "upload-dbkey.answer.md",
+  "upload-dbkey.events.jsonl.gz",
+  "upload-dbkey.prompt.txt"
+ ]
+}

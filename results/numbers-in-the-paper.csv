@@ -1,0 +1,29 @@
+﻿Section,Statement,Value in the paper,Sheet,How to recompute it
+Abstract; 2.2; 5.2,"Questions, tasks and levels","42 questions from 32 tasks, ten of them in two wordings; 13 easy, 13 moderate and 16 complex questions; 12 easy, 12 moderate and 8 complex tasks",Questions,"count of Question and of Task id, by Level"
+Abstract; 2.3; 4,"Correct answers on the 42 questions (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","39, 27, 17, 16",Runs,"rows with Verdict = correct, by System"
+2.3,"Correct answers by level (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","easy 12, 6, 9, 6; moderate 13, 8, 6, 6; complex 14, 13, 2, 4 (of 13, 13 and 16)",Runs,"as above, split by Level"
+2.3,Questions on which only one system was right,"RBAi Galaxy Agent 6, galaxy-mcp 0, Orbit 0, built-in server 0",Runs,questions where that system alone has Verdict = correct
+Abstract; 2.4; Table 3,RBAi Galaxy Agent and galaxy-mcp,"both right 27, only the agent right 12, only galaxy-mcp right 0, both wrong 3; exact McNemar P = 4.9e-04, 0.002 after Holm's correction over six",Pairs,two-sided exact McNemar test on Only A right and Only B right; Holm over the six pairs
+2.4; Table 3,The other five pairs,"RBAi Galaxy Agent v Orbit: 22 and 0, Holm P 2.4e-06; RBAi Galaxy Agent v built-in server: 23 and 0, Holm P 1.4e-06; galaxy-mcp v Orbit: 16 and 6, Holm P 0.1; galaxy-mcp v built-in server: 13 and 2, Holm P 0.022; Orbit v built-in server: 8 and 7, Holm P 1",Pairs,as above
+2.4,Agent and galaxy-mcp without the nine questions of the five tasks that follow a tutorial that RBAi's guide cites,"32 v 20 of 33; only the agent right 12, only galaxy-mcp 0; P = 0.0005",Pairs,the row for the 33 questions
+2.5,"Correct answers on the 26 easy and moderate questions (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","25, 14, 15, 12",Runs,runs with Level easy or moderate
+Abstract; 2.5; 3; 4,Everyday tasks only the agent completed,5: Build a workflow and run it; Count regions when the link is dead; Use a file from a shared data library; Stop a job that can never run; Archive a history,Runs,questions of Level easy or moderate where only the agent has Verdict = correct
+2.5,galaxy-mcp runs in which data pasted as web links failed,6,Runs,from the runs' Galaxy histories (the benchmark repository)
+2.6,Time from question to the agent's first reply in the dead-link task,27 seconds,the benchmark repository,the turn's times in the run's record
+Abstract; 2.7; 4; Table 4,"Multi-step requests correct (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","6, 2, 0, 1 of 6",Multi-step runs,rows with Verdict = correct
+2.7; Table 4,"Multi-step requests, total model cost (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","$0.49, $1.36, $1.14, $1.94",Multi-step runs,"sum of Model cost (USD), by System"
+2.8; Fig. 5,"Model cost on the 42 questions (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","$2.30, $2.13, $4.43, $2.73",Runs; Costs,sum of Model cost (USD)
+Abstract; 2.8; Fig. 4,"Cost per correct answer (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","5.9, 7.9, 26.1, 17.1 US cents",Costs,"Model cost divided by correct answers, Level = all"
+2.8,Questions on which the agent cost less than each other system,"galaxy-mcp 25, Orbit 34, built-in server 25 of 42",Runs,"per question, the agent's Model cost below the other system's"
+2.8; Fig. 5,"Share of cost spent writing into the cache (RBAi Galaxy Agent, galaxy-mcp, Orbit, built-in server)","63%, 27%, 80%, 33%",Costs,"input written to the cache, Share of the model cost"
+2.8,Average input tokens per model request,"agent 44,693; galaxy-mcp 112,299",Costs,input tokens per model request
+2.8; Fig. 5,"Share of cost from the higher price of requests above 272,000 input tokens","galaxy-mcp 20%, built-in server 26%",Costs,"higher price row, Share of the model cost"
+2.8,The agent's cost on the 42 questions spent on its automatic replies,$1.90 of $2.30,the benchmark repository,the cost of the replies after the first in each run (runs.json usdRepliesAfterJobs)
+Abstract; 2.8; 3; 4; S6,"The 16 complex questions with one reply per group of jobs: correct, automatic replies, cost",13 of 16; 40 replies; $0.89,One reply per group of jobs,rows with Verdict = correct; sums of Automatic replies and Model cost
+Abstract; 2.8; 3; 4; S6,"The agent's benchmark runs of the same 16: correct, automatic replies, cost",14 of 16; 165 replies; $2.08,Runs; One reply per group of jobs,"Level complex, System RBAi Galaxy Agent"
+2.8; S6,"galaxy-mcp's runs of the same 16: correct, cost",13 of 16; $1.66,Runs; One reply per group of jobs,"Level complex, System galaxy-mcp"
+2.8,"Cost per correct answer on the 16: one reply per group of jobs, the benchmark's agent runs, galaxy-mcp","6.8, 14.9 and 12.8 US cents",One reply per group of jobs,Model cost divided by Correct
+2.8; S6,"Tokens of the 16 runs with one reply per group of jobs: input, read from the cache, written to the cache, output","25,191,685, 20,777,345, 4,230,307, 268,398",One reply per group of jobs,sums of the token columns
+2.8; S6,The same for the agent's benchmark runs of the 16,"52,717,053, 41,492,059, 10,726,378, 547,808",Runs,"Level complex, System RBAi Galaxy Agent"
+S6,The same for galaxy-mcp's runs of the 16,"80,431,963, 77,550,222, 2,880,001, 187,648",Runs,"Level complex, System galaxy-mcp"
+5.5,List prices,"$0.10, $0.01, $0.125 and $0.50 per million input, cached input, cache-write and output tokens",Costs,price list

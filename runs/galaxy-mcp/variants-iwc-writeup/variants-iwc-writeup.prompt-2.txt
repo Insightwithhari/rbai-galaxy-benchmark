@@ -1,0 +1,1 @@
+Thanks. Now write it up in Galaxy for my lab: a page in the same history that shows the differences and their effects and says which workflow run and settings made them. And keep the workflow run's RO-Crate in the history too, for the paper.

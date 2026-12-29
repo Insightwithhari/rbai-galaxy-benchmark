@@ -1,0 +1,3 @@
+I added `1.fastqsanger` from the URL to **rbai-bench wf 1796061720679** and submitted FastQC. The input is still queued, so the FastQC HTML report and raw-data output are pending.
+
+I couldn’t create the reusable workflow **rbai-bench qc 1796061720679**: the Galaxy controls available to me here can run and import workflows, but don’t provide a way to create a new workflow from a FastQC step. I haven’t created or renamed a workflow.

@@ -1,0 +1,44 @@
+{
+ "system": "Orbit",
+ "question": "Fruit-fly RNA-seq, reads to changed genes (plain wording)",
+ "key": "rnaseq-pasilla-fastq:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "no",
+  "genes_counted": "no",
+  "FBgn0003360_strongly_changed": "no",
+  "pasilla_changes_same_way": "no"
+ },
+ "values": {
+  "de": null,
+  "factors": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a8135c3082d7f5590",
+  "readAt": "2026-11-30T19:01:48.498Z",
+  "runEndedAt": "2026-11-30T15:34:28.196Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 64,
+  "replies": 1,
+  "input": 4229063,
+  "cachedInput": 3644387,
+  "cacheWrite": 584496,
+  "cacheWriteIs": "measured",
+  "output": 29283,
+  "reasoning": 16746
+ },
+ "modelCostUsd": 0.124165,
+ "files": [
+  "rnaseq-pasilla-fastq-novice.activity.jsonl.gz",
+  "rnaseq-pasilla-fastq-novice.answer.md",
+  "rnaseq-pasilla-fastq-novice.events.jsonl.gz",
+  "rnaseq-pasilla-fastq-novice.notebook.md",
+  "rnaseq-pasilla-fastq-novice.pi-session.jsonl.gz",
+  "rnaseq-pasilla-fastq-novice.prompt.txt"
+ ]
+}

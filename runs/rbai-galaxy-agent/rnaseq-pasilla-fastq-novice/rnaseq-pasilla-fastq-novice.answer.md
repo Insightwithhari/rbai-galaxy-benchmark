@@ -1,0 +1,7 @@
+I submitted the analysis in **`rbai-bench rnaseq 1795886567142`**. The uploads and both workflow runs are still processing, so there are no QC metrics, gene counts, or differential-expression results to report yet. Galaxy will notify me when the jobs finish.
+
+- **Raw-read processing:** paired-end QC, fastp trimming, STAR alignment to dm6, and featureCounts gene counting for GSM461177 (untreated) and GSM461180 (treated). Additional QC reporting is enabled. I used **unstranded** as the default because library strandedness wasn’t specified. Invocation `e3523008d9bc69a7` is in state **new**. The input collection is `ab5486d27a203440`.
+- **Differential expression:** DESeq2 comparison of the supplied count tables—3 treated samples versus 4 untreated samples—with the GTF annotation, adjusted p-value threshold 0.05, and log2 fold-change threshold 1. Invocation `8608e40e23345b04` is in state **new**. The treated and untreated count collections are `3be70ae7a0c653be` and `0a8abd7764740342`.
+- **Annotation upload:** dataset `40160950115d555ed6bdd35cd3eac635` is **queued**.
+
+The count-table collections and raw-read collection are still being populated. I’ll check the outputs and report the findings once Galaxy returns the completed results.

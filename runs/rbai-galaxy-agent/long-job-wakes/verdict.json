@@ -1,0 +1,132 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "S. aureus differences, a long job",
+ "key": "long-job-wakes",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "variants_called": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ab7c28c6e841e249c",
+  "readAt": "2026-12-01T00:15:28.870Z",
+  "runEndedAt": "2026-11-29T03:42:55.019Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765094a067df21a5928",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.754868"
+   },
+   {
+    "id": "4838ba20a6d867659e58055b524bcad2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_extractFields/5.4.0c+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.697038"
+   },
+   {
+    "id": "4838ba20a6d86765d0a236b18e693225",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/5.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.596699"
+   },
+   {
+    "id": "4838ba20a6d867659d7fea78b23c12f3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.502934"
+   },
+   {
+    "id": "4838ba20a6d86765de04687a5957f2bf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy3",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.427581"
+   },
+   {
+    "id": "4838ba20a6d86765221568a5c05b4afd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.351496"
+   },
+   {
+    "id": "4838ba20a6d86765fc9ef74c04d22fb3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy4",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.270251"
+   },
+   {
+    "id": "4838ba20a6d86765f9f3b430ce3bdda7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/3.1.1.0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.171214"
+   },
+   {
+    "id": "4838ba20a6d8676524a4751667669da9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.9",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.085066"
+   },
+   {
+    "id": "4838ba20a6d86765aa64a191b83b3e41",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.22+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T02:47:37.001843"
+   },
+   {
+    "id": "4838ba20a6d86765594a88e8036aeb96",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T02:47:36.926143"
+   },
+   {
+    "id": "4838ba20a6d86765bd46909e40971dcb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/5.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:36.817747"
+   },
+   {
+    "id": "4838ba20a6d86765d6b3a5d093dfde5b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:47:36.743109"
+   },
+   {
+    "id": "4838ba20a6d86765b346bc70b1fb67fb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T02:46:54.458709"
+   },
+   {
+    "id": "4838ba20a6d867657fc8112a178bc251",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bp_genbank2gff3/bp_genbank2gff3/1.1",
+    "state": "ok",
+    "created": "2026-11-29T02:46:16.985553"
+   },
+   {
+    "id": "4838ba20a6d86765e9926babd4219373",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: seqret84/5.0.0",
+    "state": "ok",
+    "created": "2026-11-29T02:45:30.061302"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 26,
+  "replies": 5,
+  "input": 883459,
+  "cachedInput": 750247,
+  "cacheWrite": 105985,
+  "cacheWriteIs": "derived from the charge",
+  "output": 9934,
+  "reasoning": 5927
+ },
+ "modelCostUsd": 0.02844,
+ "files": [
+  "long-job-wakes.answer.md",
+  "long-job-wakes.events.jsonl.gz",
+  "long-job-wakes.prompt.txt"
+ ]
+}

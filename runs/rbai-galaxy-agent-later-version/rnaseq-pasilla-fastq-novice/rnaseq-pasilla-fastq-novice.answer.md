@@ -1,0 +1,3 @@
+I couldn’t complete the analysis because Galaxy returned a **504 (“Galaxy took too long to answer”)** while fetching **GSM461180_2.fastqsanger**. That treated-sample mate is missing from the history, so I can’t run the requested paired-end QC, trimming, alignment, and gene counting reliably. I have not started those analyses or the differential-expression comparison.
+
+The other supplied files were added to **“rbai-bench rnaseq 1796334490675”**; some uploads were still processing when I checked. Please provide a working URL for `GSM461180_2.fastqsanger` or the file itself, and I can continue.

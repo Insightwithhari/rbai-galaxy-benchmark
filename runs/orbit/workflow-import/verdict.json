@@ -1,0 +1,40 @@
+{
+ "system": "Orbit",
+ "question": "Run a published workflow on beer reads",
+ "key": "workflow-import",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "published_workflow_invoked": "no",
+  "cerevisiae_tops_saccharomyces": "no",
+  "krona_chart": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9c2d00d0e096da20",
+  "readAt": "2026-12-01T02:04:17.382Z",
+  "runEndedAt": "2026-11-30T16:06:20.087Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 13,
+  "replies": 1,
+  "input": 460926,
+  "cachedInput": 341431,
+  "cacheWrite": 119456,
+  "cacheWriteIs": "measured",
+  "output": 3541,
+  "reasoning": 1583
+ },
+ "modelCostUsd": 0.020120710000000007,
+ "files": [
+  "workflow-import.activity.jsonl.gz",
+  "workflow-import.answer.md",
+  "workflow-import.events.jsonl.gz",
+  "workflow-import.notebook.md",
+  "workflow-import.pi-session.jsonl.gz",
+  "workflow-import.prompt.txt"
+ ]
+}

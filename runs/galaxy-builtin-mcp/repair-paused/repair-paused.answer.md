@@ -1,0 +1,1 @@
+I added the BED file from the provided URL to the history and submitted the concatenate step using it. However, Galaxy has left both jobs in the **new** state, and the datasets are still queued, so the file has not finished downloading and the step has not completed. I can’t mark the work finished while Galaxy’s job runner is not advancing those jobs.

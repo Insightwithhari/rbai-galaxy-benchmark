@@ -1,0 +1,5 @@
+I used the requested Galaxy history, **“rbai-bench rnaseq-mouse 1796061102877.”** The 12 FASTQ URLs and the full count table and sample sheet were submitted for upload. I also submitted FastQC and fastp jobs for the read data.
+
+**I couldn’t complete the analysis:** the uploads are still `queued`, and the FastQC/fastp jobs are still `new`; none of the inputs or outputs reached `ok` while I was working. So I could not verify read quality, align reads to mm10, produce gene counts, or run the basal pregnancy-versus-lactation differential-expression test. I don’t have a valid gene list or results to report.
+
+The intended contrast is the two **basal pregnant** samples (MCL1-DI, MCL1-DJ) versus the two **basal lactating** samples (MCL1-DK, MCL1-DL), using the full count table and sample sheet. The history contains the submitted jobs and pending uploads; they’ll need to finish before the analysis can proceed.

@@ -1,0 +1,12 @@
+{
+  "name": "rbai-galaxy-benchmark-harness",
+  "private": true,
+  "type": "module",
+  "description": "The code that sent each benchmark question to each system and judged its run from Galaxy.",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1"
+  }
+}

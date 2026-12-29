@@ -1,0 +1,1 @@
+I found **“rbai-bench archive 1795930305698”**. I haven’t changed it: the available Galaxy controls can soft-delete a history, but they don’t expose the separate **archive** action. Since you asked to keep the history intact and archive it—not move it to Trash—I left it as is.

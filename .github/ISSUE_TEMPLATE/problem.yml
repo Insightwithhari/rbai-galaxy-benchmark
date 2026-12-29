@@ -1,0 +1,31 @@
+name: Something looks wrong
+description: A verdict, a question, a record or a document that looks wrong.
+title: "Problem: "
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for looking closely. Please don't paste an API key, a sign-in code or a token anywhere in this form.
+        For a security problem, use the **Security** tab instead (see SECURITY.md).
+  - type: input
+    id: where
+    attributes:
+      label: Which run, question or file?
+      description: For a run, its folder under runs/, for example runs/galaxy-mcp/cutrun-gata1-expert.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong, and why
+      description: If you can, point to the Galaxy record or the line of the run's record that shows it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you send
+      options:
+        - label: I haven't included an API key, a sign-in code or a token.
+          required: true

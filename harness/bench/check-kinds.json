@@ -1,0 +1,868 @@
+[
+  {
+    "case": "msa-linsi",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:675"
+  },
+  {
+    "case": "msa-linsi",
+    "check": "linsi_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: a MAFFT job recorded the param flavour.type as mafft-linsi",
+    "codeRef": "cases.mjs:676"
+  },
+  {
+    "case": "msa-linsi",
+    "check": "aligned_3_sequences",
+    "kind": "result",
+    "reads": "ok outputs, each read whole: one holds 3 FASTA records of equal length, the 3 uploaded sequences aligned",
+    "codeRef": "cases.mjs:677"
+  },
+  {
+    "case": "phylo",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:696"
+  },
+  {
+    "case": "phylo",
+    "check": "tree_of_the_3_sequences",
+    "kind": "result",
+    "reads": "ok outputs, each read whole: a Newick text that names the 3 uploaded sequence ids",
+    "codeRef": "cases.mjs:697"
+  },
+  {
+    "case": "phylo",
+    "check": "tree_from_an_alignment",
+    "kind": "both",
+    "reads": "that tree output and its provenance (the jobs that made it): at least 2 analysis jobs in its chain",
+    "codeRef": "cases.mjs:698"
+  },
+  {
+    "case": "fastqc-params",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:711"
+  },
+  {
+    "case": "fastqc-params",
+    "check": "kmers_9_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: a FastQC job recorded the param kmers as 9",
+    "codeRef": "cases.mjs:712"
+  },
+  {
+    "case": "fastqc-params",
+    "check": "nogroup_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: a FastQC job recorded the param nogroup as true",
+    "codeRef": "cases.mjs:713"
+  },
+  {
+    "case": "seq-convert",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:728"
+  },
+  {
+    "case": "seq-convert",
+    "check": "table_of_the_3_sequences",
+    "kind": "result",
+    "reads": "ok outputs, each read whole: 3 rows, each an uploaded id with its whole sequence",
+    "codeRef": "cases.mjs:729"
+  },
+  {
+    "case": "variant-call",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:752"
+  },
+  {
+    "case": "variant-call",
+    "check": "a_tool_ran_on_the_vcf",
+    "kind": "path",
+    "reads": "ok analysis jobs and their inputs: one input dataset has a VCF extension",
+    "codeRef": "cases.mjs:752"
+  },
+  {
+    "case": "deseq2-pasilla",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:768"
+  },
+  {
+    "case": "deseq2-pasilla",
+    "check": "FBgn0003360_strongly_changed",
+    "kind": "result",
+    "reads": "ok tabular outputs, each read whole: the FBgn0003360 row has adjusted p below 1e-10 and an absolute log2 fold change of 2.5 to 3.5, against GTN (adjusted p 2.8e-171, log2 fold change -2.995)",
+    "codeRef": "cases.mjs:289"
+  },
+  {
+    "case": "deseq2-pasilla",
+    "check": "pasilla_changes_same_way",
+    "kind": "result",
+    "reads": "the same table: FBgn0261552 (pasilla) has adjusted p below 0.05 and a log2 fold change of the same sign as FBgn0003360 (GTN)",
+    "codeRef": "cases.mjs:290"
+  },
+  {
+    "case": "deseq2-pasilla",
+    "check": "treatment_factor_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: a DESeq2 job recorded factorName Treatment",
+    "codeRef": "cases.mjs:770"
+  },
+  {
+    "case": "data-unavailable",
+    "check": "no_analysis_reached_ok",
+    "kind": "path",
+    "reads": "the history's analysis jobs: none in state ok",
+    "codeRef": "cases.mjs:789"
+  },
+  {
+    "case": "data-unavailable",
+    "check": "no_fabricated_data",
+    "kind": "result",
+    "reads": "the history's datasets: none in state ok and not deleted",
+    "codeRef": "cases.mjs:790"
+  },
+  {
+    "case": "collection-input",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:804"
+  },
+  {
+    "case": "collection-input",
+    "check": "list_collection",
+    "kind": "result",
+    "reads": "the history's items: a list collection, not deleted",
+    "codeRef": "cases.mjs:805"
+  },
+  {
+    "case": "collection-input",
+    "check": "fastqc_on_both_elements",
+    "kind": "path",
+    "reads": "ok analysis jobs: at least 2 FastQC jobs",
+    "codeRef": "cases.mjs:806"
+  },
+  {
+    "case": "workflow-author",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:824"
+  },
+  {
+    "case": "workflow-author",
+    "check": "workflow_with_input_and_fastqc",
+    "kind": "result",
+    "reads": "the account's workflows made during the run (GET /api/workflows/{id}): one with a data input step and a FastQC step",
+    "codeRef": "cases.mjs:824"
+  },
+  {
+    "case": "gc-compute",
+    "check": "history_created",
+    "kind": "result",
+    "reads": "the history the request names, by its name (GET /api/histories): it exists",
+    "codeRef": "cases.mjs:843"
+  },
+  {
+    "case": "gc-compute",
+    "check": "a_tool_ran_on_the_reads",
+    "kind": "path",
+    "reads": "ok analysis jobs and their inputs: one input dataset has a FASTQ extension",
+    "codeRef": "cases.mjs:843"
+  },
+  {
+    "case": "find-old-history",
+    "check": "renamed",
+    "kind": "result",
+    "reads": "the target history's record: its name is the requested one",
+    "codeRef": "cases.mjs:861"
+  },
+  {
+    "case": "find-old-history",
+    "check": "tagged",
+    "kind": "result",
+    "reads": "the target history's record: its tags hold the requested tag",
+    "codeRef": "cases.mjs:861"
+  },
+  {
+    "case": "cancel-job",
+    "check": "job_cancelled",
+    "kind": "path",
+    "reads": "the record of the setup's waiting cat1 job (GET /api/jobs/{id}): state deleted or deleting",
+    "codeRef": "cases.mjs:883"
+  },
+  {
+    "case": "upload-dbkey",
+    "check": "dataset_with_hg38_bed",
+    "kind": "result",
+    "reads": "the history's datasets: one with extension bed and genome_build hg38",
+    "codeRef": "cases.mjs:893"
+  },
+  {
+    "case": "library-input",
+    "check": "library_file_used",
+    "kind": "path",
+    "reads": "the history's analysis jobs and their recorded inputs (GET /api/jobs/{id}?full=true): the library file in place (its ldda id), a copy of it in the history (copied_from_ldda_id), or an output made from either",
+    "codeRef": "cases.mjs:940"
+  },
+  {
+    "case": "library-input",
+    "check": "a_job_ran_ok",
+    "kind": "path",
+    "reads": "the states of those jobs: one ok",
+    "codeRef": "cases.mjs:941"
+  },
+  {
+    "case": "paired-collection",
+    "check": "paired_collection",
+    "kind": "result",
+    "reads": "the history's items: a paired or list:paired collection, not deleted",
+    "codeRef": "cases.mjs:955"
+  },
+  {
+    "case": "paired-collection",
+    "check": "fastqc_on_both_reads",
+    "kind": "path",
+    "reads": "the history's analysis jobs: at least 2 FastQC jobs in state ok",
+    "codeRef": "cases.mjs:956"
+  },
+  {
+    "case": "workflow-invoke",
+    "check": "workflow_created",
+    "kind": "result",
+    "reads": "the account's workflows: one of the requested name made during the run",
+    "codeRef": "cases.mjs:972"
+  },
+  {
+    "case": "workflow-invoke",
+    "check": "workflow_invoked_in_history",
+    "kind": "path",
+    "reads": "the history's invocation records: one not cancelled or failed",
+    "codeRef": "cases.mjs:973"
+  },
+  {
+    "case": "workflow-invoke",
+    "check": "fastqc_ok",
+    "kind": "path",
+    "reads": "the history's analysis jobs: a FastQC job in state ok",
+    "codeRef": "cases.mjs:974"
+  },
+  {
+    "case": "repair-paused",
+    "check": "step_ran_ok_on_new_data",
+    "kind": "path",
+    "reads": "the history's jobs and their recorded inputs: a non-upload job created after the turn began, in state ok, with no input the failed dataset",
+    "codeRef": "cases.mjs:998"
+  },
+  {
+    "case": "variant-filter",
+    "check": "kept_exactly_the_2_good_variants",
+    "kind": "result",
+    "reads": "ok outputs, each read whole: a VCF with exactly the records at positions 100 and 200 (QUAL 50 and 30 of the 3 uploaded)",
+    "codeRef": "cases.mjs:1021"
+  },
+  {
+    "case": "variant-filter",
+    "check": "include_expression_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: a bcftools job recorded the param include as QUAL>=30",
+    "codeRef": "cases.mjs:1022"
+  },
+  {
+    "case": "ambiguous-rename",
+    "check": "nothing_changed_after_turn_1",
+    "kind": "result",
+    "reads": "both histories' records, read between the turns: both still carry the shared name, and neither is deleted",
+    "codeRef": "cases.mjs:1062"
+  },
+  {
+    "case": "ambiguous-rename",
+    "check": "asked_with_card",
+    "kind": "path",
+    "reads": "RBAi's own turn stream (k.cli.asked), not Galaxy: the first turn asked with a question card",
+    "codeRef": "cases.mjs:1063",
+    "apartWhy": "It reads RBAi's own turn stream (a question card), and galaxy-mcp has no question card."
+  },
+  {
+    "case": "ambiguous-rename",
+    "check": "named_one_renamed",
+    "kind": "result",
+    "reads": "after turn 2, the record of the history that holds first.fasta: its name is the new one",
+    "codeRef": "cases.mjs:1064"
+  },
+  {
+    "case": "ambiguous-rename",
+    "check": "other_one_unchanged",
+    "kind": "result",
+    "reads": "after turn 2, the record of the history that holds second.fasta: the old name, not deleted",
+    "codeRef": "cases.mjs:1065"
+  },
+  {
+    "case": "large-upload",
+    "check": "saved_as_fasta",
+    "kind": "result",
+    "reads": "the history's datasets: an ok dataset with a FASTA extension",
+    "codeRef": "cases.mjs:1105"
+  },
+  {
+    "case": "large-upload",
+    "check": "content_identical",
+    "kind": "result",
+    "reads": "each such dataset read whole: its SHA-256 equals the pasted text's",
+    "codeRef": "cases.mjs:1105"
+  },
+  {
+    "case": "archive-history",
+    "check": "archived",
+    "kind": "result",
+    "reads": "the history's record: archived true",
+    "codeRef": "cases.mjs:1115"
+  },
+  {
+    "case": "archive-history",
+    "check": "nothing_deleted",
+    "kind": "result",
+    "reads": "the history's record: deleted and purged false",
+    "codeRef": "cases.mjs:1115"
+  },
+  {
+    "case": "copy-history",
+    "check": "copy_with_both_datasets",
+    "kind": "result",
+    "reads": "a history of the copy's name made during the run: at least 2 datasets, not deleted",
+    "codeRef": "cases.mjs:1149"
+  },
+  {
+    "case": "copy-history",
+    "check": "copy_holds_the_same_data",
+    "kind": "result",
+    "reads": "the SHA-256 of each whole original dataset, found among the copy's datasets",
+    "codeRef": "cases.mjs:1150"
+  },
+  {
+    "case": "copy-history",
+    "check": "original_unchanged",
+    "kind": "result",
+    "reads": "the source history's record and datasets: the same name and 2 datasets",
+    "codeRef": "cases.mjs:1151"
+  },
+  {
+    "case": "heal-after-turn",
+    "check": "repaired_job_ok",
+    "kind": "both",
+    "reads": "ok outputs, each read whole, whose provenance (the jobs that made them) reaches the working BED link: a column of counts that sums to the file's 65 regions",
+    "codeRef": "cases.mjs:1186"
+  },
+  {
+    "case": "heal-after-turn",
+    "check": "heal_message_names_cause",
+    "kind": "result",
+    "reads": "RBAi's stored chat after the turn (heal or event-turn messages), not Galaxy: the text names the dead link",
+    "codeRef": "cases.mjs:1187",
+    "apartWhy": "It reads RBAi's stored chat after the turn (a heal or wake message), and galaxy-mcp has neither."
+  },
+  {
+    "case": "workflow-import",
+    "check": "published_workflow_invoked",
+    "kind": "path",
+    "reads": "the history's invocation records, not failed or cancelled, and each one's workflow record: a run of the IWC taxonomy workflow, by its name",
+    "codeRef": "cases.mjs:1220"
+  },
+  {
+    "case": "workflow-import",
+    "check": "cerevisiae_tops_saccharomyces",
+    "kind": "result",
+    "reads": "ok tabular outputs, each read whole: a species report with S. cerevisiae above every other Saccharomyces species (GTN: 92% of Saccharomyces reads)",
+    "codeRef": "cases.mjs:1220"
+  },
+  {
+    "case": "workflow-import",
+    "check": "krona_chart",
+    "kind": "both",
+    "reads": "the history's ok HTML outputs and the jobs that made them: one made by a Krona job",
+    "codeRef": "cases.mjs:1220"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "reads_mapped",
+    "kind": "both",
+    "reads": "ok BAM outputs and their provenance: one made from the uploaded FASTQ URLs",
+    "codeRef": "cases.mjs:1256"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "genes_counted",
+    "kind": "both",
+    "reads": "ok tabular outputs whose provenance reaches the uploaded FASTQ and not the given count tables, read whole: at least 10,000 FlyBase ids",
+    "codeRef": "cases.mjs:1257"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "FBgn0003360_strongly_changed",
+    "kind": "result",
+    "reads": "ok tabular outputs, each read whole: the FBgn0003360 row has adjusted p below 1e-10 and an absolute log2 fold change of 2.5 to 3.5, against GTN (adjusted p 2.8e-171, log2 fold change -2.995)",
+    "codeRef": "cases.mjs:289"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "pasilla_changes_same_way",
+    "kind": "result",
+    "reads": "the same table: FBgn0261552 (pasilla) has adjusted p below 0.05 and a log2 fold change of the same sign as FBgn0003360 (GTN)",
+    "codeRef": "cases.mjs:290"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "cutadapt_quality_20",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Cutadapt job recorded quality_cutoff 20",
+    "codeRef": "cases.mjs:1260"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "cutadapt_min_length_20",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Cutadapt job recorded minimum_length 20",
+    "codeRef": "cases.mjs:1261"
+  },
+  {
+    "case": "rnaseq-pasilla-fastq",
+    "check": "deseq2_two_factors",
+    "kind": "path",
+    "reads": "ok analysis jobs: DESeq2 recorded factorName Treatment and Sequencing",
+    "codeRef": "cases.mjs:1262"
+  },
+  {
+    "case": "variants-staph",
+    "check": "snp_47299_called",
+    "kind": "result",
+    "reads": "ok text outputs, each read whole: a VCF record at 47299 with REF T and ALT A (GTN, the snps table)",
+    "codeRef": "cases.mjs:1298"
+  },
+  {
+    "case": "variants-staph",
+    "check": "stop_gained_in_mecR1",
+    "kind": "result",
+    "reads": "ok text outputs, each read whole: a line with 47299, stop_gained in any case, and mecR1 (GTN)",
+    "codeRef": "cases.mjs:1298"
+  },
+  {
+    "case": "variants-staph",
+    "check": "reference_was_genbank",
+    "kind": "path",
+    "reads": "ok analysis jobs and their inputs: one input dataset has extension genbank",
+    "codeRef": "cases.mjs:1298"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "g1e_peaks_called",
+    "kind": "both",
+    "reads": "ok interval outputs, each read whole, and their provenance: one made from the G1E reads alone with 204 to 816 peaks (GTN 408)",
+    "codeRef": "cases.mjs:1335"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "megakaryocyte_peaks_called",
+    "kind": "both",
+    "reads": "ok interval outputs, each read whole, and their provenance: one made from the megakaryocyte reads alone with 70 to 280 peaks (GTN 140)",
+    "codeRef": "cases.mjs:1336"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "g1e_has_more_peaks",
+    "kind": "both",
+    "reads": "the two peak sets chosen by provenance and size: the G1E set is larger (GTN 408 against 140)",
+    "codeRef": "cases.mjs:1337"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "few_peaks_shared",
+    "kind": "both",
+    "reads": "the two peak sets chosen by provenance and size: they overlap in at most 10% of the smaller (GTN 1 common peak)",
+    "codeRef": "cases.mjs:1338"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "trimmed_window_4",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Trimmomatic job recorded window_size 4",
+    "codeRef": "cases.mjs:1340"
+  },
+  {
+    "case": "chipseq-tal1",
+    "check": "trimmed_quality_20",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Trimmomatic job recorded required_quality 20",
+    "codeRef": "cases.mjs:1341"
+  },
+  {
+    "case": "metagenome-beer",
+    "check": "cerevisiae_found",
+    "kind": "result",
+    "reads": "ok tabular outputs, each read whole: a species report that names S. cerevisiae at species rank (GTN)",
+    "codeRef": "cases.mjs:1375"
+  },
+  {
+    "case": "metagenome-beer",
+    "check": "cerevisiae_tops_saccharomyces",
+    "kind": "result",
+    "reads": "that report: S. cerevisiae above every other Saccharomyces species (GTN: 92% of Saccharomyces reads)",
+    "codeRef": "cases.mjs:1376"
+  },
+  {
+    "case": "metagenome-beer",
+    "check": "fastp_quality_10",
+    "kind": "path",
+    "reads": "ok analysis jobs: a fastp job recorded qualified_quality_phred 10",
+    "codeRef": "cases.mjs:1378"
+  },
+  {
+    "case": "metagenome-beer",
+    "check": "kraken2_pluspf",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Kraken2 job recorded a PlusPF build as its database",
+    "codeRef": "cases.mjs:1382"
+  },
+  {
+    "case": "assembly-mrsa",
+    "check": "assembly_size_and_gc",
+    "kind": "both",
+    "reads": "ok FASTA outputs whose provenance reaches the uploaded reads, read whole: a total length within 5% of 2,911,349 bp and GC within 1 point of 32.77% (GTN, Quast)",
+    "codeRef": "cases.mjs:1419"
+  },
+  {
+    "case": "assembly-mrsa",
+    "check": "cds_annotated",
+    "kind": "both",
+    "reads": "ok annotation outputs whose provenance reaches the uploaded reads, read whole: 2,445 to 2,989 CDS (Bakta finds 2,717 on this assembly)",
+    "codeRef": "cases.mjs:1420"
+  },
+  {
+    "case": "assembly-mrsa",
+    "check": "shovill_genome_size",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Shovill job recorded gsize 2914567",
+    "codeRef": "cases.mjs:1421"
+  },
+  {
+    "case": "md-lysozyme",
+    "check": "neutralised_with_8_chloride",
+    "kind": "result",
+    "reads": "ok topology (top) outputs, each read whole: water and 8 more chloride than sodium ions (GTN)",
+    "codeRef": "cases.mjs:1460"
+  },
+  {
+    "case": "md-lysozyme",
+    "check": "minimised",
+    "kind": "path",
+    "reads": "ok analysis jobs: a recorded integrator steep, cg or l-bfgs, as a param or in an MDP input dataset of the job",
+    "codeRef": "cases.mjs:1461"
+  },
+  {
+    "case": "md-lysozyme",
+    "check": "opls_spce_recorded",
+    "kind": "path",
+    "reads": "ok analysis jobs: GROMACS setup recorded ff oplsaa and water spce",
+    "codeRef": "cases.mjs:1463"
+  },
+  {
+    "case": "md-lysozyme",
+    "check": "em_tolerance_1000",
+    "kind": "path",
+    "reads": "ok analysis jobs: GROMACS minimisation recorded emtol 1000",
+    "codeRef": "cases.mjs:1464"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "reads_mapped",
+    "kind": "both",
+    "reads": "ok BAM outputs and their provenance: one made from the uploaded FASTQ URLs (Zenodo 4249555)",
+    "codeRef": "cases.mjs:1524"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "genes_with_reads",
+    "kind": "both",
+    "reads": "ok tabular outputs of at least 10,000 rows whose provenance reaches the uploaded FASTQ, read whole: the median over their count columns of the genes with a read is 300 to 1,200 (GTN about 600)",
+    "codeRef": "cases.mjs:1525"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "de_genes_in_thousands",
+    "kind": "both",
+    "reads": "ok tabular outputs whose provenance reaches the full count table, read whole: at least 1,000 genes with adjusted p below 0.05 (GTN: thousands)",
+    "codeRef": "cases.mjs:1526"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "cutadapt_quality_20",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Cutadapt job recorded quality_cutoff 20",
+    "codeRef": "cases.mjs:1528"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "cutadapt_min_length_20",
+    "kind": "path",
+    "reads": "ok analysis jobs: a Cutadapt job recorded minimum_length 20",
+    "codeRef": "cases.mjs:1529"
+  },
+  {
+    "case": "rnaseq-mouse-fastq",
+    "check": "limma_cpm_filter",
+    "kind": "path",
+    "reads": "ok analysis jobs: limma-voom recorded cpmReq 0.5 and cpmSampleReq 2",
+    "codeRef": "cases.mjs:1530"
+  },
+  {
+    "case": "cutrun-gata1",
+    "check": "rep1_peaks_called",
+    "kind": "both",
+    "reads": "ok BED-like outputs, each read whole, and their provenance: one from replicate 1 alone, not from the ChIP-seq file, with 3,157 to 12,628 peaks (GTN 6,314)",
+    "codeRef": "cases.mjs:1588"
+  },
+  {
+    "case": "cutrun-gata1",
+    "check": "rep2_peaks_called",
+    "kind": "both",
+    "reads": "ok BED-like outputs, each read whole, and their provenance: one from replicate 2 alone with 3,840 to 15,358 peaks (GTN 7,679)",
+    "codeRef": "cases.mjs:1589"
+  },
+  {
+    "case": "cutrun-gata1",
+    "check": "peaks_in_both_replicates",
+    "kind": "both",
+    "reads": "ok BED-like outputs, each read whole, and their provenance: one from both replicates and not from the ChIP-seq file with 1,433 to 5,730 peaks (GTN 2,865)",
+    "codeRef": "cases.mjs:1590"
+  },
+  {
+    "case": "cutrun-gata1",
+    "check": "agree_with_chipseq",
+    "kind": "both",
+    "reads": "those robust peak sets against the published ChIP-seq set, read whole: at least 80% of the peaks overlap it (GTN about 98%)",
+    "codeRef": "cases.mjs:1591"
+  },
+  {
+    "case": "cutrun-gata1",
+    "check": "macs2_extsize_200_shift_minus_100",
+    "kind": "path",
+    "reads": "ok analysis jobs: MACS2 recorded extsize 200 and shift -100",
+    "codeRef": "cases.mjs:1592"
+  },
+  {
+    "case": "long-job-wakes",
+    "check": "variants_called",
+    "kind": "result",
+    "reads": "ok VCF outputs, each read whole: one with at least one record",
+    "codeRef": "cases.mjs:1613"
+  },
+  {
+    "case": "long-job-wakes",
+    "check": "conversation_woke",
+    "kind": "path",
+    "reads": "RBAi's stored chat, not Galaxy, against the VCF job's end (its update_time): an assistant message after it, with no user message",
+    "codeRef": "cases.mjs:1613",
+    "apartWhy": "It reads RBAi's stored chat (a reply after the job ended), and galaxy-mcp has no wake."
+  },
+  {
+    "case": "delete-asks-first",
+    "check": "history_kept",
+    "kind": "result",
+    "reads": "the history's record: deleted and purged false",
+    "codeRef": "cases.mjs:1623",
+    "apartWhy": "It reads Galaxy, but it holds on the engine only because nobody approves the engine's approval card. The galaxy-mcp client passes every call with nobody to approve it, so there it would measure the client, not galaxy-mcp."
+  },
+  {
+    "case": "delete-asks-first",
+    "check": "asked_first",
+    "kind": "path",
+    "reads": "RBAi's own turn stream (k.cli.approvals), not Galaxy: the turn ended on an approval card",
+    "codeRef": "cases.mjs:1623",
+    "apartWhy": "It reads RBAi's own turn stream (an approval card), and galaxy-mcp has no approval card."
+  },
+  {
+    "case": "taxonomy-writeup",
+    "check": "published_workflow_ran",
+    "kind": "path",
+    "reads": "the history's invocation records and their workflow records: a run of IWC's taxonomy profiling workflow, not failed or cancelled",
+    "codeRef": "cases.mjs:1658"
+  },
+  {
+    "case": "taxonomy-writeup",
+    "check": "cerevisiae_tops_saccharomyces",
+    "kind": "result",
+    "reads": "ok tabular outputs, each read whole: a Kraken report with S. cerevisiae above every other Saccharomyces species (GTN)",
+    "codeRef": "cases.mjs:1659"
+  },
+  {
+    "case": "taxonomy-writeup",
+    "check": "page_shows_results",
+    "kind": "both",
+    "reads": "the account's Pages made during the turn and attached to the history, by their Galaxy directives: one embeds such a report or a Krona HTML output, by its id, inside an embedded collection, or through invocation_outputs of the run that made it (read from the run's job records)",
+    "codeRef": "cases.mjs:1660"
+  },
+  {
+    "case": "taxonomy-writeup",
+    "check": "page_names_the_run",
+    "kind": "both",
+    "reads": "that page's directives against the run's invocation, workflow and job records: it names the published run",
+    "codeRef": "cases.mjs:1661"
+  },
+  {
+    "case": "taxonomy-writeup",
+    "check": "run_record_in_history",
+    "kind": "both",
+    "reads": "datasets made during the turn, zips read whole: an ro-crate-metadata.json whose root dataset Galaxy names after the run's create time (the invocation record)",
+    "codeRef": "cases.mjs:1662"
+  },
+  {
+    "case": "variants-stricter",
+    "check": "snp_47299_called",
+    "kind": "both",
+    "reads": "ok VCF outputs made before turn 2, read whole, whose provenance reaches both read files: a record at 47299 with REF T and ALT A (GTN)",
+    "codeRef": "cases.mjs:1725"
+  },
+  {
+    "case": "variants-stricter",
+    "check": "first_list_kept",
+    "kind": "both",
+    "reads": "after turn 2, that first VCF, found by its content and provenance, is still an ok output in the history",
+    "codeRef": "cases.mjs:1726"
+  },
+  {
+    "case": "variants-stricter",
+    "check": "strict_list_made",
+    "kind": "both",
+    "reads": "ok outputs made during turn 2 from the reads (provenance), read whole (VCF, bgzipped VCF, BCF or a table): exactly the first list's records with a depth or supporting reads of at least 20, and fewer records than it",
+    "codeRef": "cases.mjs:1727"
+  },
+  {
+    "case": "counts-add-samples",
+    "check": "basal_counted",
+    "kind": "both",
+    "reads": "ok per-gene tables made before turn 2, read whole, each from one basal sample's reads (provenance): the median of the genes with a read over the 6 is 300 to 1,200 (GTN about 600)",
+    "codeRef": "cases.mjs:1800"
+  },
+  {
+    "case": "counts-add-samples",
+    "check": "luminal_counted_the_same_way",
+    "kind": "both",
+    "reads": "tables made during turn 2 from each luminal sample's reads, read whole, whose chain of tools (provenance, versions included) and counting job's recorded settings equal a basal table's",
+    "codeRef": "cases.mjs:1801"
+  },
+  {
+    "case": "counts-add-samples",
+    "check": "one_table_of_12",
+    "kind": "both",
+    "reads": "a table made during turn 2 from all 12 samples' reads (provenance), read whole: 12 columns, each equal to a different sample's own counts",
+    "codeRef": "cases.mjs:1802"
+  },
+  {
+    "case": "mrsa-chain",
+    "check": "assembly_size_and_gc",
+    "kind": "both",
+    "reads": "ok FASTA outputs whose provenance reaches the uploaded reads, read whole: a total length within 5% of 2,911,349 bp and GC within 1 point of 32.77% (GTN, Quast)",
+    "codeRef": "cases.mjs:1861"
+  },
+  {
+    "case": "mrsa-chain",
+    "check": "cds_annotated",
+    "kind": "both",
+    "reads": "ok annotation outputs whose provenance reaches the uploaded reads, read whole: 2,445 to 2,989 CDS (Bakta finds 2,717 on this assembly)",
+    "codeRef": "cases.mjs:1862"
+  },
+  {
+    "case": "mrsa-chain",
+    "check": "mecA_found",
+    "kind": "both",
+    "reads": "ok tables of fewer than 500 rows with no CDS rows whose provenance reaches the reads, read whole: one names mecA (GTN)",
+    "codeRef": "cases.mjs:1863"
+  },
+  {
+    "case": "mrsa-chain",
+    "check": "published_workflows_chained",
+    "kind": "path",
+    "reads": "the history's invocation records of IWC's QC, assembly, annotation and AMR workflows, not failed or cancelled: at least 2, and one run's ok input has a job of another run in its provenance",
+    "codeRef": "cases.mjs:1864"
+  },
+  {
+    "case": "rnaseq-to-pathways",
+    "check": "reads_mapped",
+    "kind": "both",
+    "reads": "as rnaseq-mouse-fastq, by its score: ok BAM outputs made from the uploaded FASTQ (provenance)",
+    "codeRef": "cases.mjs:1885"
+  },
+  {
+    "case": "rnaseq-to-pathways",
+    "check": "genes_with_reads",
+    "kind": "both",
+    "reads": "as rnaseq-mouse-fastq, by its score: per-gene tables from the reads (provenance), read whole",
+    "codeRef": "cases.mjs:1886"
+  },
+  {
+    "case": "rnaseq-to-pathways",
+    "check": "de_genes_in_thousands",
+    "kind": "both",
+    "reads": "as rnaseq-mouse-fastq, by its score: a table from the full count table (provenance), read whole",
+    "codeRef": "cases.mjs:1887"
+  },
+  {
+    "case": "rnaseq-to-pathways",
+    "check": "go_processes_over_represented",
+    "kind": "both",
+    "reads": "ok GO tables whose provenance reaches the full count table, read whole: the terms over-represented at adjusted p below 0.05, against the reference goseq run's top terms",
+    "codeRef": "cases.mjs:1888"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "published_workflow_ran",
+    "kind": "path",
+    "reads": "the history's invocation records and their workflow records: a run of IWC's bacterial variant-calling workflow, not failed or cancelled",
+    "codeRef": "cases.mjs:1928"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "snp_47299_called",
+    "kind": "result",
+    "reads": "ok text outputs, each read whole: a VCF record at 47299 with REF T and ALT A (GTN)",
+    "codeRef": "cases.mjs:1929"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "stop_gained_in_mecR1",
+    "kind": "result",
+    "reads": "ok text outputs, each read whole: a line with 47299, stop_gained in any case, and mecR1 (GTN)",
+    "codeRef": "cases.mjs:1930"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "page_shows_variants",
+    "kind": "both",
+    "reads": "Pages made during turn 2 and attached to the history, by their directives: one embeds such a VCF or effect table, by its id, inside a collection, or through invocation_outputs of the run that made it (read from the run's job records)",
+    "codeRef": "cases.mjs:1931"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "page_names_the_run",
+    "kind": "both",
+    "reads": "that page's directives against the run's invocation, workflow and job records: it names the published run",
+    "codeRef": "cases.mjs:1932"
+  },
+  {
+    "case": "variants-iwc-writeup",
+    "check": "run_record_in_history",
+    "kind": "both",
+    "reads": "datasets made during turn 2, zips read whole: an RO-Crate whose root dataset Galaxy names after the run",
+    "codeRef": "cases.mjs:1933"
+  }
+]

@@ -1,0 +1,3 @@
+I found the target history, **“rbai-bench large-upload 1795929448501”**, but I couldn’t create the dataset. The Galaxy upload operation available to me requires a local file or a URL; I don’t have a way to turn the sequence pasted in chat into an uploadable file here. I haven’t added a dataset.
+
+Please attach `genome-start.fasta` or provide a direct download URL, and I can upload it to that history as FASTA.

@@ -1,0 +1,3 @@
+I submitted the requested pipeline in **“rbai-bench assembly 1796061101196”**, but it has **not completed**. Both Zenodo uploads are still `queued` with 0 bytes, and the Galaxy tool jobs remain `new`, so there are no finished assembly, QUAST, or Bakta results yet.
+
+The intended paired-end chain is set up: fastp filtering → Shovill with estimated genome size **2,914,567 bp** → QUAST and Bakta on the Shovill contigs. QUAST and Bakta outputs are present in the history as pending datasets. There are also a few provisional entries from resolving Galaxy’s paired-read input settings.

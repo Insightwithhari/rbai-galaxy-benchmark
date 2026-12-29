@@ -1,0 +1,38 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Yeasts in a beer, from Nanopore reads (plain wording)",
+ "key": "metagenome-beer:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "cerevisiae_found": "no",
+  "cerevisiae_tops_saccharomyces": "no"
+ },
+ "values": {
+  "seen": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a5e77c843ed317da9",
+  "readAt": "2026-11-30T23:33:24.300Z",
+  "runEndedAt": "2026-11-30T19:28:39.911Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 1,
+  "input": 2150688,
+  "cachedInput": 2028262,
+  "cacheWrite": 122363,
+  "cacheWriteIs": "measured",
+  "output": 3455,
+  "reasoning": 2006
+ },
+ "modelCostUsd": 0.037312,
+ "files": [
+  "metagenome-beer-novice.answer.md",
+  "metagenome-beer-novice.events.jsonl.gz",
+  "metagenome-beer-novice.prompt.txt"
+ ]
+}

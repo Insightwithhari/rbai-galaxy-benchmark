@@ -1,0 +1,4 @@
+These are Illumina MiSeq paired reads of an MRSA isolate from a patient:
+https://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2
+https://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2
+Please put its genome together from the reads, check how good the result is, and find its genes. Work in my Galaxy history "rbai-bench assembly 1795974496122".

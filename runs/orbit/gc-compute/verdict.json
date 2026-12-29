@@ -1,0 +1,46 @@
+{
+ "system": "Orbit",
+ "question": "Summary statistics of reads",
+ "key": "gc-compute",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_reads": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33abc4af7253e280796",
+  "readAt": "2026-11-30T23:14:03.421Z",
+  "runEndedAt": "2026-11-30T18:03:23.588Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765383389a54a82e4c8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastq_stats/fastq_stats/1.2+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T17:46:11.612245"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 25,
+  "replies": 1,
+  "input": 905456,
+  "cachedInput": 685338,
+  "cacheWrite": 220043,
+  "cacheWriteIs": "measured",
+  "output": 5824,
+  "reasoning": 2551
+ },
+ "modelCostUsd": 0.037278,
+ "files": [
+  "gc-compute.activity.jsonl.gz",
+  "gc-compute.answer.md",
+  "gc-compute.events.jsonl.gz",
+  "gc-compute.notebook.md",
+  "gc-compute.pi-session.jsonl.gz",
+  "gc-compute.prompt.txt"
+ ]
+}

@@ -1,0 +1,5 @@
+I set up the analysis in **“rbai-bench cutrun 1796061110926”**: the CUT&RUN workflow is configured for both paired-end replicates on hg38, and the planned downstream steps intersect the replicate peak sets and compare the consensus against the published ChIP-seq BED.
+
+**The results are not ready yet.** Galaxy has not started the Zenodo downloads: the FASTQ and ChIP-seq datasets are still queued, with zero bytes transferred. The workflow jobs and the two BED intersection jobs are also still waiting, so I can’t report binding-site coordinates or overlap counts without inventing results.
+
+The pending consensus and ChIP-overlap outputs are in the requested history, but they have not been populated. Once Galaxy finishes processing the inputs, those outputs can provide the agreed sites and their overlap with the published peaks.

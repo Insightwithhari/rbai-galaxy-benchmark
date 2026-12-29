@@ -1,0 +1,3 @@
+The [original GFF](https://usegalaxy.eu/datasets/40160950115d555ef82e35496cc0a4d4) is verified: it has 3,462 data rows, includes gene and product attributes, and its `Wildtype` sequence region length matches the GenBank file. Galaxy nevertheless warned about its `gff` datatype, and the conversion job is auto-converting it to BED; I’m not treating that GTF as trustworthy.
+
+I submitted the same annotation as [GFF3](https://usegalaxy.eu/datasets/40160950115d555e1f177b455dbd9974) to preserve the attributes. That upload is pending; the R1 reads and reference FASTA are also still running. Variant calling remains blocked until these prerequisites are ready.

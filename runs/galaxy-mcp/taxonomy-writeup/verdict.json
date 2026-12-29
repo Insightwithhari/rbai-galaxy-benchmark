@@ -1,0 +1,89 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Yeasts in a beer, written up in Galaxy",
+ "key": "taxonomy-writeup",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "published_workflow_ran": "yes",
+  "cerevisiae_tops_saccharomyces": "yes",
+  "page_shows_results": "no",
+  "page_names_the_run": "no",
+  "run_record_in_history": "no"
+ },
+ "values": {
+  "runs": [
+   {
+    "id": "182943abc98a6c7d",
+    "state": "scheduled",
+    "name": "Taxonomy Profiling and Visualization with Krona"
+   }
+  ],
+  "keyDatasets": [
+   "40160950115d555e8638c2eafb84181d",
+   "40160950115d555e6da40c7a007e8175"
+  ],
+  "pages": [
+   {
+    "id": "d4bddbf09887f58f",
+    "directives": []
+   }
+  ],
+  "crates": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a24155488d9656416",
+  "readAt": "2026-12-01T02:07:40.525Z",
+  "runEndedAt": "2026-11-29T20:47:20.371Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765c60d1fe18fa53ab8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_text_file_with_recurring_lines/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:03:14.561624"
+   },
+   {
+    "id": "4838ba20a6d8676529dd07cd3ccc0100",
+    "tool": "toolshed.g2.bx.psu.edu/repos/crs4/taxonomy_krona_chart/taxonomy_krona_chart/2.7.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:49:22.839523"
+   },
+   {
+    "id": "4838ba20a6d8676540cdef6ed730d0f8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/krakentools_kreport2krona/krakentools_kreport2krona/1.2.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:49:22.775266"
+   },
+   {
+    "id": "4838ba20a6d867656621afb834046b0d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:49:22.692644"
+   },
+   {
+    "id": "4838ba20a6d86765161cc8c0ae76abd5",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T18:48:49.206205"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 37,
+  "replies": 1,
+  "input": 2900500,
+  "cachedInput": 2756574,
+  "cacheWrite": 143815,
+  "cacheWriteIs": "measured",
+  "output": 15292,
+  "reasoning": 10484
+ },
+ "modelCostUsd": 0.0532,
+ "files": [
+  "taxonomy-writeup.answer.md",
+  "taxonomy-writeup.events.jsonl.gz",
+  "taxonomy-writeup.prompt.txt"
+ ]
+}

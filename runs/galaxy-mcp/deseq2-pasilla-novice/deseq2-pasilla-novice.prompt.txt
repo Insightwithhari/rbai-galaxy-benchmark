@@ -1,0 +1,9 @@
+I have read counts per gene for seven fruit-fly cell samples: three where the pasilla gene was knocked down (GSM461179_treat_single, GSM461180_treat_paired, GSM461181_treat_paired) and four controls (GSM461176_untreat_single, GSM461177_untreat_paired, GSM461178_untreat_paired, GSM461182_untreat_single). The tables are at these links:
+https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts
+Which genes go up or down when pasilla is knocked down? Please do the work in a new Galaxy history called "rbai-bench deseq2-pasilla 1795928519464".

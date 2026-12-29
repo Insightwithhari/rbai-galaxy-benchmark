@@ -1,0 +1,3 @@
+I created the Galaxy history **“rbai-bench collection-input 1796061718381”** (ID: `11ac94870d0bb33a19aed2ecb0c8918a`), but I couldn’t complete the upload or analysis. The available upload interface here doesn’t accept FASTQ text pasted through the tool, and Galaxy denied permission to create a user tool to generate the files.
+
+As a result, there is **no collection ID or FastQC job state** to report.

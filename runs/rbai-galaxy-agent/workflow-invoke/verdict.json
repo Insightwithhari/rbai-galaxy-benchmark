@@ -1,0 +1,56 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Build a workflow and run it",
+ "key": "workflow-invoke",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "workflow_created": "yes",
+  "workflow_invoked_in_history": "yes",
+  "fastqc_ok": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ab97291216d354ada",
+  "readAt": "2026-12-01T02:06:05.878Z",
+  "runEndedAt": "2026-11-29T03:43:22.455Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867651397af0d050fe085",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T03:00:31.475764"
+   },
+   {
+    "id": "4838ba20a6d86765927a6a82f240fbb1",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-29T03:00:13.195693"
+   },
+   {
+    "id": "4838ba20a6d86765589b31d994bafaae",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-29T02:59:51.574649"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 4,
+  "input": 382212,
+  "cachedInput": 329995,
+  "cacheWrite": 37635,
+  "cacheWriteIs": "derived from the charge",
+  "output": 5129,
+  "reasoning": 2580
+ },
+ "modelCostUsd": 0.012027,
+ "files": [
+  "workflow-invoke.answer.md",
+  "workflow-invoke.events.jsonl.gz",
+  "workflow-invoke.prompt.txt"
+ ]
+}

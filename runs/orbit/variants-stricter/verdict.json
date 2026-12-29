@@ -1,0 +1,57 @@
+{
+ "system": "Orbit",
+ "question": "S. aureus differences, then a stricter list",
+ "key": "variants-stricter",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "no",
+  "first_list_kept": "no",
+  "strict_list_made": "no"
+ },
+ "values": {
+  "firstLists": [],
+  "strict": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aa21b3bf8aa854b2f",
+  "readAt": "2026-11-30T21:58:22.565Z",
+  "runEndedAt": "2026-11-30T16:49:26.377Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867657c2120ebea4cf80e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T15:00:14.113172"
+   },
+   {
+    "id": "4838ba20a6d867650fd9605100735ee4",
+    "tool": "CONVERTER_gff_to_bed_0",
+    "state": "ok",
+    "created": "2026-11-30T15:00:14.077535"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 58,
+  "replies": 2,
+  "input": 4582744,
+  "cachedInput": 2962338,
+  "cacheWrite": 1620235,
+  "cacheWriteIs": "measured",
+  "output": 27559,
+  "reasoning": 18537
+ },
+ "modelCostUsd": 0.245949,
+ "files": [
+  "variants-stricter.activity.jsonl.gz",
+  "variants-stricter.answer.md",
+  "variants-stricter.events.jsonl.gz",
+  "variants-stricter.notebook.md",
+  "variants-stricter.pi-session.jsonl.gz",
+  "variants-stricter.prompt-2.txt",
+  "variants-stricter.prompt.txt"
+ ]
+}

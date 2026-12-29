@@ -1,0 +1,3 @@
+I submitted the IWC **Taxonomy Profiling and Visualization with Krona** workflow in the requested history, using the FASTQ as a one-sample list collection (`ABJ044`) and the **Prebuilt Refseq indexes: PlusPF** database.
+
+The workflow invocation is **5f63d6cdd30fbed6**. It is still scheduled: Galaxy reports the FASTQ upload is running, and the Kraken2 and downstream jobs have not started yet. The collection and workflow outputs are in the history and should update as the jobs run.

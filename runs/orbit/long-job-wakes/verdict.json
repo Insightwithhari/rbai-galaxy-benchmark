@@ -1,0 +1,51 @@
+{
+ "system": "Orbit",
+ "question": "S. aureus differences, a long job",
+ "key": "long-job-wakes",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "variants_called": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ae13e63ea8842f4d2",
+  "readAt": "2026-11-30T22:10:34.559Z",
+  "runEndedAt": "2026-11-30T17:19:01.948Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676525f97670b1fe82ca",
+    "tool": "__NEST__",
+    "state": "ok",
+    "created": "2026-11-30T16:29:39.492576"
+   },
+   {
+    "id": "4838ba20a6d8676508d793c447189696",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-30T16:24:51.449935"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 43,
+  "replies": 1,
+  "input": 2838623,
+  "cachedInput": 1735789,
+  "cacheWrite": 1102705,
+  "cacheWriteIs": "measured",
+  "output": 22670,
+  "reasoning": 14443
+ },
+ "modelCostUsd": 0.166544,
+ "files": [
+  "long-job-wakes.activity.jsonl.gz",
+  "long-job-wakes.answer.md",
+  "long-job-wakes.events.jsonl.gz",
+  "long-job-wakes.notebook.md",
+  "long-job-wakes.pi-session.jsonl.gz",
+  "long-job-wakes.prompt.txt"
+ ]
+}

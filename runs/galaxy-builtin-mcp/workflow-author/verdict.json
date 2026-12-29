@@ -1,0 +1,36 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Write and save a workflow",
+ "key": "workflow-author",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "workflow_with_input_and_fastqc": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33af2f40a82e2826c5c",
+  "readAt": "2026-12-01T02:05:09.028Z",
+  "runEndedAt": "2026-11-30T18:32:03.094Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 92194,
+  "cachedInput": 77137,
+  "cacheWrite": 15036,
+  "cacheWriteIs": "measured",
+  "output": 1405,
+  "reasoning": 1006
+ },
+ "modelCostUsd": 0.003355,
+ "files": [
+  "workflow-author.answer.md",
+  "workflow-author.events.jsonl.gz",
+  "workflow-author.prompt.txt"
+ ]
+}

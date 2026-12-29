@@ -1,0 +1,83 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "Lysozyme ready for molecular dynamics (plain wording)",
+ "key": "md-lysozyme:novice",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "neutralised_with_8_chloride": "yes",
+  "minimised": "yes"
+ },
+ "values": {
+  "system": {
+   "dataset": "40160950115d555ea59250e2d11b1fb4",
+   "mol": {
+    "Protein_chain_A": 1,
+    "SOL": 158347,
+    "CL": 8
+   },
+   "ions": {
+    "chloride": 8,
+    "sodium": 0,
+    "net": 8
+   }
+  },
+  "integrators": [
+   "steep"
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a42c44c1ff7168c78",
+  "readAt": "2026-12-27T09:39:13.441Z",
+  "runEndedAt": "2026-12-04T01:17:38.864Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765bbe2be2727ac3553",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_em/gmx_em/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T23:48:41.418326"
+   },
+   {
+    "id": "4838ba20a6d86765eb65fb22b3027d26",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_solvate/gmx_solvate/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T23:48:34.109396"
+   },
+   {
+    "id": "4838ba20a6d86765e7ecfc9239e70ef3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T23:48:27.511757"
+   },
+   {
+    "id": "4838ba20a6d867658fbd74c22152b19a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_setup/gmx_setup/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T23:48:16.853239"
+   },
+   {
+    "id": "4838ba20a6d86765f88289efb7a9e76f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/pdbfixer/pdbfixer/1.8.1+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T23:48:11.670685"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 15,
+  "replies": 3,
+  "input": 315800,
+  "cachedInput": 234891,
+  "cacheWrite": 77707,
+  "output": 6651,
+  "reasoning": 3822
+ },
+ "modelCostUsd": 0.015707989800000002,
+ "files": [
+  "md-lysozyme-novice.answer.md",
+  "md-lysozyme-novice.events.jsonl.gz",
+  "md-lysozyme-novice.prompt.txt"
+ ]
+}

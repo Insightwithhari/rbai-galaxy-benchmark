@@ -1,0 +1,3 @@
+Created the Galaxy history **rbai-bench phylo 1795920559518** (`11ac94870d0bb33a8de1aa6fbab284ff`) and uploaded **p53.fasta** (`40160950115d555e017313f2d68fb892`), which is **ok**.
+
+I have not run the alignment or tree jobs. Galaxy’s tool search timed out and became unavailable for the rest of this turn, so I couldn’t verify a suitable aligner for the uploaded FASTA or submit either job. Thus, there are no alignment or tree job IDs or states to report yet. Reply **“continue”** and I can resume the tool search and analysis.

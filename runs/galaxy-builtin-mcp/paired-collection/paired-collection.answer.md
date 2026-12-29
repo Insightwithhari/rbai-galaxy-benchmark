@@ -1,0 +1,3 @@
+Both FASTQ files are in the history, and I kept them together in a **paired collection** (“dataset 1 and 2 (zipped)”), with the first file as forward and the second as reverse.
+
+FastQC has been submitted for both reads. **Both jobs are still queued**, so their reports aren’t ready yet. The FastQC tool interface here wouldn’t accept the paired collection as a single batch input, so I submitted one FastQC job per read rather than one collection-mapped run.

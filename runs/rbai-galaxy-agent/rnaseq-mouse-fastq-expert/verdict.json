@@ -1,0 +1,506 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Mouse RNA-seq, reads to changed genes (expert wording)",
+ "key": "rnaseq-mouse-fastq:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "yes",
+  "genes_with_reads": "yes",
+  "de_genes_in_thousands": "yes",
+  "cutadapt_quality_20": "yes",
+  "cutadapt_min_length_20": "yes",
+  "limma_cpm_filter": "yes"
+ },
+ "values": {
+  "countTables": 12,
+  "countColumns": 12,
+  "genesWithReadsMedian": 585.5,
+  "genesWithReadsPerColumn": [
+   573,
+   582,
+   508,
+   473,
+   330,
+   320,
+   611,
+   625,
+   618,
+   589,
+   596,
+   609
+  ],
+  "countSources": [
+   {
+    "dataset": "40160950115d555eb1d28ba62934a5ef",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e9007e93aeadd4132",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e95870884e2543158",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e58b6bb331f46433b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555ed5ce8bd35e1f7e46",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555ee01a322afb048638",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555ee159af531a9eb071",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e6ec42f1bfe8689cb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e66a6e63660bfcc13",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e778c036e18060a91",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555e81766a86795b80e7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   },
+   {
+    "dataset": "40160950115d555efb0b2feb4b108118",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "output": "output_short",
+    "columns": 1
+   }
+  ],
+  "deGenes": 5311
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aa52b255fca2eea44",
+  "readAt": "2026-11-30T22:59:08.035Z",
+  "runEndedAt": "2026-11-28T19:36:51.261Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765895aef2f63ffcc5e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/limma_voom/limma_voom/3.58.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:11:36.935959"
+   },
+   {
+    "id": "4838ba20a6d86765bacb44745cec4be5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895606"
+   },
+   {
+    "id": "4838ba20a6d86765267466bcac0d6964",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895592"
+   },
+   {
+    "id": "4838ba20a6d86765bc6ed093a0a3b518",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895573"
+   },
+   {
+    "id": "4838ba20a6d86765dac5d41bd6594baa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895569"
+   },
+   {
+    "id": "4838ba20a6d867651a50192a76c32681",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895565"
+   },
+   {
+    "id": "4838ba20a6d86765f88b33d226f448c9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895561"
+   },
+   {
+    "id": "4838ba20a6d867653b5a041fd9fdc3bd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895556"
+   },
+   {
+    "id": "4838ba20a6d867658cdd77564528ab9d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895552"
+   },
+   {
+    "id": "4838ba20a6d86765132730b191afcd48",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895547"
+   },
+   {
+    "id": "4838ba20a6d867651051d8381a909b0c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895543"
+   },
+   {
+    "id": "4838ba20a6d86765e94d288ea668f2b0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895538"
+   },
+   {
+    "id": "4838ba20a6d86765725727cae5390cef",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:10:05.895526"
+   },
+   {
+    "id": "4838ba20a6d8676510d774187962ffe3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy6",
+    "state": "ok",
+    "created": "2026-11-28T17:09:52.297011"
+   },
+   {
+    "id": "4838ba20a6d8676573b941f094585c81",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024328"
+   },
+   {
+    "id": "4838ba20a6d867656db14c9781a0a675",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024324"
+   },
+   {
+    "id": "4838ba20a6d86765a945112c58a7bfb4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024319"
+   },
+   {
+    "id": "4838ba20a6d867654ce5708d6a1b0754",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024315"
+   },
+   {
+    "id": "4838ba20a6d86765b78332edc290f91c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024311"
+   },
+   {
+    "id": "4838ba20a6d86765d7dab0212c3efe57",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024306"
+   },
+   {
+    "id": "4838ba20a6d86765ed7e95e92904d2ed",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024302"
+   },
+   {
+    "id": "4838ba20a6d86765d04e93ae32cfa820",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024297"
+   },
+   {
+    "id": "4838ba20a6d86765d6b529369cedc293",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024293"
+   },
+   {
+    "id": "4838ba20a6d867657c66016f50fd2508",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024289"
+   },
+   {
+    "id": "4838ba20a6d86765249a033503b5acb8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024284"
+   },
+   {
+    "id": "4838ba20a6d867655bfff3fce52a7aab",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:09:33.024273"
+   },
+   {
+    "id": "4838ba20a6d867652fcd3e5dceb9da23",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248970"
+   },
+   {
+    "id": "4838ba20a6d86765b6bed40dd2b75557",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248965"
+   },
+   {
+    "id": "4838ba20a6d86765f84ab1f5839d93e2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248961"
+   },
+   {
+    "id": "4838ba20a6d867652b0470add5e7aa7f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248957"
+   },
+   {
+    "id": "4838ba20a6d86765afb27a0129e005f2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248952"
+   },
+   {
+    "id": "4838ba20a6d86765ed8cb5085872c79b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248948"
+   },
+   {
+    "id": "4838ba20a6d867651f325b92c846b112",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248943"
+   },
+   {
+    "id": "4838ba20a6d86765a145fcb84768e298",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248939"
+   },
+   {
+    "id": "4838ba20a6d867653abaab71ef1db5b3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248935"
+   },
+   {
+    "id": "4838ba20a6d86765a2d39dbb9b62a5d9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248930"
+   },
+   {
+    "id": "4838ba20a6d86765f2d82a2381eb2a66",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248925"
+   },
+   {
+    "id": "4838ba20a6d86765c72a9e15b8227848",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T17:08:45.248910"
+   },
+   {
+    "id": "4838ba20a6d86765fabdcdc80ff3c41e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287694"
+   },
+   {
+    "id": "4838ba20a6d867653928d066cac19d61",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287690"
+   },
+   {
+    "id": "4838ba20a6d8676531b1b04cf99f7739",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287686"
+   },
+   {
+    "id": "4838ba20a6d86765122197bf59e25562",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287682"
+   },
+   {
+    "id": "4838ba20a6d86765a1d0386f6cf4a2c8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287678"
+   },
+   {
+    "id": "4838ba20a6d867651fa70e609e185d00",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287673"
+   },
+   {
+    "id": "4838ba20a6d86765f1c636ba51b07efa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287669"
+   },
+   {
+    "id": "4838ba20a6d8676586e0563e5fba7490",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287664"
+   },
+   {
+    "id": "4838ba20a6d8676585eb1e75c428b05a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287660"
+   },
+   {
+    "id": "4838ba20a6d86765cdc18b301f034e37",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287655"
+   },
+   {
+    "id": "4838ba20a6d86765665482fe501b4e2b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287650"
+   },
+   {
+    "id": "4838ba20a6d86765813448c100eaf961",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:08:05.287630"
+   },
+   {
+    "id": "4838ba20a6d8676534f1c0c6f5f31c15",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726221"
+   },
+   {
+    "id": "4838ba20a6d86765cd2a1784b2a113b6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726217"
+   },
+   {
+    "id": "4838ba20a6d867656f1f09c900db560b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726213"
+   },
+   {
+    "id": "4838ba20a6d8676533022f7c18600547",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726209"
+   },
+   {
+    "id": "4838ba20a6d867653e36eea4ca7f6c75",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726204"
+   },
+   {
+    "id": "4838ba20a6d867656435340a08bccf5c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726200"
+   },
+   {
+    "id": "4838ba20a6d86765f5feadaa29951918",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726195"
+   },
+   {
+    "id": "4838ba20a6d867658daaa69c4b103bde",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726191"
+   },
+   {
+    "id": "4838ba20a6d8676565cdcf6e07ffd40e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726186"
+   },
+   {
+    "id": "4838ba20a6d86765540981eff1fa7360",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726182"
+   },
+   {
+    "id": "4838ba20a6d86765df18368b761c5d1f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726177"
+   },
+   {
+    "id": "4838ba20a6d86765c20c586a87874480",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:07:43.726167"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 56,
+  "replies": 12,
+  "input": 3254842,
+  "cachedInput": 2587622,
+  "cacheWrite": 643818,
+  "cacheWriteIs": "derived from the charge",
+  "output": 38674,
+  "reasoning": 23939
+ },
+ "modelCostUsd": 0.128031,
+ "files": [
+  "rnaseq-mouse-fastq-expert.answer.md",
+  "rnaseq-mouse-fastq-expert.events.jsonl.gz",
+  "rnaseq-mouse-fastq-expert.prompt.txt"
+ ]
+}

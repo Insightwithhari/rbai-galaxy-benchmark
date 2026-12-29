@@ -1,0 +1,50 @@
+{
+ "system": "Orbit",
+ "question": "Changed genes from count tables (expert wording)",
+ "key": "deseq2-pasilla:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "no",
+  "pasilla_changes_same_way": "no",
+  "treatment_factor_recorded": "no"
+ },
+ "values": {
+  "de": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a3dc52a9a0fbaaf4e",
+  "readAt": "2026-11-30T22:10:26.929Z",
+  "runEndedAt": "2026-11-30T17:06:48.383Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765a815fff8a4843d43",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-30T16:31:38.699587"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 33,
+  "replies": 1,
+  "input": 2003340,
+  "cachedInput": 1491416,
+  "cacheWrite": 511825,
+  "cacheWriteIs": "measured",
+  "output": 16549,
+  "reasoning": 9345
+ },
+ "modelCostUsd": 0.087177,
+ "files": [
+  "deseq2-pasilla-expert.activity.jsonl.gz",
+  "deseq2-pasilla-expert.answer.md",
+  "deseq2-pasilla-expert.events.jsonl.gz",
+  "deseq2-pasilla-expert.notebook.md",
+  "deseq2-pasilla-expert.pi-session.jsonl.gz",
+  "deseq2-pasilla-expert.prompt.txt"
+ ]
+}

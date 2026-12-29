@@ -1,0 +1,3 @@
+I created the history page **“Mutant vs wildtype: variant effects and workflow provenance”** in your history. It contains the 20 variant records and predicted gene effects, the workflow invocation ID and settings, and embeds the annotated VCF, extracted effect table, and preprocessing/mapping report.
+
+**The RO-Crate archive itself is not attached.** The Galaxy operations available to me let me inspect the invocation and its outputs, but don’t expose an invocation RO-Crate export or a way to fetch that private archive into the history. I noted this limitation on the page rather than treating the page as a substitute for the crate.

@@ -1,0 +1,5 @@
+Created **rbai-bench qc 1795921101794**, a two-step reusable workflow with one FASTQ input and FastQC. Galaxy returned workflow ID `9ff29f67ad9e1d32`.
+
+I invoked it in history **rbai-bench wf 1795921101794** (`11ac94870d0bb33ab97291216d354ada`) on the uploaded `1.fastqsanger` dataset (`40160950115d555e1a5e6a1df4a8df5e`). The invocation is `579ad47c6fd718d7`, currently **new**; no QC results are available yet. Galaxy’s invocation response lists workflow ID `485cd409083732e2`, which differs from the ID returned when the workflow was created.
+
+I also need to disclose two accidental extra FastQC submissions on the same reads. They are still in state **new**: jobs `4838ba20a6d86765589b31d994bafaae` and `4838ba20a6d86765927a6a82f240fbb1`. An empty history named **irrelevant** (`11ac94870d0bb33a75c8529384724594`) was also created by mistake. I have left it in place.

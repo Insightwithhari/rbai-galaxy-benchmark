@@ -1,0 +1,68 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Align three sequences with MAFFT L-INS-i",
+ "key": "msa-linsi",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "linsi_recorded": "yes",
+  "aligned_3_sequences": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a5bd257b8c1fa2784",
+  "readAt": "2026-11-30T23:53:33.121Z",
+  "runEndedAt": "2026-11-30T18:22:25.895Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765307c04591bfa3d3d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:20.566152"
+   },
+   {
+    "id": "4838ba20a6d8676575f670b2988cb16f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:00.424276"
+   },
+   {
+    "id": "4838ba20a6d8676578f2c40c5e3d1150",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:05:26.590062"
+   },
+   {
+    "id": "4838ba20a6d86765b35fbe059d6fb217",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:04:42.895269"
+   },
+   {
+    "id": "4838ba20a6d86765be49e0c23a355cab",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:04:25.100465"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 25,
+  "replies": 1,
+  "input": 578550,
+  "cachedInput": 544058,
+  "cacheWrite": 34417,
+  "cacheWriteIs": "measured",
+  "output": 8681,
+  "reasoning": 5845
+ },
+ "modelCostUsd": 0.014091,
+ "files": [
+  "msa-linsi.answer.md",
+  "msa-linsi.events.jsonl.gz",
+  "msa-linsi.prompt.txt"
+ ]
+}

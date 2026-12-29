@@ -1,0 +1,1 @@
+The upload is verified. [1.bed](https://usegalaxy.eu/datasets/40160950115d555e2b5af6cd7f0aa361) is `ok`, recognized as BED on `hg38`, and contains 65 non-empty interval records in 4,202 bytes. I recorded the verification in the notebook.

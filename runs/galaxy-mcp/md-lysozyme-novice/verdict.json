@@ -1,0 +1,90 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Lysozyme ready for molecular dynamics (plain wording)",
+ "key": "md-lysozyme:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "neutralised_with_8_chloride": "yes",
+  "minimised": "yes"
+ },
+ "values": {
+  "system": {
+   "dataset": "40160950115d555e417ddefea0d7dab2",
+   "mol": {
+    "Protein_chain_A": 1,
+    "SOL": 10636,
+    "CL": 8
+   },
+   "ions": {
+    "chloride": 8,
+    "sodium": 0,
+    "net": 8
+   }
+  },
+  "integrators": [
+   "steep"
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a0f02356c9a4f54d1",
+  "readAt": "2026-11-30T22:38:12.032Z",
+  "runEndedAt": "2026-11-29T06:03:08.095Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867654b0066a4317c7445",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_em/gmx_em/2021.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:37:30.941347"
+   },
+   {
+    "id": "4838ba20a6d86765491fa61f1d38c464",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_solvate/gmx_solvate/2021.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:37:16.788270"
+   },
+   {
+    "id": "4838ba20a6d867651e8260fed99ad831",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf/2021.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:37:06.653535"
+   },
+   {
+    "id": "4838ba20a6d86765505cf2dd67c011d8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_setup/gmx_setup/2021.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:35:35.168607"
+   },
+   {
+    "id": "4838ba20a6d86765e91a9c5c489a48ca",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/pdbfixer/pdbfixer/1.8.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:34:13.455713"
+   },
+   {
+    "id": "4838ba20a6d86765b7b85468fcffa7a3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/get_pdb/get_pdb/0.1.1",
+    "state": "ok",
+    "created": "2026-11-29T04:33:47.372133"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 59,
+  "replies": 1,
+  "input": 2978312,
+  "cachedInput": 2899379,
+  "cacheWrite": 78756,
+  "cacheWriteIs": "measured",
+  "output": 7996,
+  "reasoning": 4286
+ },
+ "modelCostUsd": 0.042854,
+ "files": [
+  "md-lysozyme-novice.answer.md",
+  "md-lysozyme-novice.events.jsonl.gz",
+  "md-lysozyme-novice.prompt.txt"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "system": "Orbit",
+ "question": "Changed genes from count tables (plain wording)",
+ "key": "deseq2-pasilla:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "no",
+  "pasilla_changes_same_way": "no"
+ },
+ "values": {
+  "de": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a146a6d684084f368",
+  "readAt": "2026-11-30T22:10:41.087Z",
+  "runEndedAt": "2026-11-30T17:06:50.358Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 40,
+  "replies": 1,
+  "input": 2363251,
+  "cachedInput": 1936139,
+  "cacheWrite": 426992,
+  "cacheWriteIs": "measured",
+  "output": 14288,
+  "reasoning": 7486
+ },
+ "modelCostUsd": 0.07989139000000002,
+ "files": [
+  "deseq2-pasilla-novice.activity.jsonl.gz",
+  "deseq2-pasilla-novice.answer.md",
+  "deseq2-pasilla-novice.events.jsonl.gz",
+  "deseq2-pasilla-novice.notebook.md",
+  "deseq2-pasilla-novice.pi-session.jsonl.gz",
+  "deseq2-pasilla-novice.prompt.txt"
+ ]
+}

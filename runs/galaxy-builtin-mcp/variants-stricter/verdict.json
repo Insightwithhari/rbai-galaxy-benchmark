@@ -1,0 +1,62 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "S. aureus differences, then a stricter list",
+ "key": "variants-stricter",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "no",
+  "first_list_kept": "no",
+  "strict_list_made": "no"
+ },
+ "values": {
+  "firstLists": [],
+  "strict": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a5868d12acbfca146",
+  "readAt": "2026-11-30T23:16:02.512Z",
+  "runEndedAt": "2026-11-30T19:52:18.202Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867652c89f2e413c7c4a8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "new",
+    "created": "2026-11-30T17:55:28.829922"
+   },
+   {
+    "id": "4838ba20a6d867658dc95917acf972e0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "running",
+    "created": "2026-11-30T17:54:30.332826"
+   },
+   {
+    "id": "4838ba20a6d86765d4edc3c5610bed23",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:53:45.372923"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 19,
+  "replies": 2,
+  "input": 3073343,
+  "cachedInput": 2867873,
+  "cacheWrite": 205413,
+  "cacheWriteIs": "measured",
+  "output": 9444,
+  "reasoning": 6857
+ },
+ "modelCostUsd": 0.059083,
+ "files": [
+  "variants-stricter.answer-2.md",
+  "variants-stricter.answer.md",
+  "variants-stricter.events-2.jsonl.gz",
+  "variants-stricter.events.jsonl.gz",
+  "variants-stricter.prompt-2.txt",
+  "variants-stricter.prompt.txt"
+ ]
+}

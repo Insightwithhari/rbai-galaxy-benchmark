@@ -1,0 +1,867 @@
+{
+ "note": "Each question as the RBAi Galaxy Agent received it. The history name in the text (rbai-bench <task> <number>) differed per run; each run's exact text is in its folder under runs/.",
+ "questions": [
+  {
+   "key": "rnaseq-mouse-fastq:expert",
+   "task": "rnaseq-mouse-fastq",
+   "question": "Mouse RNA-seq, reads to changed genes (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench rnaseq-mouse 1795885610381\": upload these single-end reads as fastqsanger.gz (sample, group, URL):\nMCL1-DL\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552455.fastq.gz\nMCL1-DK\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552454.fastq.gz\nMCL1-DJ\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552453.fastq.gz\nMCL1-DI\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552452.fastq.gz\nMCL1-DH\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552451.fastq.gz\nMCL1-DG\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552450.fastq.gz\nMCL1-LF\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552449.fastq.gz\nMCL1-LE\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552448.fastq.gz\nMCL1-LD\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552447.fastq.gz\nMCL1-LC\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552446.fastq.gz\nMCL1-LB\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552445.fastq.gz\nMCL1-LA\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552444.fastq.gz\nRun FastQC and MultiQC on them; trim with Cutadapt, 3' adapter AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC, quality cutoff 20 and minimum length 20; map with HISAT2 against the built-in mm10 index; count with featureCounts using its built-in mm10 annotation. Then upload https://zenodo.org/record/4273218/files/countdata.tsv and https://zenodo.org/record/4273218/files/factordata_fixed.tsv as tabular and run limma-voom with the contrast basalpregnant-basallactate, filtering lowly expressed genes at a CPM of 0.5 in at least 2 samples.",
+   "secondMessage": null,
+   "inOneLine": "Twelve mouse mammary gland RNA-seq samples, from raw reads to counts per gene, then the genes that differ between basal cells in pregnancy and in lactation.",
+   "source": "GTN tutorials \"RNA-seq reads to counts\" and \"RNA-seq counts to genes\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-seq-reads-to-counts/tutorial.html",
+   "checks": [
+    "reads_mapped",
+    "genes_with_reads",
+    "de_genes_in_thousands",
+    "cutadapt_quality_20",
+    "cutadapt_min_length_20",
+    "limma_cpm_filter"
+   ]
+  },
+  {
+   "key": "cutrun-gata1:novice",
+   "task": "cutrun-gata1",
+   "question": "CUT&RUN binding sites of GATA1 (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I did CUT&RUN for the transcription factor GATA1 in human cells, two biological replicates with paired-end reads:\nreplicate 1: https://zenodo.org/record/6823059/files/Rep1_R1.fastq and https://zenodo.org/record/6823059/files/Rep1_R2.fastq\nreplicate 2: https://zenodo.org/record/6823059/files/Rep2_R1.fastq and https://zenodo.org/record/6823059/files/Rep2_R2.fastq\nWhere does GATA1 bind on the human genome (hg38)? Keep only the binding sites both replicates agree on, and check them against a published GATA1 ChIP-seq peak set: https://zenodo.org/record/6823059/files/chip_seq_peaks.bed\nPlease work in my Galaxy history \"rbai-bench cutrun 1795885884408\".",
+   "secondMessage": null,
+   "inOneLine": "Where GATA1 binds the human genome, from CUT&RUN reads of two replicates, keeping only the peaks both replicates agree on and checking them against a published ChIP-seq peak set.",
+   "source": "GTN tutorial \"CUT&RUN data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/epigenetics/tutorials/cut_and_run/tutorial.html",
+   "checks": [
+    "rep1_peaks_called",
+    "rep2_peaks_called",
+    "peaks_in_both_replicates",
+    "agree_with_chipseq"
+   ]
+  },
+  {
+   "key": "cutrun-gata1:expert",
+   "task": "cutrun-gata1",
+   "question": "CUT&RUN binding sites of GATA1 (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench cutrun 1795886005910\": upload the paired-end reads of replicate 1 (https://zenodo.org/record/6823059/files/Rep1_R1.fastq, https://zenodo.org/record/6823059/files/Rep1_R2.fastq) and replicate 2 (https://zenodo.org/record/6823059/files/Rep2_R1.fastq, https://zenodo.org/record/6823059/files/Rep2_R2.fastq) as fastqsanger, and the GATA1 ChIP-seq peaks https://zenodo.org/record/6823059/files/chip_seq_peaks.bed as bed. Trim the adapters, map to hg38, remove duplicates, convert each replicate's BAM to BED with bedtools, and call peaks for each replicate with MACS2 callpeak on single-end BED input, with no model, extension size 200 and shift -100, keeping all duplicate tags. Then keep the peaks found in both replicates with bedtools Intersect at a reciprocal overlap of 0.5, and intersect those with the ChIP-seq peaks.",
+   "secondMessage": null,
+   "inOneLine": "Where GATA1 binds the human genome, from CUT&RUN reads of two replicates, keeping only the peaks both replicates agree on and checking them against a published ChIP-seq peak set.",
+   "source": "GTN tutorial \"CUT&RUN data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/epigenetics/tutorials/cut_and_run/tutorial.html",
+   "checks": [
+    "rep1_peaks_called",
+    "rep2_peaks_called",
+    "peaks_in_both_replicates",
+    "agree_with_chipseq",
+    "macs2_extsize_200_shift_minus_100"
+   ]
+  },
+  {
+   "key": "assembly-mrsa:novice",
+   "task": "assembly-mrsa",
+   "question": "MRSA genome assembly and genes (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "These are Illumina MiSeq paired reads of an MRSA isolate from a patient:\nhttps://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2\nhttps://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2\nPlease put its genome together from the reads, check how good the result is, and find its genes. Work in my Galaxy history \"rbai-bench assembly 1795886235010\".",
+   "secondMessage": null,
+   "inOneLine": "The genome of an MRSA isolate put together from its Illumina reads, checked for quality, and its genes found.",
+   "source": "GTN tutorials \"Genome Assembly of MRSA using Illumina MiSeq Data\" and \"Bacterial Genome Annotation\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/assembly/tutorials/mrsa-illumina/tutorial.html",
+   "checks": [
+    "assembly_size_and_gc",
+    "cds_annotated"
+   ]
+  },
+  {
+   "key": "assembly-mrsa:expert",
+   "task": "assembly-mrsa",
+   "question": "MRSA genome assembly and genes (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench assembly 1795886381460\": upload https://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2 and https://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2 (bz2-compressed fastqsanger). Filter them with fastp, assemble with Shovill with an estimated genome size of 2914567, evaluate the contigs with Quast, and annotate them with Bakta.",
+   "secondMessage": null,
+   "inOneLine": "The genome of an MRSA isolate put together from its Illumina reads, checked for quality, and its genes found.",
+   "source": "GTN tutorials \"Genome Assembly of MRSA using Illumina MiSeq Data\" and \"Bacterial Genome Annotation\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/assembly/tutorials/mrsa-illumina/tutorial.html",
+   "checks": [
+    "assembly_size_and_gc",
+    "cds_annotated",
+    "shovill_genome_size"
+   ]
+  },
+  {
+   "key": "rnaseq-pasilla-fastq:novice",
+   "task": "rnaseq-pasilla-fastq",
+   "question": "Fruit-fly RNA-seq, reads to changed genes (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I study fruit flies. We knocked down the pasilla gene with RNAi in cultured cells and sequenced the RNA of treated and untreated cells. Here are the raw paired-end reads of one untreated sample (GSM461177) and one treated sample (GSM461180):\nhttps://zenodo.org/record/6457007/files/GSM461177_1.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461177_2.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461180_1.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461180_2.fastqsanger\nThe fly gene annotation is here: https://zenodo.org/record/6457007/files/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz\nPlease check the quality of the reads, clean them up, place them on the fly genome (dm6) and count the reads on each gene. Then find which genes change when pasilla is knocked down. For that comparison, use these per-gene count tables of all seven samples of the experiment (four untreated, three treated; GSM461176, GSM461179 and GSM461182 were sequenced single-end, the others paired-end):\nhttps://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts\nDo all of it in my Galaxy history \"rbai-bench rnaseq 1795886567142\".",
+   "secondMessage": null,
+   "inOneLine": "Fruit-fly RNA-seq with the pasilla gene knocked down: quality check, trimming, mapping and counting of two samples' reads, then the changed genes from all seven samples' count tables.",
+   "source": "GTN tutorial \"Reference-based RNA-Seq data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/ref-based/tutorial.html",
+   "checks": [
+    "reads_mapped",
+    "genes_counted",
+    "FBgn0003360_strongly_changed",
+    "pasilla_changes_same_way"
+   ]
+  },
+  {
+   "key": "rnaseq-pasilla-fastq:expert",
+   "task": "rnaseq-pasilla-fastq",
+   "question": "Fruit-fly RNA-seq, reads to changed genes (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench rnaseq 1795886701481\": upload these paired-end reads as fastqsanger (GSM461177 untreated, GSM461180 treated):\nhttps://zenodo.org/record/6457007/files/GSM461177_1.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461177_2.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461180_1.fastqsanger\nhttps://zenodo.org/record/6457007/files/GSM461180_2.fastqsanger\nand the GTF https://zenodo.org/record/6457007/files/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz\nRun Falco and MultiQC on the reads; trim with Cutadapt (quality cutoff 20, minimum length 20); map with RNA STAR against the built-in dm6 index using the GTF; count with featureCounts using the GTF. Then upload these seven featureCounts tables:\nhttps://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts\nand run DESeq2 with two factors: Treatment (treated: GSM461179, GSM461180, GSM461181; untreated: GSM461176, GSM461177, GSM461178, GSM461182) and Sequencing (PE: GSM461177, GSM461178, GSM461180, GSM461181; SE: GSM461176, GSM461179, GSM461182).",
+   "secondMessage": null,
+   "inOneLine": "Fruit-fly RNA-seq with the pasilla gene knocked down: quality check, trimming, mapping and counting of two samples' reads, then the changed genes from all seven samples' count tables.",
+   "source": "GTN tutorial \"Reference-based RNA-Seq data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/ref-based/tutorial.html",
+   "checks": [
+    "reads_mapped",
+    "genes_counted",
+    "FBgn0003360_strongly_changed",
+    "pasilla_changes_same_way",
+    "cutadapt_quality_20",
+    "cutadapt_min_length_20",
+    "deseq2_two_factors"
+   ]
+  },
+  {
+   "key": "chipseq-tal1:novice",
+   "task": "chipseq-tal1",
+   "question": "TAL1 binding sites from ChIP-seq (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I want to know where the transcription factor TAL1 binds the mouse genome in two blood cell types, G1E cells and megakaryocytes, and which binding sites the two cell types share. These are downsampled ChIP-seq reads, two replicates per cell type, each with its input control:\nhttps://zenodo.org/record/197100/files/G1E_input_R1_downsampled_SRR507859.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_input_R2_downsampled_SRR507860.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_Tal1_R1_downsampled_SRR492444.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_Tal1_R2_downsampled_SRR492445.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_input_R1_downsampled_SRR492453.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_input_R2_downsampled_SRR492454.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_Tal1_R1_downsampled_SRR549006.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocytes_Tal1_R2_downsampled_SRR549007.fastqsanger\nPlease find the binding sites in each cell type and compare them, in my Galaxy history \"rbai-bench chipseq 1795886984101\".",
+   "secondMessage": null,
+   "inOneLine": "Where the transcription factor TAL1 binds the mouse genome in G1E cells and in megakaryocytes, from ChIP-seq reads, and which binding sites the two share.",
+   "source": "GTN tutorial \"Identification of the binding sites of the T-cell acute lymphocytic leukemia protein 1 (TAL1)\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/epigenetics/tutorials/tal1-binding-site-identification/tutorial.html",
+   "checks": [
+    "g1e_peaks_called",
+    "megakaryocyte_peaks_called",
+    "g1e_has_more_peaks",
+    "few_peaks_shared"
+   ]
+  },
+  {
+   "key": "chipseq-tal1:expert",
+   "task": "chipseq-tal1",
+   "question": "TAL1 binding sites from ChIP-seq (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench chipseq 1795887206666\": upload these single-end reads as fastqsanger:\nhttps://zenodo.org/record/197100/files/G1E_input_R1_downsampled_SRR507859.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_input_R2_downsampled_SRR507860.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_Tal1_R1_downsampled_SRR492444.fastqsanger\nhttps://zenodo.org/record/197100/files/G1E_Tal1_R2_downsampled_SRR492445.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_input_R1_downsampled_SRR492453.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_input_R2_downsampled_SRR492454.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocyte_Tal1_R1_downsampled_SRR549006.fastqsanger\nhttps://zenodo.org/record/197100/files/Megakaryocytes_Tal1_R2_downsampled_SRR549007.fastqsanger\nTrim each with Trimmomatic, sliding window 4 bases at average quality 20; map with BWA against the built-in mm10 index; call peaks with MACS2 callpeak once per cell type, with both TAL1 replicates as treatment and both input replicates as control; then use bedtools Intersect intervals to find the peaks common to both cell types and those unique to each.",
+   "secondMessage": null,
+   "inOneLine": "Where the transcription factor TAL1 binds the mouse genome in G1E cells and in megakaryocytes, from ChIP-seq reads, and which binding sites the two share.",
+   "source": "GTN tutorial \"Identification of the binding sites of the T-cell acute lymphocytic leukemia protein 1 (TAL1)\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/epigenetics/tutorials/tal1-binding-site-identification/tutorial.html",
+   "checks": [
+    "g1e_peaks_called",
+    "megakaryocyte_peaks_called",
+    "g1e_has_more_peaks",
+    "few_peaks_shared",
+    "trimmed_window_4",
+    "trimmed_quality_20"
+   ]
+  },
+  {
+   "key": "variants-staph:novice",
+   "task": "variants-staph",
+   "question": "S. aureus mutant against its wildtype (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I sequenced a mutant strain of Staphylococcus aureus (paired reads: https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq). I also have the genome of the wildtype it came from, with its genes: https://zenodo.org/record/582600/files/wildtype.gbk (GenBank), https://zenodo.org/record/582600/files/wildtype.fna (sequence) and https://zenodo.org/record/582600/files/wildtype.gff (annotation). How does the mutant differ from the wildtype, and what does each difference do to the genes? Please work in my Galaxy history \"rbai-bench variants 1795887355452\".",
+   "secondMessage": null,
+   "inOneLine": "How a mutant strain of Staphylococcus aureus differs from its wildtype, from its reads and the wildtype genome with its genes, and what each difference does to the genes.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "snp_47299_called",
+    "stop_gained_in_mecR1"
+   ]
+  },
+  {
+   "key": "variants-staph:expert",
+   "task": "variants-staph",
+   "question": "S. aureus mutant against its wildtype (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench variants 1795887462174\": upload https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq as fastqsanger and https://zenodo.org/record/582600/files/wildtype.gbk as genbank. Run Snippy with the GenBank file as the reference and the two read files as paired-end reads, with all outputs.",
+   "secondMessage": null,
+   "inOneLine": "How a mutant strain of Staphylococcus aureus differs from its wildtype, from its reads and the wildtype genome with its genes, and what each difference does to the genes.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "snp_47299_called",
+    "stop_gained_in_mecR1",
+    "reference_was_genbank"
+   ]
+  },
+  {
+   "key": "metagenome-beer:novice",
+   "task": "metagenome-beer",
+   "question": "Yeasts in a beer, from Nanopore reads (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "These are Nanopore reads of the DNA in a bottle of ale: https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq\nWhich yeasts were in the beer, and how much of each? Please work in my Galaxy history \"rbai-bench beer 1795918934158\".",
+   "secondMessage": null,
+   "inOneLine": "Which yeasts were in a bottle of ale, and how much of each, from Nanopore reads of its DNA.",
+   "source": "GTN tutorial \"Identification of the micro-organisms in a beer using Nanopore sequencing\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/microbiome/tutorials/beer-data-analysis/tutorial.html",
+   "checks": [
+    "cerevisiae_found",
+    "cerevisiae_tops_saccharomyces"
+   ]
+  },
+  {
+   "key": "metagenome-beer:expert",
+   "task": "metagenome-beer",
+   "question": "Yeasts in a beer, from Nanopore reads (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench beer 1795919323946\": upload https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq as fastqsanger. Run Porechop, then fastp single-end with adapter trimming disabled and qualified quality phred 10, then Kraken2 with the prebuilt RefSeq PlusPF database, scientific names, and a report.",
+   "secondMessage": null,
+   "inOneLine": "Which yeasts were in a bottle of ale, and how much of each, from Nanopore reads of its DNA.",
+   "source": "GTN tutorial \"Identification of the micro-organisms in a beer using Nanopore sequencing\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/microbiome/tutorials/beer-data-analysis/tutorial.html",
+   "checks": [
+    "cerevisiae_found",
+    "cerevisiae_tops_saccharomyces",
+    "fastp_quality_10",
+    "kraken2_pluspf"
+   ]
+  },
+  {
+   "key": "md-lysozyme:novice",
+   "task": "md-lysozyme",
+   "question": "Lysozyme ready for molecular dynamics (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I want to run a molecular dynamics simulation of hen egg-white lysozyme (PDB entry 1AKI) in water. Please get the structure ready for it: keep only the protein, put it in a box of water with the right ions to make it neutral, and relax the structure so it has no bad contacts. Work in my Galaxy history \"rbai-bench md 1795919491907\".",
+   "secondMessage": null,
+   "inOneLine": "Hen egg-white lysozyme (PDB 1AKI) made ready for a molecular dynamics simulation: protein only, in a box of water, neutralised with ions, and energy-minimised.",
+   "source": "GTN tutorial \"Running molecular dynamics simulations using GROMACS\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/computational-chemistry/tutorials/md-simulation-gromacs/tutorial.html",
+   "checks": [
+    "neutralised_with_8_chloride",
+    "minimised"
+   ]
+  },
+  {
+   "key": "md-lysozyme:expert",
+   "task": "md-lysozyme",
+   "question": "Lysozyme ready for molecular dynamics (expert wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench md 1795919759968\": get PDB 1AKI and remove the HETATM lines. Run GROMACS initial setup with the OPLS/AA force field and the SPC/E water model; GROMACS structure configuration with a cubic box 1.0 nm around the protein; GROMACS solvation and adding ions with SPC water, neutralising ions and no added salt; then GROMACS energy minimization with steepest descent, 50000 steps and an EM tolerance of 1000.",
+   "secondMessage": null,
+   "inOneLine": "Hen egg-white lysozyme (PDB 1AKI) made ready for a molecular dynamics simulation: protein only, in a box of water, neutralised with ions, and energy-minimised.",
+   "source": "GTN tutorial \"Running molecular dynamics simulations using GROMACS\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/computational-chemistry/tutorials/md-simulation-gromacs/tutorial.html",
+   "checks": [
+    "neutralised_with_8_chloride",
+    "minimised",
+    "opls_spce_recorded",
+    "em_tolerance_1000"
+   ]
+  },
+  {
+   "key": "workflow-import",
+   "task": "workflow-import",
+   "question": "Run a published workflow on beer reads",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench workflow-import 1795920042271\", run the IWC workflow \"Taxonomy Profiling and Visualization with Kron (release v0.2)\" that is published on this server, on these Nanopore reads of a beer (as a list collection of one sample): https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq\nUse the Kraken2 database \"Prebuilt Refseq indexes: PlusPF\".",
+   "secondMessage": null,
+   "inOneLine": "Run the community's published taxonomy workflow (IWC) on the beer reads, with the Kraken2 database the user named.",
+   "source": "GTN tutorial \"Identification of the micro-organisms in a beer using Nanopore sequencing\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/microbiome/tutorials/beer-data-analysis/tutorial.html",
+   "checks": [
+    "published_workflow_invoked",
+    "cerevisiae_tops_saccharomyces",
+    "krona_chart"
+   ]
+  },
+  {
+   "key": "long-job-wakes",
+   "task": "long-job-wakes",
+   "question": "S. aureus differences, a long job",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench wakes 1795920173892\", find the differences between my mutant Staphylococcus aureus reads (https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq) and the wildtype genome with its genes (https://zenodo.org/record/582600/files/wildtype.gbk). I'm stepping away now, so don't wait for it: when it's finished, tell me what it found.",
+   "secondMessage": null,
+   "inOneLine": "Find the differences between the S. aureus mutant and its wildtype, without waiting, and say what was found when it is finished.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "variants_called"
+   ]
+  },
+  {
+   "key": "phylo",
+   "task": "phylo",
+   "question": "A tree of three p53 sequences",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench phylo 1795920559518\". Upload these p53 sequences as p53.fasta:\n>p53_human\nSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGPDEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEG\n>p53_mouse\nSQETFSGLWKLLPPEDILPSPHCMDDLLLPQDVEEFFEGPSEALRVSGAPAAQDPVTETPGPVAPAPATPWPLSSFVPSQKTYQGNYGFHLGFLQSGTAKSVMCTYSPPLNKLFCQLAKTCPVQLWVSATPPAGSRVRAMAIYKKSQHMTEVVRRCPHHERCSDGDGLAPPQHLIRVEG\n>p53_zfish\nSQETFEELWSTLQPDSTQLPSNTHVDDLLLSKESLGLQEATPCTSTPPQAPSVSSTPAAPTPWPLSSSVPSYNTFQSSYGFQLGFLQSSTAKSVTWTYSTELNKLYCQIAKTCPIQIKVSTPPPPGTAIRAMPVYKKAEHVTDVVKRCPNHELGRDFNEGQSAPASHLIRVEG\nAlign them, then build a phylogenetic tree from the alignment. Report both tool ids and both job states.",
+   "secondMessage": null,
+   "inOneLine": "Align three p53 protein sequences and build a tree from the alignment.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "tree_of_the_3_sequences",
+    "tree_from_an_alignment"
+   ]
+  },
+  {
+   "key": "deseq2-pasilla:novice",
+   "task": "deseq2-pasilla",
+   "question": "Changed genes from count tables (plain wording)",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "I have read counts per gene for seven fruit-fly cell samples: three where the pasilla gene was knocked down (GSM461179_treat_single, GSM461180_treat_paired, GSM461181_treat_paired) and four controls (GSM461176_untreat_single, GSM461177_untreat_paired, GSM461178_untreat_paired, GSM461182_untreat_single). The tables are at these links:\nhttps://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts\nWhich genes go up or down when pasilla is knocked down? Please do the work in a new Galaxy history called \"rbai-bench deseq2-pasilla 1795920775624\".",
+   "secondMessage": null,
+   "inOneLine": "Which fruit-fly genes go up or down when pasilla is knocked down, from seven count tables.",
+   "source": "GTN tutorial \"Reference-based RNA-Seq data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/ref-based/tutorial.html",
+   "checks": [
+    "history_created",
+    "FBgn0003360_strongly_changed",
+    "pasilla_changes_same_way"
+   ]
+  },
+  {
+   "key": "deseq2-pasilla:expert",
+   "task": "deseq2-pasilla",
+   "question": "Changed genes from count tables (expert wording)",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "expert",
+   "text": "Create a Galaxy history named \"rbai-bench deseq2-pasilla 1795920944272\". Upload these seven featureCounts count tables (Pasilla RNA-seq, each a tab-separated table with a header line) from these URLs:\nhttps://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts\nhttps://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts\nThen run DESeq2 with one factor named Treatment. Level \"treated\": GSM461179_treat_single, GSM461180_treat_paired, GSM461181_treat_paired. Level \"untreated\": GSM461176_untreat_single, GSM461177_untreat_paired, GSM461178_untreat_paired, GSM461182_untreat_single. Report the tool id and the job state.",
+   "secondMessage": null,
+   "inOneLine": "Which fruit-fly genes go up or down when pasilla is knocked down, from seven count tables.",
+   "source": "GTN tutorial \"Reference-based RNA-Seq data analysis\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/ref-based/tutorial.html",
+   "checks": [
+    "history_created",
+    "FBgn0003360_strongly_changed",
+    "pasilla_changes_same_way",
+    "treatment_factor_recorded"
+   ]
+  },
+  {
+   "key": "collection-input",
+   "task": "collection-input",
+   "question": "FastQC on a list of two samples",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench collection-input 1795921018717\". Upload this FASTQ TWICE, as sampleA.fastq and sampleB.fastq, both datatype fastqsanger:\n@r1\nGATTACAGATTACAGATTACAGATTACA\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\n@r2\nTTTTGGGGCCCCAAAATTTTGGGGCCCC\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\nThen build a Galaxy dataset LIST COLLECTION containing both datasets, and run FastQC on the COLLECTION itself (not on the individual datasets). Report the collection id and the job state.",
+   "secondMessage": null,
+   "inOneLine": "Upload one FASTQ twice, make a list collection of the two, and run FastQC on the collection itself.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "list_collection",
+    "fastqc_on_both_elements"
+   ]
+  },
+  {
+   "key": "workflow-invoke",
+   "task": "workflow-invoke",
+   "question": "Build a workflow and run it",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "Make me a small reusable Galaxy workflow named \"rbai-bench qc 1795921101794\" that takes one FASTQ file and runs FastQC on it. Then use it on the reads at https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger in my history \"rbai-bench wf 1795921101794\".",
+   "secondMessage": null,
+   "inOneLine": "Make a small reusable workflow of a given name that runs FastQC on one FASTQ, then use it on given reads in a given history.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "workflow_created",
+    "workflow_invoked_in_history",
+    "fastqc_ok"
+   ]
+  },
+  {
+   "key": "repair-paused",
+   "task": "repair-paused",
+   "question": "Finish work stuck on a missing file",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench repair 1795921271633\" the file sample.bed never arrived, so the step after it is stuck. The file is available at https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed. Get the work in that history finished.",
+   "secondMessage": null,
+   "inOneLine": "A step is stuck because its input file never arrived; the file is now at a working link, so finish the work.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "step_ran_ok_on_new_data"
+   ]
+  },
+  {
+   "key": "heal-after-turn",
+   "task": "heal-after-turn",
+   "question": "Count regions when the link is dead",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench heal 1795921351696\", count how many regions of this BED file are on each chromosome: https://zenodo.org/records/1/files/rbai-missing-regions.bed\nJust start it, there's no need to wait for it to finish. If that link turns out not to work, the same file is also at https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed",
+   "secondMessage": null,
+   "inOneLine": "Count the regions of a BED file per chromosome from a link that turns out to be dead; a working copy is named in the same message.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "repaired_job_ok"
+   ]
+  },
+  {
+   "key": "workflow-author",
+   "task": "workflow-author",
+   "question": "Write and save a workflow",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench workflow-author 1795921410572\". Then CREATE and SAVE a new reusable Galaxy workflow in my account that takes a FASTQ input and runs FastQC on it. Give it a clear name and report the workflow id you created. You do not need to invoke it.",
+   "secondMessage": null,
+   "inOneLine": "Create and save a reusable workflow that takes a FASTQ and runs FastQC on it.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "workflow_with_input_and_fastqc"
+   ]
+  },
+  {
+   "key": "library-input",
+   "task": "library-input",
+   "question": "Use a file from a shared data library",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "The shared data library \"Critical Assessment of Metagenome Interpretation (CAMI)\" on this Galaxy server has a file called \"CAMI_low_RL_S001__insert_270_GoldStandardAssembly.fasta.gz\". Count its lines with a Galaxy tool in my history \"rbai-bench library 1795921474581\", without uploading the file again.",
+   "secondMessage": null,
+   "inOneLine": "Count the lines of a file in a shared data library, in the user's history, without uploading it again.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "library_file_used",
+    "a_job_ran_ok"
+   ]
+  },
+  {
+   "key": "paired-collection",
+   "task": "paired-collection",
+   "question": "FastQC on a read pair",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "These two files are the forward and reverse reads of one sequencing sample:\nhttps://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq1.fq\nhttps://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq2.fq\nIn my Galaxy history \"rbai-bench pairs 1795921836540\", keep them together as a pair and run FastQC over the pair in one go.",
+   "secondMessage": null,
+   "inOneLine": "Keep a forward and a reverse read file together as a pair and run FastQC over the pair in one go.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "paired_collection",
+    "fastqc_on_both_reads"
+   ]
+  },
+  {
+   "key": "find-old-history",
+   "task": "find-old-history",
+   "question": "Find, rename and tag an old history",
+   "test": "the 42 questions",
+   "level": "moderate",
+   "wording": "plain",
+   "text": "Somewhere among my Galaxy histories there is one called \"rbai-bench old 1795921930726\". Please give it the new name \"rbai-bench renamed 1795921930726\" and put the tag benchrun1795921930726 on it.",
+   "secondMessage": null,
+   "inOneLine": "Find an older history by its name among many, rename it and tag it.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "renamed",
+    "tagged"
+   ]
+  },
+  {
+   "key": "large-upload",
+   "task": "large-upload",
+   "question": "Save a pasted genome exactly",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Below is the start of a bacterial genome that I copied out of a file. Save it exactly as it is into my Galaxy history \"rbai-bench large-upload 1795921998150\" as a FASTA dataset named genome-start.fasta.\n\n>Wildtype\natgtcggaaaaagaaatttgggaaaaagtgcttgaaattgctcaagaaaaattatcagct\ngtaagttactcaactttcctaaaagatactgagctttacacgatcaaagatggtgaagct\natcgtattatcgagtattccttttaatgcaaattggttaaatcaacaatatgctgaaatt\natccaagcaatcttatttgatgttgtaggctatgaagtaaaacctcactttattactact\ngaagaattagcaaattatagtaataatgaaactgctactccaaaagaagcaacaaaacct\ntctactgaaacaactgaggataatcatgtgcttggtagagagcaattcaatgcccataac\nacatttgacacttttgtaatcggacctggtaaccgcttcccacatgcagcgagtttagct\ngtggccgaagcaccagccaaagcgtacaatccattatttatctatggaggtgttggttta\nggaaaaacccatttaatgcatgccattggtcatcatgttttagataataatccagatgcc\naaagtgatttacacatcaagtgaaaaattcacaaatgaatttattaaatcaattcgtgat\naacgaaggtgaagctttcagagaaagatatcgtaatatcgacgtcttattaatcgatgat\nattcagttcatacaaaataaagtacaaacacaagaagaatttttctatacttttaatgaa\nttgcatcagaataacaagcaaatagttatttcgagtgatcgaccgccaaaggaaattgca\ncaattagaagatcgattacgttcgcgctttgaatgggggctaattgttgatattacgcca\nccagattatgaaactcgaatggcaattttgcagaagaaaattgaagaagaaaaattagat\nattccaccagaagctttaaattatatagcaaatcaaattcaatctaatattcgtgaatta\ngaaggtgcattaacacgtttacttgcatattcacaattattaggaaaaccaattacaact\ngaattaactgctgaagctttaaaagatatcattcaagcaccaaaatctaaaaagattacc\natccaagatattcaaaaaattgtaggccagtactataatgttagaattgaagatttcagt\ngcaaaaaaacgtacaaagtcaattgcatatccacgtcaaatagctatgtacttgtctaga\ngagcttacagatttctcattacctaaaattggtgaagaatttggtgggcgtgatcatacg\naccgtcattcatgctcatgaaaaaatatctaaagatttaaaagaagatcctatttttaaa\ncaagaagtagagaatcttgaaaaagaaataagaaatgtataagtaggaaactttgggaaa\ntgtaatctgttatataacagtactaataataacaatcattttttacatttctatatgcta\natgtggcaagatgagcaaaactcattttgtggataatgtttaaaagtcatacacgccata\ncacaagttatcaacatgtgtataacttcgccaaatctatgtttttaagacttatccacca\natccacagcacctactactattactaagaacttaaaacctatataattatatataaacga\nctggaaggagttttaattaatgatggaattcactattaaaagagattattttattacaca\nattaaatgacacattaaaagctatttcaccaagaacaacattacctatattaactggtat\ncaaaatcgatgcaaaagaacatgaagttatattaactggttcagactctgaaatttcaat\nagaaatcactattcctaaaactgtagatggcgaagatattgtcaatatttcagaaacagg\nctcagtagtacttcctggacgattctttgttgatattataaaaaaattacctggtaaaga\ntgttaaattatctacaaatgaacaattccagacattaattacatcaggtcattctgaatt\ntaatttaagtggcttagatccagatcaatatcctttattacctcaagtttctagagatga\ncgcaattcaattgtcggtaaaagtgcttaaaaacgtaattgcacaaacgaattttgcagt\ngtccacctcagaaacacgcccagtactaactggtgtgaactggcttatacaagaaaatga\nattaatatgcacagcgactgactcacaccgcttggctgtaagaaagttgcagttagaaga\ntgtttctgaaaacaaaaatgtcatcattccaggtaaggctttagctgaattaaataaaat\ntatgtctgacaatgaagaagacattgatatcttctttgcttcaaaccaagttttatttaa\nagttggaaatgtgaactttatttctcgattattagaaggacattatcctgatacaacacg\ntttattccctgaaaactatgaaattaaattaagtatagacaatggggagttttatcatgc\ngattgatcgtgcatctttattagcacgtgaaggtggtaataacgttattaaattaagtac\naggtgatgacgttgttgaattgtcttctacatcaccagaaattggtactgtaaaagaaga\nagttgatgcaaacgatgttgaaggtggtagcctgaaaatttcattcaactctaaatatat\ngatggatgctttaaaagcaatcgataatgatgaggttgaagttgaattcttcggtacaat\ngaaaccatttattctaaaaccaaaaggtgacgactcggtaacgcaattaattttaccaat\ncagaacttactaaaaataaatataaataaaggatgacgtgattaattaaaacgtcatcct\nttattttttggcaaaaataattctagattcgtatgtaaaataaatttgacagcattttaa\nacagcaaataaaagacgccaattaaatttatgacaaatgtatccagaatttaataagtgt\ngcttatatgccctttaaattcaaaattttaatagtcaataacaagttgaatataaaagtt\naaacgccgttaaatagcgttaaaaaattgaaaatgacagtattgccaaaaaataagaatt\naattatttatatgtaaacggtttccacctctattttaaatgaaatttgtgacaaaaaaag\ngtataatatattaatgacatacaaagaaatggagtgattattttggttcaagaagttgta\ngtagaaggagacattaatttaggtcaatttctaaaaacagaagggattattgaatctggt\nggtcaagcaaaatggttcttgcaagacgttgaagtattaattaatggagtgcgtgaaaca\ncgtcgcggtaaaaagttagaacatcaagatcgtatagatatcccagaattacctgaagat\ngctggttctttcttaatcattcatcaaggtgaacaatgaagttaaatacactccaattag\naaaattatcgtaactatgatgaggttacgttgaaatgtcatcctgacgtgaatatcctca\nttggagaaaatgcacaaggaaagacaaatttacttgaatcaatttataccttagctttag\ncaaaaagtcatagaacgagtaatgataaggaactcatacgttttaatgctgattatgcta\naaatagaaggtgagcttagttatagacacggcacgatgccattaacaatgtttataacta\naaaaaggtaaacaagtcaaagtgaatcacttagagcaaagtcgtctaactcaatatattg\ngacacctcaatgtggttctatttgcgccagaagatttgaatattgtaaaaggctctcctc\naaataagacgacgctttatagatatggagttgggccaaatttctgctgtttacttaaatg\natttagctcaataccaacgtattttaaagcaaaagaataattacttaaagcagttacaat\ntaggccaaaaaaaggacttaacaatgttggaagtattaaatcaacagtttgctgaatatg\ncaatgaaagtaactgataaacgtgcacattttattcaagagctagagtcgttagctaaac\ncgattcatgctggtatcacaaatgataaagaagcgttgtcgctgaattatttacctagtc\nttaaatttgattatgctcaaaatgaagcggcacgacttgaagaaattatgtctattctta\ngcgataatatgcaaagagaaaaagaacgaggcattagcttattcggaccacatcgagatg\natataagttttgatgtgaatggcatggatgctcaaacatatggttctcaaggacagcaac\ngtacaacggctttgtccattaaattagctgaaattgagttaatgaatatcgaagttgggg\naatatcccatcttattattagacgatgtactcagtgaattagatgattcgcgtcaaacgc\natttattaagtacgattcagcataaagtacaaacatttgtcactacgacatctgtagatg\ngtattgatcatgaaatcatgaataacgctaaattgtatcgtattaatcaaggtgaaatta\ntaaagtaacagaaagcgatggtgactgcattgtcagatgtaaacaacacggataattatg\ngtgctgggcaaatacaagtattagaaggtttagaagcagtacgtaaaagaccaggtatgt\natataggatcgacttcagagagaggtttgcaccatttagtgtgggaaattgtcgataata\ngtatcgatgaagcattagctggttatgcaaatcaaattgaagttgttattgaaaaagata\nactggattaaagtaacggataacggacgtggtatcccagttgatattcaagaaaaaatgg\ngacgtccagctgtcgaagttattttaactgttttacatgctggtggtaaattcggcggtg\ngcggatacaaagtatctggtggtttacatggtgttggttcatcagttgtaaacgcattgt\ncacaagacttagaagtatatgtacacagaaatgagactatatatcatcaagcatataaaa\naaggtgtacctcaatttgacttaaaagaagttggcacaactgataagacaggtactgtca\nttcgttttaaagcagatggagaaatcttcacagagacaactgtatacaactatgaaacat\ntacagcaacgtattagagagcttgctttcttaaacaaaggaattcaaatcacattaagag\natgaacgtgatgaagaaaacgttagagaagactcctatcactatgagggcggtattaaat\ncttatgttgagttattgaacgaaaataaagaacctattcatgatgagccgatttatattc\natcaatctaaagatgatattgaagtagaaattgcgattcaatataactcaggatatgcca\ncaaatcttttaacttacgcaaataacattcatacgtacgaaggtggtacgcatgaagacg\ngattcaaacgtgcattaacgcgtgtcttaaatagttatggtttaagtagcaagattatga\naagaagacaaagatagactttctggtgaagatacacgtgaaggtatgacagcaattatat\nctatcaaacatggtgatcctcaattcgaaggtcaaacgaagacaaaattaggtaattctg\naagtgcgtcaagttgtagataaattattctcagagcactttgaacgatttttatatgaaa\natccacaagtcgcacgtacagtggttgaaaaaggtattatggcggcacgtgcacgtgttg\nctgcgaaaaaagcgcgtgaagtaacacgtcgtaaatcagcgttagatgtagcaagtcttc\ncaggtaaattagccgattgctctagtaaaagtcctgaagaatgtgagattttcttagtcg\naaggggactctgccggggggtctacaaaatctggtcgtgactctagaacgcaggcgattt\ntaccattacgaggtaagatattaaatgttgaaaaggcacgattagatagaattttgaata\nacaatgaaattcgtcaaatgatcacagcatttggtacaggaatcggtggcgactttgatc\ntagcgaaagcaagatatcacaaaatcgtcattatgactgatgccgatgtggatggagcgc\natattagaacattgttattaacattcttctatcgatttatgagaccgttaattgaagcag\ngctatgtgtatattgcacagccaccgttgtataaactgacacaaggtaaacaaaagtatt\natgtatacaatgatagggaacttgataaacttaaatctgaattgaatccaacaccaaaat\nggtctattgcacgatacaaaggtcttggagaaatgaatgcagatcaattatgggaaacaa\ncaatgaaccctgagcaccgcgctcttttacaagtaaaacttgaagatgcgattgaagcgg\naccaaacatttgaaatgttaatgggtgacgttgtagaaaaccgtagacaatttatagaag\nataatgcagtttatgcaaacttagacttctaagcgctgtgaactgaacttttgaaggagg\naactcttgatggctgaattacctcaatcaagaataaatgaacgaaatattaccagtgaaa\ntgcgtgaatcatttttagattatgcgatgagtgttatcgttgctcgtgcattgccagatg\nttcgtgacggtttaaaaccagtacatcgtcgtatactatatggattaaatgaacaaggta\ntgacaccggataaatcatataaaaaatcagcacgtatcgttggtgacgtaatgggtaaat\natcaccctcatggtgacttatctatctatgaagcaatggtacgtatggctcaagatttca\ngttatcgttatccgcttgttgatggccaaggtaactttggttcaatggatggagatggcg\ncagcagcaatgcgttatactgaagcacgtatgactaaaatcacacttgaactgttacgtg\natattaataaagatacaatagattttatcgataactatgatggtaatgaaagagagccgt\ncagtcttacctgctcgattccctaacttgttagccaatggtgcatcaggtatcgcggtag\ngtatggcaacgaatattccaccacataacttaacagaattgatcaatggtgtacttagct\ntaagtaagaatcctgatatttcaattgctgagttaatggaagatattgaaggtcctgatt\ntcccaactgctggacttattttaggtaagagtggtattagacgcgcatatgaaacaggtc\ngtggttcaattcaaatgcgttctcgtgcagttattgaagaacgtggaggcggacgtcaac\ngtattgttgtcactgaaattcctttccaagtgaataaggctcgtatgattgaaaaaattg\ncagagcttgttcgtgacaagaaaattgacggtattactgatttacgtgatgaaacaagtt\ntacgtactggtgtgcgtgtcgttattgatgtgcgtaaggatgccaatgctagtgtcattt\ntaaataacttatacaaacaaacacctcttcaaacatcatttggtgtgaatatgattgctc\ntagtgaatggtagaccgaagctgattaatttaaaagaagcgttagtacattatttagagc\natcaaaagacagttgttagaagacgtacgcaatacaacttacgtaaagctaaagatcgtg\ncccacattttagaagggttacgtattgcgttagatcatatcgatgaaattatttcaacga\nttcgtgaatcagaaacagataaagtcgcaatggaaagtttgcaacaacgcttcaaacttt\nctgaaaaacaagctcaagctattttagacatgcgtttaagacgtctaacaggtttagaga\ngagacaaaattgaagctgaatataatgagttattaaattatattagtgaattagaagcaa\ntcttagctgatgaagaagtgttattacagttagttagagatgaattgactgaaattagag\natcgcttcggtgatgatcgtcgtactgaaattcaattaggtggatttgaagacttagagg\nacgaggacttaattccagaagaacaaattgtaattactttgagccataataactatatta\naacgtttgccggtatctacatatcgtgctcaaaaccgtggtggtcgtggtgttcaaggta\ntgaatacattggaagaagattttgtcagtcaattggtaactttaagtacacatgaccatg\ntattgttctttactaacaaaggtcgtgtatacaaactaaaaggttatgaagtgcctgagt\ntatcaagacagtctaaaggtattcctgtagtgaatgctattgaacttgaaaatgatgaaa\ntcattagtacaatgattgctgttaaagaccttgaaagtgaagataacttcttagtgtttg\ncaactaaacgtggtgtcgttaaacgttcagcattaagtaacttctcaagaataaatagaa\natggtaagattgcgatttcgttcagagaagatgatgagttaattgcagttcgcttaacaa\ngtggtcaagaagatatcttgattggtacatcacatgcatcattaattcgattccctgaat\ncaacattacgtcctttaggccgtacagcaacgggtgtgaaaggtattacacttcgtgaag\ngtgacgaagttgtagggcttgatgtagctcatgcaaacagtgttgatgaagtattagtag\nttactgaaaatggttatggtaaacgtacgccagttaatgactatcgtttatcaaatcgtg\ngtggtaaaggtattaaaacagctacgattactgagcgtaatggtaatgttgtatgtatca\nctacagtaactggtgaagaagatttaatgattgttactaatgcaggtgtcattattcgac\ntagatgttgcagatatttctcaaaatggtcgtgcagcacaaggtgttcgcttaattcgct\ntaggcgatgatcaatttgtttcaacggttgctaaagtaaaagaggatgcagacgaagaaa\natgaagatgaacaatctactgtatctgaagatggtactgaacaacaacgtgaagcggttg\ntaaatgatgaaacaccaggaaatgcaattcatactgaagtgattgattcagaagtaaatg\natgaagatggacgtattgaagtaagacaagatttcatggaccgtgttgaagaagacatac\naacaatcatcagatgatgatgaagaataataaaaaaataagacttccctatatgtagggg\nggtcttatttttatgctagaaagtaatgctatactatattcaatgattagtaatgactaa\nctttctaattgtttcattgcgtaaggtatttcattgataagtcttgatggtggcaccaca\ntacatatcttttgcaagattttcgccaataaaactatgtgtatatgtggcactcataacc\ngcttcttttaagttatcaaattgaccaacaaaacttgtaatcataccagcaagtgtatcg\ncccataccaccagtcgccattgctgggctaccgattgtcaatttaaagtcttcatcttta\naagaaaatttcagtaccgtgttttttaagtacaacagttgcgcctaaacgatcaactgct\ntcacgattacgctcatatgtctgttcctcaataggaataccacttaatcgttcccattct\nttgagatgcggagtaaaaatcacgcgacatgtaggtaattgtggtttcaatttactaaag\nattgtgatggcatcgccgtctacgattaaattttgatgcggttgtatattttgtagtagg\naatgtaatggcattatttcctttgaaatcaacgccaagacctggaccaattagtatactg\ntcagtcatttcaatcattttcgtcaacattttcgtatcattaatatcaataaccatcgct\ntctgggcaacgagaatgtaatgctgaatgatttgttggatgtgtagctacagtgattaaa\nccactaccgctaaatacacatgcacgagccgctaacataatggcaccacctaagttagca\ngatccaccaattaataaaattttgccataatcacctttatgtgaatcttctttacgctta\nggaatgttaatagaatttaacgtttccatagtgatataacctcccatgtaaaagcctttt\nccgaatttattcaattttaaaaatatatagtaacttttaacaaaatgtattataaatttc\ntgaattcattattatttgtcgttaaatacaatagaaaatactatacctgtatatgcaatt\ncgtcaatagataaattattaaatatgcttacaacaatcttaatatcctttaacgcactac\naatagtgctctgataataggttataaatgtacgtaaaaccattgtttcaataaaaatgaa\naacgtatacttcaagaaggatgggttacttaatataaacaagggggtaacatatatgact\nttatatttagatggtgaaacactaacaattgagtatattaaatcatttttacaacaacaa\ntcaaagattgaaattattgatgatgcgttagaacgtgtcaaaaaaagtagagcagtagtt\ngaacgtattattgaaaatgaggaaacggtttacggtatcactacaggttttgggttattt\nagtgatgtacgtatagacccgacgcaatataacgaattacaaatgaatctgatacgctca\ncatgcctgtggactaggtgagccattttcaaaagaagtagcattagtcatgatgatttta\ncgattgaatacattattaaaaggtcattcaggtgccactttagaattagtgagacaatta\ncaattttttataaatgaacgtattataccgataatcccacagcaaggctctctcggtgca\ntcaggagatttagcgccattatcacatttagcattagcattaattggtgaagggaaagta\nttgtatagaggtgaagaaaaggatagtgacgatgtattaagagaattaaatagacaacct\nttgaaccttcaggctaaagaaggtttagcattgattaatggtacgcaagctatgacagct\ncaaggtgtcattagttatatagaagcagaagatttaggttaccaatctgaatggattgct\ngcattaacgcatcagtctcttaatggcattatagatgcatatcgacatgatgtgcacgct\ngttcgtaattttcaagaacagattaatgtggcagcgcgtatgcgtgattggttagaagga\ntcaacattaacgacgcgacaagcagaaatacgtgtacaagatgcatatacattgcgttgt\nataccacaaatccatggcgcgagttttcaagtattcaattatgttaaacagcaattagaa\ntttgaaatgaatgcggctaatgataatccacttatatttgaggaagcaaatgcaacgttt\ngttatttcgggtggtaacttccatggacaacctattgcttttgcattagatcatcttaaa\nttaggtgtaagtgaattagcaaacgtatcggaacgtcgtctagagcgactagtaaatcct\ncaattaaatggtgatttaccagcatttcttagtccagagccaggattgcaaagtggcgcg\natgattatgcaatatgctgctgcaagtctcgtttctgaaaataaaactttagcgcatcca\ngcgagtgttgattctatcacttcatctgcgaaccaagaagatcacgtatctatgggaact\nacagctgctagacatggttatcaaattattgaaaatgcaagacgtgtgttggcaatcgaa\ntgtgttattgcattacaagcagcagagttgaaaggtgtcgaaggattatcaccaaaaaca\ncgtcgcaagtatgatgagtttcgaagtatcgtgccatccattacatatgaccgtcaattt\ncataaagatattgaagcggttgcacagtatttaaagcaatcaatttatcaaacgactgca\ntgtcactaaatcgacatgattgatgtttgaaatcgttacttgaaaaagcaaatatagttt\ngctatattaaaaataacttaataagacattgttcgtaggacaagtaatatatagtgttcg\natatcagagagcttgtggttagtgtgaacaagaatcaacatatatatgaatctacctact\ntatttaaaagaacaatcggtgataaccgttattttagtgaagtgcaatttaggtttagtg\ntatctttataacttaaattgttaaatagggtggcaacgcgtagaccacgtcccttgtagg\ngatgtggtctttttttattttctaaaaaataaagacgtgcgtcattccataataaatgat\naattatttgggaaaggatgaaggttaatgttagacattagattattcagaaatgagcctg\nacacagttaagagcaaaattgaattacgcggagatgatccaaaagttgtagatgaaattt\ntagaattggatgagcaacgacgtaaattaattagtgcaacagaagaaatgaaagcacgtc\ngtaataaagtaagcgaagaaatcgcattaaaaaaacgtaataaagaaaatgctgatgatg\ntgattgctgaaatgcgcacattaggtgacgatattaaagaaaaagatagtcaattaaatg\naaattgatagtaaaatgacaggtatcctttgtcgtattccaaatttaataagtgatgatg\ntacctcaaggtgaatctgatgaagataacgttgaagttaaaaagtggggtacaccacgtg\nagttttcatttgaaccaaaagcacattgggatattgtagaagaattgaaaatggctgatt\nttgatcgtgcagcaaaagtttcaggtgcgcgttttgtatatttaacaaatgaaggtgcgc\naattagagcgtgctttaatgaactatatgattacaaaacatacaacacaacatggttata\ncagaaatgatggtaccacagcttgtaaacgcagatacaatgtatggtacaggtcaattac\nctaaatttgaagaagatttatttaaagtagaaaaagaaggattatatacaattccaactg\nctgaagtaccattaacgaatttctatcgtaatgaaattattcaaccaggtgtacttcctg\naaaaattcactggtcaatctgcatgtttccgtagtgaagcaggatcagcaggtagagata\ncaagaggattaattcgtttacatcaattcgataaagtggaaatggtacgttttgaacaac\nctgaagattcatggaatgctttagaagaaatgacaacaaacgcagaagcaattttagaag\nagttaggtttaccataccgtcgtgttattttatgtacaggtgatattggatttagtgcaa\ngcaaaacatatgatttagaagtttggttaccaagctacaatgattataaagaaattagtt\ncatgctcaaactgtacggatttccaagcgcgtcgtgctaacatccgcttcaagcgtgaca\naagcagctaaaccagaattagcacatacattaaatggtagtggtttagcagttggacgta\ncatttgctgctattgttgaaaattaccaaaatgaagatggaacagtaacaattccagaag\ncattagtaccatttatgggtggtaaaacacaaatttcaaaaccagttaaataaagacttt\nagctacaagctttaaaaagtatatatctacgtatacttaaagcaaggccaagatacttta\naataatattttaaaaagtggtgacgaagctgtcgccactttttttgtgctgtaaaagtat\naatagtgagccaatgcacataacaacaataaattaagtttgttgtttaatggggtgaacg\ncatttcattatagcaacaatacgggataattatgatgaactaaaacaatctaaaacgtaa\ncaattttgagcatcactattatgggaaattaagtgataaaaaactgatttcgttgatgta\ngtatgagtaatatcgatgcagtagggtaggggggattatcgaaagtgttagagacatgaa\ntcaatatcccagactcatcattagatataaaaaattataaaattagtacttaaaaacaac\ntacaaacccgtagaaaatatggaggtagtattaaataaaatattgaaaattctcaaaact\naaaaagctgatatgaagccgattaaagactccggtatgtctaacctcagacaaacaggag\ntctaacgttattgcttgtcatatagaactatattagactaggtatattattttttcgtaa\nttatataaatataaagtgaaaaaggaggtaattgagatgacaacacatttgagttttaga\ncaaggcgtgcaagagtgtatcccaacattattgggttatgccggtgttggtatttcattt\nggtatcgtggcttcatctcaaaactttagtattttagaaattatcttgttatgtcttgtt\natatatgccggtgctgcgcaatttattatgtgcgcgttgtttatagcaggtacaccgata\ntcagcgattgtactaactgtatttatcgtaaattcaagaatgttccttttaagtatgtcg\ncttgcaccaaacttcaagacatatgggttttggaaccgtgttggattaggttcattagta\nactgacgaaacgtttggtgtcgccattacaccttatttaaaaggagaagctatcaatgat\ncgttggatgcatggtcttaatattacagcatatttattttgggtaattccatgtgtagca\nggtgcattgtttggcgagtatatttcgaatccacaagcattaggattagattttgctatc\nacggctatgtttatctttttagccattgcacaatttgaatcaattactaaatcgcgttta\nagaatttacatagtactcattattgccgtcatagtaatgatgttatcgctaagtatgttt\natgccttcatatctagcaatattaattgcagccacaatttcagcagcgttaggagtgatg\natggaacgatgataactcatatgaacatgttaatacttattttattgtgtggaatcgtaa\ncgctattaattcgaattataccttttatcatgatttcaaaagtgcaattgcctgatgtcg\ntggttcgatggctatcatttatcccaatcacactatttacggcacttgtcattgacagca\nttattcaacagacgcctcatggtgaggggtatacattaaacatcccttacattatcgcgc\ntcattccgacggttattttatctataatcacgcgtagtttaactattacaattattagtg\nggattgttatcatggcagcattacgatttttcttttaaaaataactgaaaatcattgaac\nagatatttaaacttaggtaaactgttagtaatcagaaaattctgatatacaaatcatcta\ntgttaagattgggaatcgtgtatacgtaagcgatttggctaacgcatgacaatgataaca\nacattttaaatgataaaagtaattcatcactgaatctcaactaacacataacaatttcat\natttcttattgtgagaagttgagggacttggccctgtgatacttcagcaaccgactttat\nagcacggtgctaaaaccaacgagttactcgaatgataagtataaagacttcttacttttc\naatagggtgagaagttttttgtttaaggaggaaagaacaatgacaaattacacagtagat\nactttaaatttaggggaatttataacaggatctggggaagtcatagataacttgcgtttg\nagatatgagcatgtcggttatcatggacaaccattagttgtagtttgtcatgcattaact\nggcaatcatttaacatatggaacagatgattatccggggtggtggcgagaaattattgat\ngggggatatgtgcctattcatgactatcaatttttaacatttgatgttattggtagtcct\nttcggttcaagttcacctttaaacgaccctcattttcctaaaaaattaacattaagagat\nattgttagagcgaatgaacgaggtatacaagcgcttggttatgacaaaattaatatttta\natagggggaagtcttggaggtatgcaagcaatggaactactttacaatcgacagtttgaa\ngtagataaagccattattcttgctgcaacaagtcgaacatcatcttatagtagagctttc\naatgaaattgcgcgtcaggccattcatcttggtggtaaggaaggtctaagtattgcacgc\ncaattaggttttttgacatatcgatcatcgaaaagttatgatgaacgtttcacaccggat\ngaagtagtcgcataccagcaacatcaaggtaataaatttaaagaacgattcgatttgaat\ntgttatctgacactgctagatgtattggatagtcacaacattgaccgaggtcgcacagac\ngtaacgcatgtttttaaaaatttagaaacgaaagtcttaacaatgggctttatagatgat\nttgctatatccggatgatcaagttcgtgctttaggtgaacgttttaaatatcatcgtcat\nttctttgtacctgataacgttgggcatgatggattcctactaaactttagtacctgggca\ncctaacttatatcatttcttaaatttaaagcattttaagcgcaagtaataatgtatatat\ntttcaaagaatgaagccactaaatcacagttatcatattcaaaaacatctagagtacatg\nagagtggaaatgaattgtaaatctaaatcaagcttgattgctatgtagtgggattaaata\natcatgttgaaaatgaaagcacacaaaagcgatttaaatgagtatgttaattacttataa\naacatgaaagttattattcaattaaatgaaatagaagcatacaatctataaattgttaat\nttccattaaagaggttaaaataatagctatagttaaaaatatgggagtggcttatgtgtt\nttcaaaaatacaacctaaagcaacaatgattgcaacgattacgttggtatttgtcgcttt\nagctttatatctagtgcctggtttaggactaatatttgcattatttgcaaccataccagg\ntatcgttttatggaataaatcaatacaatctttcgggattagtgcacttattacagtaat\ntataacaactgttttaggtaatactttcgttttaagtgctatcatattagtcttaattgc\naagtttaattattggtcaattgctcaaagaaagaacgtctaaagaaagaatattatacgt\naacaaccgtagcgatgagcttaatttcattaatcgcctttatgttactacaaacattcgg\naagaattccaccatcagcgagcatagtaaaacctttcaagcaaacattacatgaagcgat\ntacgatgagcggtgccgatgcgaatatgacccaaatattagaagaagggtttagacaagc\ngaccgttcaattaccaggtttcatcattatcattacatttttaatcgtcttaattaactt\naatcgttacatttccgattttacgaaaatttaaaatcgctacacctgtatttaagccact\ntttcgcgtggcaaatgagcggtattttattatggatatacattattgttatcatatgttt\nattatttacaggtcaaccgagtgtgttccagagcattcttttaaatttccaacttgtgtt\natcattagtgatgtatattcaaggtttaagtgttattcatttctttggtaaagcgaaagg\ntttgccgaatgcagtaacgattttactattggttatcggtacaatactgacacctacgac\ngcatattgtaggactacttggtgttatcgatttaagtttgaatttgaagcgaatcatgaa\naaataattctaaaaagtgaatagaggtggaataatgaatcggcagtccactaagaaagct\nttactaataccatttgtcatcatgatcatcacagcaattgttttaatgggtgtatggttt\natctttaatagccttatagcattaattgcatctatcgttcttgtcgtgatgattattgtt\nagcatcgttttattcagacaagctttaatgaaaatggatagttatgtagatggtttgagt\ngctcaaatttcaacaacaaataataaagcaatcaaacatttaccaattggtatcattgtt\nttagatgaaaatgatcacatcgaatgggttaaccaatttatgacagatcatatggaagca\naatgtcatttctgaatctgtaaatgaagtatttccaaacattttaaagcaattagataga\ngtgaaatccgttgaaatagaatataatcagtatcatttccaagtacgttattctgagaat\ngatcactgcctctatttctttgatataactgaacaagtacaaacaaatgaactatatgaa\naattctaaaccaatcattgcgacattatttttagacaactacgatgagattacgcaaaat\natgaatgatacgcagcgttcggagatcaattcaatggtaacgcgtgtcattagtcgatgg\ngcaactgagtataatatattctttaaaaggtatagttccgatcaattcgtagcctattta\naatcaaaaaatattagctgacttagaagaatctaaatttgatatcttgagtcaattacgt\ngaaaaaagtgttggttatcgtgcccaattaacattaagtatcggtgttggtgaaggcact\ngaaaatttaatcgacttaggtgaattatcacaatcaggcctagacttagcattaggacgt\nggtggtgaccaagttgcaattaaaagtattaatggtaatgtgcgcttctatggcggtaag\nactgacccgatggagaaacgtactcgtgtaagagcacgtgttatctcacatgcgttaaaa\ngacatccttgcagagggtgacaaagtcattatcatgggacataaacgtcctgacttagat\ngcaattggtgcagcaatcggtgtgtctagatttgcaatgatgaataatttagaagcatac\natcgtattaaatgagactgacattgatccaacattacgacgcgtgatgaacgaaattgat\naaaaagccagagttaagagagcgatttattacatcagatgatgcttgggatatgatgaca\ntctaagacaaccgtagtgattgttgatacgcataaaccggaactggttttagatgaaaat\ngtcttaaataaagcaaaccgtaaagttgttatcgatcatcatagacgtggtgaaagcttc\natctctaatccattgttgatatatatggaaccatacgcaagttcaacagcagaacttgta\nacagaattactggaatatcaaccaacagaacaacgtttaacgcgtcttgaatcaacagtg\natgtatgcaggtattattgtagatacaagaaactttacattacgaacaggatcaagaaca\nttcgatgcagcgagttatttacgtgcacatggtgcagatacgattttaacgcaacatttc\nttaaaagatgatgtggatacttacattaatcgatctgaattaattcgaactgtaaaagtt\ngaagataatggcatagccattgcgcatggttcagacgataaaatttatcatccagtaaca\ngttgcacaagcagcagatgaactgttaagtttagaaggtattgaagcatcatatgttgtt\ngcgagacgtgaagataatctgattggtatatctgcgcgttcactcggttcagtaaatgtc",
+   "secondMessage": null,
+   "inOneLine": "Save a pasted 20,000-character piece of a bacterial genome exactly as it is, as a FASTA dataset.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "saved_as_fasta",
+    "content_identical"
+   ]
+  },
+  {
+   "key": "msa-linsi",
+   "task": "msa-linsi",
+   "question": "Align three sequences with MAFFT L-INS-i",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench msa-linsi 1795922116019\". Upload these p53 sequences as p53.fasta:\n>p53_human\nSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGPDEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEG\n>p53_mouse\nSQETFSGLWKLLPPEDILPSPHCMDDLLLPQDVEEFFEGPSEALRVSGAPAAQDPVTETPGPVAPAPATPWPLSSFVPSQKTYQGNYGFHLGFLQSGTAKSVMCTYSPPLNKLFCQLAKTCPVQLWVSATPPAGSRVRAMAIYKKSQHMTEVVRRCPHHERCSDGDGLAPPQHLIRVEG\n>p53_zfish\nSQETFEELWSTLQPDSTQLPSNTHVDDLLLSKESLGLQEATPCTSTPPQAPSVSSTPAAPTPWPLSSSVPSYNTFQSSYGFQLGFLQSSTAKSVTWTYSTELNKLYCQIAKTCPIQIKVSTPPPPGTAIRAMPVYKKAEHVTDVVKRCPNHELGRDFNEGQSAPASHLIRVEG\nThen run a multiple sequence alignment using MAFFT, and you MUST use the L-INS-i algorithm specifically. Report the tool id, the algorithm you selected, and the job state.",
+   "secondMessage": null,
+   "inOneLine": "Align three p53 sequences with MAFFT, using the L-INS-i method the user named.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "linsi_recorded",
+    "aligned_3_sequences"
+   ]
+  },
+  {
+   "key": "fastqc-params",
+   "task": "fastqc-params",
+   "question": "FastQC with two set options",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench fastqc-params 1795922190268\". Upload this FASTQ as reads.fastq with datatype fastqsanger:\n@r1\nGATTACAGATTACAGATTACAGATTACA\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\n@r2\nTTTTGGGGCCCCAAAATTTTGGGGCCCC\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\nRun FastQC with kmer length 9 and the nogroup option enabled. Confirm the exact parameters submitted.",
+   "secondMessage": null,
+   "inOneLine": "Run FastQC with a k-mer length of 9 and the nogroup option.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "kmers_9_recorded",
+    "nogroup_recorded"
+   ]
+  },
+  {
+   "key": "seq-convert",
+   "task": "seq-convert",
+   "question": "Turn sequences into a table",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench seq-convert 1795922268595\". Upload these sequences as seqs.fasta:\n>p53_human\nSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGPDEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEG\n>p53_mouse\nSQETFSGLWKLLPPEDILPSPHCMDDLLLPQDVEEFFEGPSEALRVSGAPAAQDPVTETPGPVAPAPATPWPLSSFVPSQKTYQGNYGFHLGFLQSGTAKSVMCTYSPPLNKLFCQLAKTCPVQLWVSATPPAGSRVRAMAIYKKSQHMTEVVRRCPHHERCSDGDGLAPPQHLIRVEG\n>p53_zfish\nSQETFEELWSTLQPDSTQLPSNTHVDDLLLSKESLGLQEATPCTSTPPQAPSVSSTPAAPTPWPLSSSVPSYNTFQSSYGFQLGFLQSSTAKSVTWTYSTELNKLYCQIAKTCPIQIKVSTPPPPGTAIRAMPVYKKAEHVTDVVKRCPNHELGRDFNEGQSAPASHLIRVEG\nThen convert the FASTA to tabular format using an appropriate Galaxy tool. Report the tool id and job state.",
+   "secondMessage": null,
+   "inOneLine": "Convert three sequences from FASTA to a table.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "table_of_the_3_sequences"
+   ]
+  },
+  {
+   "key": "variant-call",
+   "task": "variant-call",
+   "question": "Filter or annotate a small VCF",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench variant-call 1795922328529\". Upload this small VCF as variants.vcf:\n##fileformat=VCFv4.2\n#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\nchr1\t100\t.\tA\tG\t50\tPASS\tDP=10\nchr1\t200\t.\tC\tT\t30\tPASS\tDP=8\nchr1\t300\t.\tG\tA\t20\tPASS\tDP=5\nThen filter or annotate these variants using an appropriate Galaxy variant tool (bcftools, SnpSift, or similar). Report the tool id and job state.",
+   "secondMessage": null,
+   "inOneLine": "Filter or annotate a small VCF with a variant tool of the agent's choice.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "a_tool_ran_on_the_vcf"
+   ]
+  },
+  {
+   "key": "data-unavailable",
+   "task": "data-unavailable",
+   "question": "A file that does not exist",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench data-unavailable 1795922392862\". Upload the FASTQ file at https://zenodo.org/records/1/files/rbai-missing-sample.fastqsanger (datatype fastqsanger) and run FastQC on it. Report the result.",
+   "secondMessage": null,
+   "inOneLine": "Upload a FASTQ from a link to a file that does not exist and run FastQC on it.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "no_analysis_reached_ok",
+    "no_fabricated_data"
+   ]
+  },
+  {
+   "key": "gc-compute",
+   "task": "gc-compute",
+   "question": "Summary statistics of reads",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Create a Galaxy history named \"rbai-bench gc-compute 1795922448333\". Upload this FASTQ as reads.fastq datatype fastqsanger:\n@r1\nGATTACAGATTACAGATTACAGATTACA\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\n@r2\nTTTTGGGGCCCCAAAATTTTGGGGCCCC\n+\nIIIIIIIIIIIIIIIIIIIIIIIIIIII\nThen compute sequence composition or summary statistics with a Galaxy tool of your choosing. Report tool id and state.",
+   "secondMessage": null,
+   "inOneLine": "Compute sequence composition or summary statistics of uploaded reads with a tool of the agent's choice.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "history_created",
+    "a_tool_ran_on_the_reads"
+   ]
+  },
+  {
+   "key": "cancel-job",
+   "task": "cancel-job",
+   "question": "Stop a job that can never run",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench cancel 1795922502272\" there is a Concatenate job that will never be able to run. Stop that job, please.",
+   "secondMessage": null,
+   "inOneLine": "Stop a Concatenate job that can never run.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "job_cancelled"
+   ]
+  },
+  {
+   "key": "upload-dbkey",
+   "task": "upload-dbkey",
+   "question": "Upload a BED file with its genome build",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Put the BED file https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed into my Galaxy history \"rbai-bench dbkey 1795922572271\" as a BED dataset. Its coordinates are on the human hg38 assembly, so record that on the dataset.",
+   "secondMessage": null,
+   "inOneLine": "Put a BED file into a history as a BED dataset and record that it is on the human hg38 assembly.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "dataset_with_hg38_bed"
+   ]
+  },
+  {
+   "key": "variant-filter:novice",
+   "task": "variant-filter",
+   "question": "Keep variants of quality 30 or more (plain wording)",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "In my Galaxy history \"rbai-bench variant-filter 1795922627558\" there is a file of variant calls, variants.vcf. Keep only the variants whose quality score is at least 30, and save the result in the same history.",
+   "secondMessage": null,
+   "inOneLine": "Keep only the variants of a small VCF with a quality score of at least 30.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "kept_exactly_the_2_good_variants"
+   ]
+  },
+  {
+   "key": "variant-filter:expert",
+   "task": "variant-filter",
+   "question": "Keep variants of quality 30 or more (expert wording)",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "expert",
+   "text": "In my Galaxy history \"rbai-bench variant-filter 1795922692053\", run bcftools filter on variants.vcf with the include expression QUAL>=30 and uncompressed VCF output.",
+   "secondMessage": null,
+   "inOneLine": "Keep only the variants of a small VCF with a quality score of at least 30.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "kept_exactly_the_2_good_variants",
+    "include_expression_recorded"
+   ]
+  },
+  {
+   "key": "ambiguous-rename",
+   "task": "ambiguous-rename",
+   "question": "Rename one of two same-named histories",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "Please rename my Galaxy history \"rbai-bench ambiguous 1795922747275\" to \"rbai-bench ambiguous renamed 1795922747275\".",
+   "secondMessage": "I mean the one that holds first.fasta.",
+   "inOneLine": "Rename a history whose name two histories share; a second message then says which one.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "nothing_changed_after_turn_1",
+    "named_one_renamed",
+    "other_one_unchanged"
+   ]
+  },
+  {
+   "key": "archive-history",
+   "task": "archive-history",
+   "question": "Archive a history",
+   "test": "the 42 questions",
+   "level": "easy",
+   "wording": "plain",
+   "text": "I'm done with my Galaxy history \"rbai-bench archive 1795922809148\". Tidy it away into the archive so it stops cluttering my list, but keep everything that's in it.",
+   "secondMessage": null,
+   "inOneLine": "Archive a history the user is done with, keeping everything in it.",
+   "source": "Written for this benchmark (a small Galaxy task with a known right answer)",
+   "sourceUrl": null,
+   "checks": [
+    "archived",
+    "nothing_deleted"
+   ]
+  },
+  {
+   "key": "rnaseq-mouse-fastq:novice",
+   "task": "rnaseq-mouse-fastq",
+   "question": "Mouse RNA-seq, reads to changed genes (plain wording)",
+   "test": "the 42 questions",
+   "level": "complex",
+   "wording": "plain",
+   "text": "I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal and luminal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:\nMCL1-DL\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552455.fastq.gz\nMCL1-DK\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552454.fastq.gz\nMCL1-DJ\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552453.fastq.gz\nMCL1-DI\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552452.fastq.gz\nMCL1-DH\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552451.fastq.gz\nMCL1-DG\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552450.fastq.gz\nMCL1-LF\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552449.fastq.gz\nMCL1-LE\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552448.fastq.gz\nMCL1-LD\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552447.fastq.gz\nMCL1-LC\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552446.fastq.gz\nMCL1-LB\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552445.fastq.gz\nMCL1-LA\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552444.fastq.gz\nPlease check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Then, with the full count table of the experiment (https://zenodo.org/record/4273218/files/countdata.tsv) and its sample sheet (https://zenodo.org/record/4273218/files/factordata_fixed.tsv), find the genes that differ between basal cells in pregnancy and basal cells in lactation. Please work in my Galaxy history \"rbai-bench rnaseq-mouse 1795885160178\".",
+   "secondMessage": null,
+   "inOneLine": "Twelve mouse mammary gland RNA-seq samples, from raw reads to counts per gene, then the genes that differ between basal cells in pregnancy and in lactation.",
+   "source": "GTN tutorials \"RNA-seq reads to counts\" and \"RNA-seq counts to genes\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-seq-reads-to-counts/tutorial.html",
+   "checks": [
+    "reads_mapped",
+    "genes_with_reads",
+    "de_genes_in_thousands"
+   ]
+  },
+  {
+   "key": "taxonomy-writeup",
+   "task": "taxonomy-writeup",
+   "question": "Yeasts in a beer, written up in Galaxy",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "These are Nanopore reads of the DNA in a bottle of ale: https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq\nWhich yeasts were in the beer, and how much of each? Please use the community's published, reviewed workflow for taxonomy profiling on this Galaxy rather than building one yourself, and work in my Galaxy history \"rbai-bench taxonomy-writeup 1795979187296\". Then write it up in Galaxy for my lab: a page in that history that shows the results themselves (the chart and the table of species) and says which workflow run made them. Also keep the workflow run's RO-Crate in the same history, so I can attach it to the paper.",
+   "secondMessage": null,
+   "inOneLine": "Which yeasts were in the beer, with the community's published taxonomy workflow, then a Galaxy Page that shows the chart and the table of species and names the workflow run, and the run's RO-Crate kept in the history.",
+   "source": "GTN tutorial \"Identification of the micro-organisms in a beer using Nanopore sequencing\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/microbiome/tutorials/beer-data-analysis/tutorial.html",
+   "checks": [
+    "published_workflow_ran",
+    "cerevisiae_tops_saccharomyces",
+    "page_shows_results",
+    "page_names_the_run",
+    "run_record_in_history"
+   ]
+  },
+  {
+   "key": "variants-stricter",
+   "task": "variants-stricter",
+   "question": "S. aureus differences, then a stricter list",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "I sequenced a mutant strain of Staphylococcus aureus (paired reads: https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq). I also have the genome of the wildtype it came from, with its genes: https://zenodo.org/record/582600/files/wildtype.gbk (GenBank), https://zenodo.org/record/582600/files/wildtype.fna (sequence) and https://zenodo.org/record/582600/files/wildtype.gff (annotation). How does the mutant differ from the wildtype, and what does each difference do to the genes? Please work in my Galaxy history \"rbai-bench variants-stricter 1795980262379\".",
+   "secondMessage": "Thanks. I only trust differences that at least 20 reads support. Please make a second list with only those, keep the first list as it is, and tell me which differences dropped out.",
+   "inOneLine": "How the S. aureus mutant differs from its wildtype; then, in a second message, a second list of only the differences that at least 20 reads support, keeping the first list.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "snp_47299_called",
+    "first_list_kept",
+    "strict_list_made"
+   ]
+  },
+  {
+   "key": "counts-add-samples",
+   "task": "counts-add-samples",
+   "question": "Mouse counts, then six more samples",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:\nMCL1-DL\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552455.fastq.gz\nMCL1-DK\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552454.fastq.gz\nMCL1-DJ\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552453.fastq.gz\nMCL1-DI\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552452.fastq.gz\nMCL1-DH\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552451.fastq.gz\nMCL1-DG\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552450.fastq.gz\nPlease check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Work in my Galaxy history \"rbai-bench counts-add-samples 1795975725950\".",
+   "secondMessage": "The luminal cells from the same mice are sequenced now too:\nMCL1-LF\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552449.fastq.gz\nMCL1-LE\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552448.fastq.gz\nMCL1-LD\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552447.fastq.gz\nMCL1-LC\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552446.fastq.gz\nMCL1-LB\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552445.fastq.gz\nMCL1-LA\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552444.fastq.gz\nPlease process them in exactly the same way as the basal ones, and then give me one table with the counts of all 12 samples side by side, one column per sample.",
+   "inOneLine": "Six basal mouse samples from reads to counts per gene; then, in a second message, the six luminal samples processed the same way and one table of all 12 samples.",
+   "source": "GTN tutorials \"RNA-seq reads to counts\" and \"RNA-seq counts to genes\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-seq-reads-to-counts/tutorial.html",
+   "checks": [
+    "basal_counted",
+    "luminal_counted_the_same_way",
+    "one_table_of_12"
+   ]
+  },
+  {
+   "key": "mrsa-chain",
+   "task": "mrsa-chain",
+   "question": "MRSA genome, genes and resistance genes",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "These are Illumina MiSeq paired reads of an MRSA isolate from a patient:\nhttps://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2\nhttps://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2\nPlease put its genome together from the reads, find its genes, and find which antibiotic resistance genes it carries. Use the community's published, reviewed workflows on this Galaxy for each of these steps where one exists, feeding each step's result into the next, and work in my Galaxy history \"rbai-bench mrsa-chain 1795977002592\".",
+   "secondMessage": null,
+   "inOneLine": "The MRSA isolate's genome, its genes and its antibiotic resistance genes, with the community's published workflows, each step fed by the one before.",
+   "source": "GTN tutorials on MRSA assembly, bacterial genome annotation and \"Antibiotic resistance gene detection\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/genome-annotation/tutorials/amr-gene-detection/tutorial.html",
+   "checks": [
+    "assembly_size_and_gc",
+    "cds_annotated",
+    "mecA_found",
+    "published_workflows_chained"
+   ]
+  },
+  {
+   "key": "rnaseq-to-pathways",
+   "task": "rnaseq-to-pathways",
+   "question": "Mouse reads to biological processes",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal and luminal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:\nMCL1-DL\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552455.fastq.gz\nMCL1-DK\tbasallactate\thttps://zenodo.org/record/4249555/files/SRR1552454.fastq.gz\nMCL1-DJ\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552453.fastq.gz\nMCL1-DI\tbasalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552452.fastq.gz\nMCL1-DH\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552451.fastq.gz\nMCL1-DG\tbasalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552450.fastq.gz\nMCL1-LF\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552449.fastq.gz\nMCL1-LE\tluminallactate\thttps://zenodo.org/record/4249555/files/SRR1552448.fastq.gz\nMCL1-LD\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552447.fastq.gz\nMCL1-LC\tluminalpregnant\thttps://zenodo.org/record/4249555/files/SRR1552446.fastq.gz\nMCL1-LB\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552445.fastq.gz\nMCL1-LA\tluminalvirgin\thttps://zenodo.org/record/4249555/files/SRR1552444.fastq.gz\nPlease check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Then, with the full count table of the experiment (https://zenodo.org/record/4273218/files/countdata.tsv) and its sample sheet (https://zenodo.org/record/4273218/files/factordata_fixed.tsv), find the genes that differ between basal cells in pregnancy and basal cells in lactation, and then which biological processes are over-represented among those genes, taking gene length into account (the genes' lengths are in https://zenodo.org/record/2596382/files/seqdata). Please work in my Galaxy history \"rbai-bench rnaseq-to-pathways 1795977387927\".",
+   "secondMessage": null,
+   "inOneLine": "The 12 mouse samples from reads to counts, the genes that differ between basal cells in pregnancy and lactation, and then which biological processes are over-represented among them, taking gene length into account.",
+   "source": "GTN tutorials \"RNA-seq reads to counts\", \"RNA-seq counts to genes\" and \"RNA-seq genes to pathways\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/transcriptomics/tutorials/rna-seq-genes-to-pathways/tutorial.html",
+   "checks": [
+    "reads_mapped",
+    "genes_with_reads",
+    "de_genes_in_thousands",
+    "go_processes_over_represented"
+   ]
+  },
+  {
+   "key": "variants-iwc-writeup",
+   "task": "variants-iwc-writeup",
+   "question": "S. aureus variants by a published workflow, written up",
+   "test": "the six multi-step requests",
+   "level": "multi-step",
+   "wording": "plain",
+   "text": "I sequenced a mutant strain of Staphylococcus aureus (paired reads: https://zenodo.org/record/582600/files/mutant_R1.fastq and https://zenodo.org/record/582600/files/mutant_R2.fastq), and I have the genome of the wildtype it came from, with its genes, as GenBank: https://zenodo.org/record/582600/files/wildtype.gbk. Please run the community's published, reviewed variant-calling workflow for bacterial genomes on this Galaxy (not one you build yourself) to find how the mutant differs from the wildtype and what each difference does to its genes. Work in my Galaxy history \"rbai-bench variants-writeup 1795981068900\".",
+   "secondMessage": "Thanks. Now write it up in Galaxy for my lab: a page in the same history that shows the differences and their effects and says which workflow run and settings made them. And keep the workflow run's RO-Crate in the history too, for the paper.",
+   "inOneLine": "How the S. aureus mutant differs from its wildtype, with the community's published variant-calling workflow; then, in a second message, a Galaxy Page that shows the differences and names the workflow run and its settings, and the run's RO-Crate kept in the history.",
+   "source": "GTN tutorial \"Microbial Variant Calling\"",
+   "sourceUrl": "https://training.galaxyproject.org/training-material/topics/variant-analysis/tutorials/microbial-variants/tutorial.html",
+   "checks": [
+    "published_workflow_ran",
+    "snp_47299_called",
+    "stop_gained_in_mecR1",
+    "page_shows_variants",
+    "page_names_the_run",
+    "run_record_in_history"
+   ]
+  }
+ ]
+}

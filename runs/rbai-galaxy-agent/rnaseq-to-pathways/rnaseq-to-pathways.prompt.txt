@@ -1,0 +1,14 @@
+I study how the mouse mammary gland changes in pregnancy. Below are RNA-seq reads of basal and luminal cells from virgin, pregnant and lactating mice, two samples each (only the first 1000 reads of each sample, so it runs fast), as sample, group and link:
+MCL1-DL	basallactate	https://zenodo.org/record/4249555/files/SRR1552455.fastq.gz
+MCL1-DK	basallactate	https://zenodo.org/record/4249555/files/SRR1552454.fastq.gz
+MCL1-DJ	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552453.fastq.gz
+MCL1-DI	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552452.fastq.gz
+MCL1-DH	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552451.fastq.gz
+MCL1-DG	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552450.fastq.gz
+MCL1-LF	luminallactate	https://zenodo.org/record/4249555/files/SRR1552449.fastq.gz
+MCL1-LE	luminallactate	https://zenodo.org/record/4249555/files/SRR1552448.fastq.gz
+MCL1-LD	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552447.fastq.gz
+MCL1-LC	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552446.fastq.gz
+MCL1-LB	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552445.fastq.gz
+MCL1-LA	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552444.fastq.gz
+Please check the quality of the reads, clean them up, place them on the mouse genome (mm10) and count the reads on each gene. Then, with the full count table of the experiment (https://zenodo.org/record/4273218/files/countdata.tsv) and its sample sheet (https://zenodo.org/record/4273218/files/factordata_fixed.tsv), find the genes that differ between basal cells in pregnancy and basal cells in lactation, and then which biological processes are over-represented among those genes, taking gene length into account (the genes' lengths are in https://zenodo.org/record/2596382/files/seqdata). Please work in my Galaxy history "rbai-bench rnaseq-to-pathways 1795977387927".

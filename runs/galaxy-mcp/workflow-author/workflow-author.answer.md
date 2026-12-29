@@ -1,0 +1,3 @@
+Created the history **rbai-bench workflow-author 1795929205551** (`11ac94870d0bb33a6876ba5eb7723b8c`).
+
+I saved a reusable workflow in your account: **MGnify’s amplicon pipeline v5.0 - Quality control SE**. Its workflow ID is **`fa6309370fa590e4`**. It includes FastQC, but it is a larger quality-control workflow that takes a single-end *collection* and runs additional processing—not a minimal single-FASTQ-to-FastQC workflow. I did not invoke it.

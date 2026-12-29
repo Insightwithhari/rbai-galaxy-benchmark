@@ -1,0 +1,54 @@
+{
+ "system": "Orbit",
+ "question": "MRSA genome, genes and resistance genes",
+ "key": "mrsa-chain",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "assembly_size_and_gc": "no",
+  "cds_annotated": "no",
+  "mecA_found": "no",
+  "published_workflows_chained": "no"
+ },
+ "values": {
+  "asm": null,
+  "cds": null,
+  "amr": null,
+  "runs": [],
+  "chained": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a690479f6d058c186",
+  "readAt": "2026-12-01T02:04:17.643Z",
+  "runEndedAt": "2026-11-30T16:02:49.470Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765f81081a3371240e5",
+    "tool": "CONVERTER_bz2_to_uncompressed",
+    "state": "ok",
+    "created": "2026-11-30T15:27:03.711220"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 52,
+  "replies": 1,
+  "input": 4322158,
+  "cachedInput": 2656820,
+  "cacheWrite": 1665182,
+  "cacheWriteIs": "measured",
+  "output": 36318,
+  "reasoning": 24124
+ },
+ "modelCostUsd": 0.252891,
+ "files": [
+  "mrsa-chain.activity.jsonl.gz",
+  "mrsa-chain.answer.md",
+  "mrsa-chain.events.jsonl.gz",
+  "mrsa-chain.notebook.md",
+  "mrsa-chain.pi-session.jsonl.gz",
+  "mrsa-chain.prompt.txt"
+ ]
+}

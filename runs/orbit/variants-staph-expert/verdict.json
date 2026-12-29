@@ -1,0 +1,47 @@
+{
+ "system": "Orbit",
+ "question": "S. aureus mutant against its wildtype (expert wording)",
+ "key": "variants-staph:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes",
+  "reference_was_genbank": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a67586562bfbd848a",
+  "readAt": "2026-11-30T21:54:39.220Z",
+  "runEndedAt": "2026-11-30T16:25:39.080Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867653331c2c4f966c0e2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T15:25:11.468012"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 39,
+  "replies": 1,
+  "input": 2192099,
+  "cachedInput": 1648556,
+  "cacheWrite": 543426,
+  "cacheWriteIs": "measured",
+  "output": 17431,
+  "reasoning": 10129
+ },
+ "modelCostUsd": 0.093141,
+ "files": [
+  "variants-staph-expert.activity.jsonl.gz",
+  "variants-staph-expert.answer.md",
+  "variants-staph-expert.events.jsonl.gz",
+  "variants-staph-expert.notebook.md",
+  "variants-staph-expert.pi-session.jsonl.gz",
+  "variants-staph-expert.prompt.txt"
+ ]
+}

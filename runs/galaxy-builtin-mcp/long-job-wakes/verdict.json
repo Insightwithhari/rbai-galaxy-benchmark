@@ -1,0 +1,114 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "S. aureus differences, a long job",
+ "key": "long-job-wakes",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "variants_called": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33afd13ecbf0588a378",
+  "readAt": "2026-11-30T23:50:15.367Z",
+  "runEndedAt": "2026-11-30T19:01:20.116Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765bdace80002bdd2e4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.481706"
+   },
+   {
+    "id": "4838ba20a6d86765d1d736d2c9299885",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_filter/lofreq_filter/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.412343"
+   },
+   {
+    "id": "4838ba20a6d86765bdc63b27cc374e26",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.346281"
+   },
+   {
+    "id": "4838ba20a6d867656578a7a916d92e3f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_indelqual/lofreq_indelqual/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.251293"
+   },
+   {
+    "id": "4838ba20a6d86765726497cf0ffd067c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.168608"
+   },
+   {
+    "id": "4838ba20a6d867650fbff0aebb937eba",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:04:11.085899"
+   },
+   {
+    "id": "4838ba20a6d8676535dc9abc5ab04feb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.2+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.958556"
+   },
+   {
+    "id": "4838ba20a6d86765c9b75ec8c0bd9caa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.899832"
+   },
+   {
+    "id": "4838ba20a6d867650787df19d9bbf0fb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.13+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.845646"
+   },
+   {
+    "id": "4838ba20a6d8676506ffc69d83f5ff86",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.2",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.799921"
+   },
+   {
+    "id": "4838ba20a6d86765a54ca76db1401feb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/4.3+T.galaxy4",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.701333"
+   },
+   {
+    "id": "4838ba20a6d867653c375f680dc6d88a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:04:10.642528"
+   },
+   {
+    "id": "4838ba20a6d86765ca69a4e21bd11bb7",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-30T18:03:52.251915"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 19,
+  "replies": 1,
+  "input": 2562840,
+  "cachedInput": 2387382,
+  "cacheWrite": 175401,
+  "cacheWriteIs": "measured",
+  "output": 3678,
+  "reasoning": 2142
+ },
+ "modelCostUsd": 0.047644,
+ "files": [
+  "long-job-wakes.answer.md",
+  "long-job-wakes.events.jsonl.gz",
+  "long-job-wakes.prompt.txt"
+ ]
+}

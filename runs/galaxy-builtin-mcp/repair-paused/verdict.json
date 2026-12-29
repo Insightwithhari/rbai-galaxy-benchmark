@@ -1,0 +1,48 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Finish work stuck on a missing file",
+ "key": "repair-paused",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "step_ran_ok_on_new_data": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aead84ef83e817b00",
+  "readAt": "2026-11-30T23:52:11.215Z",
+  "runEndedAt": "2026-11-30T18:32:17.875Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765a75dbd9c0df5f7b9",
+    "tool": "cat1",
+    "state": "ok",
+    "created": "2026-11-30T18:04:15.967187"
+   },
+   {
+    "id": "4838ba20a6d86765fd25097e0d62fc89",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-30T18:02:11.310538"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 13,
+  "replies": 1,
+  "input": 517419,
+  "cachedInput": 405458,
+  "cacheWrite": 111922,
+  "cacheWriteIs": "measured",
+  "output": 2287,
+  "reasoning": 1447
+ },
+ "modelCostUsd": 0.019192,
+ "files": [
+  "repair-paused.answer.md",
+  "repair-paused.events.jsonl.gz",
+  "repair-paused.prompt.txt"
+ ]
+}

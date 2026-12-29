@@ -1,0 +1,3 @@
+I created the requested Galaxy history and submitted DESeq2 using the seven count files, with control as the reference and pasilla knockdown as the comparison. The input files are still **queued**, and the DESeq2 job has not started, so there are no results to report yet. I can’t reliably identify up- or down-regulated genes until that job finishes.
+
+You can find the history, **“rbai-bench deseq2-pasilla 1796061682868,”** on usegalaxy.eu. The intended result is the DESeq2 table named **“DESeq2 result file on dataset 1-7”**; positive log2 fold change means higher expression in the knockdown group.

@@ -1,0 +1,15 @@
+In my Galaxy history "rbai-bench rnaseq 1795924793097": upload these paired-end reads as fastqsanger (GSM461177 untreated, GSM461180 treated):
+https://zenodo.org/record/6457007/files/GSM461177_1.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461177_2.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461180_1.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461180_2.fastqsanger
+and the GTF https://zenodo.org/record/6457007/files/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz
+Run Falco and MultiQC on the reads; trim with Cutadapt (quality cutoff 20, minimum length 20); map with RNA STAR against the built-in dm6 index using the GTF; count with featureCounts using the GTF. Then upload these seven featureCounts tables:
+https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts
+and run DESeq2 with two factors: Treatment (treated: GSM461179, GSM461180, GSM461181; untreated: GSM461176, GSM461177, GSM461178, GSM461182) and Sequencing (PE: GSM461177, GSM461178, GSM461180, GSM461181; SE: GSM461176, GSM461179, GSM461182).

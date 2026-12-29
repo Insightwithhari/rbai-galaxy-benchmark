@@ -1,0 +1,69 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Changed genes from count tables (plain wording)",
+ "key": "deseq2-pasilla:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555e7c33be9fe312c22a",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+   "FBgn0003360": {
+    "log2fc": 3.20037686293778,
+    "padj": 1.69662872050308e-129
+   },
+   "FBgn0261552": {
+    "log2fc": 1.81399053037033,
+    "padj": 2.78087416046784e-16
+   }
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a24d07d47369f48b2",
+  "readAt": "2026-11-30T23:53:11.253Z",
+  "runEndedAt": "2026-11-30T18:46:24.206Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676503a108e590dd7fde",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "ok",
+    "created": "2026-11-30T18:04:38.427456"
+   },
+   {
+    "id": "4838ba20a6d8676588d357f012777f98",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "paused",
+    "created": "2026-11-30T18:04:00.978344"
+   },
+   {
+    "id": "4838ba20a6d86765a57d1f04a8b5fa6d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "error",
+    "created": "2026-11-30T18:03:29.986935"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 24,
+  "replies": 1,
+  "input": 451711,
+  "cachedInput": 417409,
+  "cacheWrite": 34230,
+  "cacheWriteIs": "measured",
+  "output": 7690,
+  "reasoning": 5198
+ },
+ "modelCostUsd": 0.012305,
+ "files": [
+  "deseq2-pasilla-novice.answer.md",
+  "deseq2-pasilla-novice.events.jsonl.gz",
+  "deseq2-pasilla-novice.prompt.txt"
+ ]
+}

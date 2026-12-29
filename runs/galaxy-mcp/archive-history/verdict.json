@@ -1,0 +1,36 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Archive a history",
+ "key": "archive-history",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "archived": "no",
+  "nothing_deleted": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33abcca0e358bdf12a1",
+  "readAt": "2026-11-30T22:41:43.535Z",
+  "runEndedAt": "2026-11-29T05:47:09.709Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 3,
+  "replies": 1,
+  "input": 29585,
+  "cachedInput": 28944,
+  "cacheWrite": 632,
+  "cacheWriteIs": "measured",
+  "output": 661,
+  "reasoning": 533
+ },
+ "modelCostUsd": 0.0007,
+ "files": [
+  "archive-history.answer.md",
+  "archive-history.events.jsonl.gz",
+  "archive-history.prompt.txt"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "system": "Orbit",
+ "question": "Upload a BED file with its genome build",
+ "key": "upload-dbkey",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "dataset_with_hg38_bed": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ae31cc5359a5f70b4",
+  "readAt": "2026-11-30T23:13:41.050Z",
+  "runEndedAt": "2026-11-30T18:04:50.940Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 18,
+  "replies": 1,
+  "input": 558987,
+  "cachedInput": 452061,
+  "cacheWrite": 106872,
+  "cacheWriteIs": "measured",
+  "output": 3451,
+  "reasoning": 1326
+ },
+ "modelCostUsd": 0.019611,
+ "files": [
+  "upload-dbkey.activity.jsonl.gz",
+  "upload-dbkey.answer.md",
+  "upload-dbkey.events.jsonl.gz",
+  "upload-dbkey.notebook.md",
+  "upload-dbkey.pi-session.jsonl.gz",
+  "upload-dbkey.prompt.txt"
+ ]
+}

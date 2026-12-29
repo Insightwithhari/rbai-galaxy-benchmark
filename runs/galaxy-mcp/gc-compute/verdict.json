@@ -1,0 +1,43 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Summary statistics of reads",
+ "key": "gc-compute",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_reads": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33abc176b9409a2507e",
+  "readAt": "2026-11-30T22:40:50.533Z",
+  "runEndedAt": "2026-11-29T05:46:15.376Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676574b44b5db5def8cf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/peterjc/seq_composition/seq_composition/0.0.5",
+    "state": "error",
+    "created": "2026-11-29T05:27:08.557995"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 17,
+  "replies": 1,
+  "input": 1102674,
+  "cachedInput": 1020208,
+  "cacheWrite": 82415,
+  "cacheWriteIs": "measured",
+  "output": 2068,
+  "reasoning": 857
+ },
+ "modelCostUsd": 0.021543,
+ "files": [
+  "gc-compute.answer.md",
+  "gc-compute.events.jsonl.gz",
+  "gc-compute.prompt.txt"
+ ]
+}

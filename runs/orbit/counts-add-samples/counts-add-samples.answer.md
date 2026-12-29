@@ -1,0 +1,1 @@
+Verified the completed [GENCODE M25 annotation](https://usegalaxy.eu/datasets/40160950115d555e77c05369a9413522): Galaxy recognizes a valid GTF with the `mm10` dbkey, and its preview shows GRCm38 M25 `chr1` gene features. This evidence is recorded in the notebook. Step 1 remains pending: only 2 of 12 FASTQs are verified, so I haven’t built the collection or started the workflow.

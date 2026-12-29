@@ -1,0 +1,1 @@
+I found the history **“rbai-bench old 1796061832176”** (ID `11ac94870d0bb33aae113ba0e0baf0f1`), but the Galaxy controls available to me don’t support changing a history’s name or tags. I haven’t made any changes. You can rename and tag it from the history’s menu in Galaxy.

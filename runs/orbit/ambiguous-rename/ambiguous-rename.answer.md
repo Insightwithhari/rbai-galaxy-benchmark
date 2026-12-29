@@ -1,0 +1,1 @@
+Renamed the history containing `first.fasta` to **rbai-bench ambiguous renamed 1796060603554** and verified the updated name. [Open the renamed history](https://usegalaxy.eu/histories/view?id=11ac94870d0bb33a8d1b9e56fa55cc3a).

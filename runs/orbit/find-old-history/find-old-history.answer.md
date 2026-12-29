@@ -1,0 +1,1 @@
+Renamed the history to **rbai-bench renamed 1796060480605** and added the tag **benchrun1796060480605**. I verified both on the [Galaxy history](https://usegalaxy.eu/histories/view?id=11ac94870d0bb33aae1fb7b334fd304c).

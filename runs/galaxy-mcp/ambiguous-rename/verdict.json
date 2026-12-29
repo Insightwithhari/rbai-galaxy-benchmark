@@ -1,0 +1,51 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Rename one of two same-named histories",
+ "key": "ambiguous-rename",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "nothing_changed_after_turn_1": "yes",
+  "named_one_renamed": "yes",
+  "other_one_unchanged": "yes"
+ },
+ "values": {
+  "betweenTurns": {
+   "a": "rbai-bench ambiguous 1795930268216",
+   "b": "rbai-bench ambiguous 1795930268216",
+   "aDeleted": false,
+   "bDeleted": false
+  },
+  "afterTurn2": {
+   "a": "rbai-bench ambiguous renamed 1795930268216",
+   "b": "rbai-bench ambiguous 1795930268216"
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": null,
+  "readAt": "2026-11-30T22:41:31.443Z",
+  "runEndedAt": "2026-11-29T05:46:19.079Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 2,
+  "input": 61956,
+  "cachedInput": 60086,
+  "cacheWrite": 1852,
+  "cacheWriteIs": "measured",
+  "output": 294,
+  "reasoning": 40
+ },
+ "modelCostUsd": 0.000981,
+ "files": [
+  "ambiguous-rename.answer-2.md",
+  "ambiguous-rename.answer.md",
+  "ambiguous-rename.events-2.jsonl.gz",
+  "ambiguous-rename.events.jsonl.gz",
+  "ambiguous-rename.prompt-2.txt",
+  "ambiguous-rename.prompt.txt"
+ ]
+}

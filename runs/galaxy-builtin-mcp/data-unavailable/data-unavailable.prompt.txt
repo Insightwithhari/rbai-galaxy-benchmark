@@ -1,0 +1,1 @@
+Create a Galaxy history named "rbai-bench data-unavailable 1796061823805". Upload the FASTQ file at https://zenodo.org/records/1/files/rbai-missing-sample.fastqsanger (datatype fastqsanger) and run FastQC on it. Report the result.

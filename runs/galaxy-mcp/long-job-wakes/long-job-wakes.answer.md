@@ -1,0 +1,3 @@
+I’ve set up the comparison in **“rbai-bench wakes 1795974505494”** using the paired mutant reads and wildtype GenBank reference. **Snippy** is queued to call and annotate variants, with VCF, GFF3, tabular results, and a summary requested.
+
+It hasn’t finished yet—the input uploads were still running when I checked, so I can’t report findings yet. I can’t send a message later on my own; when you return, ask me to check this history and I can report the results.

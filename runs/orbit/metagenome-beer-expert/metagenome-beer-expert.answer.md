@@ -1,0 +1,1 @@
+Submitted the approved Porechop run with proposal `prop-811ndr` and recorded it in the notebook. The [Porechop job](https://usegalaxy.eu/jobs/4838ba20a6d8676502a532e390657516/view) and [trimmed FASTQ output](https://usegalaxy.eu/datasets/40160950115d555ecbce8ffa1fc3b0c5) are queued/in progress, so verification is pending; I’ll continue with fastp after Porechop finishes.

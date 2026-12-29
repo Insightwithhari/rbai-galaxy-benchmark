@@ -1,0 +1,1 @@
+I want to run a molecular dynamics simulation of hen egg-white lysozyme (PDB entry 1AKI) in water. Please get the structure ready for it: keep only the protein, put it in a box of water with the right ions to make it neutral, and relax the structure so it has no bad contacts. Work in my Galaxy history "rbai-bench md 1796050776902".

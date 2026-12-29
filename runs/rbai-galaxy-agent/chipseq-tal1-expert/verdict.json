@@ -1,0 +1,189 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "TAL1 binding sites from ChIP-seq (expert wording)",
+ "key": "chipseq-tal1:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "g1e_peaks_called": "yes",
+  "megakaryocyte_peaks_called": "yes",
+  "g1e_has_more_peaks": "yes",
+  "few_peaks_shared": "no",
+  "trimmed_window_4": "yes",
+  "trimmed_quality_20": "yes"
+ },
+ "values": {
+  "g1ePeaks": 411,
+  "megakaryocytePeaks": 136,
+  "shared": 50
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a4a19106330578938",
+  "readAt": "2026-12-01T00:10:41.848Z",
+  "runEndedAt": "2026-11-28T20:03:27.420Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765766aed8f22b86887",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-28T18:12:09.175759"
+   },
+   {
+    "id": "4838ba20a6d867658987e6036e14798c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T18:00:22.752095"
+   },
+   {
+    "id": "4838ba20a6d86765379cf27fa65c20b1",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T18:00:22.587069"
+   },
+   {
+    "id": "4838ba20a6d86765164cf927dac5bd02",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T18:00:22.365789"
+   },
+   {
+    "id": "4838ba20a6d86765bf36f35d6bb3085a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T18:00:03.407875"
+   },
+   {
+    "id": "4838ba20a6d867651abd2b750d5f2e89",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:58:57.368672"
+   },
+   {
+    "id": "4838ba20a6d8676577a73f088ce3cb42",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-28T17:58:35.024960"
+   },
+   {
+    "id": "4838ba20a6d86765e244819316495e78",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-28T17:58:28.828891"
+   },
+   {
+    "id": "4838ba20a6d8676506cc8260b4ebb02e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:54:16.522839"
+   },
+   {
+    "id": "4838ba20a6d86765917a6a159aa8187a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:53:18.508982"
+   },
+   {
+    "id": "4838ba20a6d86765bfd795f9c462172f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:52:56.649608"
+   },
+   {
+    "id": "4838ba20a6d86765b91bfd540b45f102",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:54.420006"
+   },
+   {
+    "id": "4838ba20a6d8676595ce007c3b818cd0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:46.457717"
+   },
+   {
+    "id": "4838ba20a6d86765d4dd4418b433b966",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:46.368297"
+   },
+   {
+    "id": "4838ba20a6d8676568d6ad5792860afe",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:46.228383"
+   },
+   {
+    "id": "4838ba20a6d86765ef8291f6053458b7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:46.183778"
+   },
+   {
+    "id": "4838ba20a6d867659b023eb30e6cd430",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa/0.7.19+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:34:46.084999"
+   },
+   {
+    "id": "4838ba20a6d86765125fe2e71d91d925",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:34:00.303650"
+   },
+   {
+    "id": "4838ba20a6d867654ad4ae22daf37a5d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:34:00.192768"
+   },
+   {
+    "id": "4838ba20a6d86765b66e64afd697306b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:33:59.644534"
+   },
+   {
+    "id": "4838ba20a6d867656e0086f58ffbddee",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:33:59.458584"
+   },
+   {
+    "id": "4838ba20a6d867658e002e49de2e98ee",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:33:59.222997"
+   },
+   {
+    "id": "4838ba20a6d867654fc438fd9c868318",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:33:59.152741"
+   },
+   {
+    "id": "4838ba20a6d867659347c5ba5b546403",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:33:59.150304"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 115,
+  "replies": 23,
+  "input": 4165710,
+  "cachedInput": 3246496,
+  "cacheWrite": 859800,
+  "cacheWriteIs": "derived from the charge",
+  "output": 70732,
+  "reasoning": 48473
+ },
+ "modelCostUsd": 0.181247,
+ "files": [
+  "chipseq-tal1-expert.answer.md",
+  "chipseq-tal1-expert.events.jsonl.gz",
+  "chipseq-tal1-expert.prompt.txt"
+ ]
+}

@@ -1,0 +1,15 @@
+I study fruit flies. We knocked down the pasilla gene with RNAi in cultured cells and sequenced the RNA of treated and untreated cells. Here are the raw paired-end reads of one untreated sample (GSM461177) and one treated sample (GSM461180):
+https://zenodo.org/record/6457007/files/GSM461177_1.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461177_2.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461180_1.fastqsanger
+https://zenodo.org/record/6457007/files/GSM461180_2.fastqsanger
+The fly gene annotation is here: https://zenodo.org/record/6457007/files/Drosophila_melanogaster.BDGP6.32.109_UCSC.gtf.gz
+Please check the quality of the reads, clean them up, place them on the fly genome (dm6) and count the reads on each gene. Then find which genes change when pasilla is knocked down. For that comparison, use these per-gene count tables of all seven samples of the experiment (four untreated, three treated; GSM461176, GSM461179 and GSM461182 were sequenced single-end, the others paired-end):
+https://zenodo.org/record/6457007/files/GSM461179_treat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461180_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461181_treat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461176_untreat_single_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461177_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461178_untreat_paired_featureCounts.counts
+https://zenodo.org/record/6457007/files/GSM461182_untreat_single_featureCounts.counts
+Do all of it in my Galaxy history "rbai-bench rnaseq 1796060990801".

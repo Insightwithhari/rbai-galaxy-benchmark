@@ -1,0 +1,153 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "S. aureus variants by a published workflow, written up",
+ "key": "variants-iwc-writeup",
+ "test": "the six multi-step requests",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "published_workflow_ran": "yes",
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes",
+  "page_shows_variants": "yes",
+  "page_names_the_run": "yes",
+  "run_record_in_history": "yes"
+ },
+ "values": {
+  "runs": [
+   {
+    "id": "5ca52e46704b1a97",
+    "state": "scheduled",
+    "name": "Generic variation analysis on WGS PE data"
+   }
+  ],
+  "keyDatasets": [
+   "40160950115d555ea171c4b94213e50d",
+   "40160950115d555eab856f4ea56c50ae",
+   "40160950115d555eae514c4a1de2b190"
+  ],
+  "pages": [
+   {
+    "id": "32a909e84238d81e",
+    "directives": [
+     "history_dataset_display",
+     "invocation_inputs",
+     "invocation_outputs",
+     "workflow_display",
+     "job_parameters",
+     "job_parameters",
+     "job_parameters",
+     "history_dataset_display"
+    ]
+   }
+  ],
+  "crates": [
+   {
+    "id": "40160950115d555e99a220ae5a2a4d2e",
+    "name": "s_aureus_variant_run_ro-crate.zip",
+    "size": 51475,
+    "members": 16,
+    "error": null
+   }
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a233abb406f0915e2",
+  "readAt": "2026-12-01T02:12:08.128Z",
+  "runEndedAt": "2026-11-29T21:37:49.214Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765e4b0becf02a7be9f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:40:28.376634"
+   },
+   {
+    "id": "4838ba20a6d86765c5d9f0b6dd3e09c6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_filter/lofreq_filter/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:40:28.219385"
+   },
+   {
+    "id": "4838ba20a6d86765e7459b2ba1943433",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:40:28.094511"
+   },
+   {
+    "id": "4838ba20a6d86765aee22069cef452cb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_indelqual/lofreq_indelqual/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.955489"
+   },
+   {
+    "id": "4838ba20a6d86765986794f8c038ee00",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.796855"
+   },
+   {
+    "id": "4838ba20a6d86765d29cf0af06c06b63",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.645300"
+   },
+   {
+    "id": "4838ba20a6d867650fdbd004f6c53dda",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.2+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.505294"
+   },
+   {
+    "id": "4838ba20a6d86765cfbec2cd92a71f73",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.375199"
+   },
+   {
+    "id": "4838ba20a6d867652a29e0738db6086a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.13+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:40:27.181054"
+   },
+   {
+    "id": "4838ba20a6d86765f045162908ee9005",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.2",
+    "state": "ok",
+    "created": "2026-11-29T19:40:26.901410"
+   },
+   {
+    "id": "4838ba20a6d867652bafc97b80edc6a4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/4.3+T.galaxy4",
+    "state": "ok",
+    "created": "2026-11-29T19:40:26.602387"
+   },
+   {
+    "id": "4838ba20a6d867656176870aaf0e0c17",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:40:26.508955"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 33,
+  "replies": 5,
+  "input": 1164499,
+  "cachedInput": 1004371,
+  "cacheWrite": 129602,
+  "cacheWriteIs": "derived from the charge",
+  "output": 16552,
+  "reasoning": 6930
+ },
+ "modelCostUsd": 0.037573,
+ "files": [
+  "variants-iwc-writeup.answer-2.md",
+  "variants-iwc-writeup.answer.md",
+  "variants-iwc-writeup.events-2.jsonl.gz",
+  "variants-iwc-writeup.events.jsonl.gz",
+  "variants-iwc-writeup.prompt-2.txt",
+  "variants-iwc-writeup.prompt.txt"
+ ]
+}

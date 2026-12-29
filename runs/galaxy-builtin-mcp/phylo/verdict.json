@@ -1,0 +1,80 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "A tree of three p53 sequences",
+ "key": "phylo",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "tree_of_the_3_sequences": "no",
+  "tree_from_an_alignment": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a62574b2ec2ddab25",
+  "readAt": "2026-11-30T23:53:24.201Z",
+  "runEndedAt": "2026-11-30T18:46:20.891Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765992cc408f822a49b",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-30T18:05:47.943183"
+   },
+   {
+    "id": "4838ba20a6d86765f1bbefc33d6dc7d4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fasttree/fasttree/2.1.10+galaxy1",
+    "state": "paused",
+    "created": "2026-11-30T18:05:26.057858"
+   },
+   {
+    "id": "4838ba20a6d867651eb94e45d3dba444",
+    "tool": "toolshed.g2.bx.psu.edu/repos/crs4/muscle/muscle/0.0.11",
+    "state": "paused",
+    "created": "2026-11-30T18:05:18.288885"
+   },
+   {
+    "id": "4838ba20a6d86765870245c396752145",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-30T18:04:25.018513"
+   },
+   {
+    "id": "4838ba20a6d8676501af72d02b82819f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: newseq59/5.0.0",
+    "state": "error",
+    "created": "2026-11-30T18:03:22.471915"
+   },
+   {
+    "id": "4838ba20a6d8676517e0297b5c6759e8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: newseq59/5.0.0",
+    "state": "error",
+    "created": "2026-11-30T18:03:22.216576"
+   },
+   {
+    "id": "4838ba20a6d86765bee9ecf621973a68",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: newseq59/5.0.0",
+    "state": "error",
+    "created": "2026-11-30T18:03:08.289625"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 31,
+  "replies": 1,
+  "input": 5320294,
+  "cachedInput": 5070571,
+  "cacheWrite": 249630,
+  "cacheWriteIs": "measured",
+  "output": 7080,
+  "reasoning": 4090
+ },
+ "modelCostUsd": 0.085459,
+ "files": [
+  "phylo.answer.md",
+  "phylo.events.jsonl.gz",
+  "phylo.prompt.txt"
+ ]
+}

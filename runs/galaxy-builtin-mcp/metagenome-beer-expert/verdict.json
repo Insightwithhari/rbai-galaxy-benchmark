@@ -1,0 +1,91 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Yeasts in a beer, from Nanopore reads (expert wording)",
+ "key": "metagenome-beer:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "cerevisiae_found": "yes",
+  "cerevisiae_tops_saccharomyces": "yes",
+  "fastp_quality_10": "yes",
+  "kraken2_pluspf": "yes"
+ },
+ "values": {
+  "seen": {
+   "dataset": "40160950115d555e3635596732ca5559",
+   "cerevisiae": 35,
+   "otherSaccharomyces": [
+    "Saccharomyces kudriavzevii:5",
+    "Saccharomyces paradoxus:4",
+    "Saccharomyces eubayanus:2"
+   ]
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a1b2ee31f67165548",
+  "readAt": "2026-11-30T23:36:34.077Z",
+  "runEndedAt": "2026-11-30T19:28:42.640Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765e41f9f8c22c8bb15",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:01:34.973817"
+   },
+   {
+    "id": "4838ba20a6d8676547cbdf63d85b9299",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:01:22.916786"
+   },
+   {
+    "id": "4838ba20a6d86765fe3599f6be8c6706",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:00:42.119658"
+   },
+   {
+    "id": "4838ba20a6d86765367f0839b0e1aa8a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:00:34.067785"
+   },
+   {
+    "id": "4838ba20a6d86765909d34943466281c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:00:09.895601"
+   },
+   {
+    "id": "4838ba20a6d86765ddca954cbbab2e25",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T17:59:46.598636"
+   },
+   {
+    "id": "4838ba20a6d86765615500868fc76413",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/porechop/porechop/0.2.4+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T17:59:27.662421"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 24,
+  "replies": 1,
+  "input": 446952,
+  "cachedInput": 408433,
+  "cacheWrite": 38447,
+  "cacheWriteIs": "measured",
+  "output": 8547,
+  "reasoning": 5431
+ },
+ "modelCostUsd": 0.013171,
+ "files": [
+  "metagenome-beer-expert.answer.md",
+  "metagenome-beer-expert.events.jsonl.gz",
+  "metagenome-beer-expert.prompt.txt"
+ ]
+}

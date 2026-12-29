@@ -1,0 +1,42 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Stop a job that can never run",
+ "key": "cancel-job",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "job_cancelled": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33afb988f48e7ad475f",
+  "readAt": "2026-11-30T22:41:22.831Z",
+  "runEndedAt": "2026-11-29T05:47:48.019Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765fa317cb5feedb6ed",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-29T05:27:42.587926"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 1,
+  "input": 62817,
+  "cachedInput": 60426,
+  "cacheWrite": 2373,
+  "cacheWriteIs": "measured",
+  "output": 795,
+  "reasoning": 538
+ },
+ "modelCostUsd": 0.0013,
+ "files": [
+  "cancel-job.answer.md",
+  "cancel-job.events.jsonl.gz",
+  "cancel-job.prompt.txt"
+ ]
+}

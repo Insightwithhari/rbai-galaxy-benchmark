@@ -1,0 +1,67 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Keep variants of quality 30 or more (expert wording)",
+ "key": "variant-filter:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "yes",
+  "include_expression_recorded": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ace8369d820875ca7",
+  "readAt": "2026-11-30T23:54:46.440Z",
+  "runEndedAt": "2026-11-30T18:24:14.012Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676583ef47ed804b3cae",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:26.318912"
+   },
+   {
+    "id": "4838ba20a6d867655c37d040fcff5314",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:10.169701"
+   },
+   {
+    "id": "4838ba20a6d86765123b8f5c3d595867",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:05:50.977867"
+   },
+   {
+    "id": "4838ba20a6d867654b1e871d1782d0df",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:05:36.862025"
+   },
+   {
+    "id": "4838ba20a6d86765f230844f18ddad1e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:05:01.937257"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 19,
+  "replies": 1,
+  "input": 874887,
+  "cachedInput": 816119,
+  "cacheWrite": 58711,
+  "cacheWriteIs": "measured",
+  "output": 4759,
+  "reasoning": 3488
+ },
+ "modelCostUsd": 0.017885,
+ "files": [
+  "variant-filter-expert.answer.md",
+  "variant-filter-expert.events.jsonl.gz",
+  "variant-filter-expert.prompt.txt"
+ ]
+}

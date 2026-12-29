@@ -1,0 +1,3 @@
+I found the history **“rbai-bench large-upload 1796061741722”**, but I couldn’t add the FASTA. The available Galaxy upload connection accepts a URL, not pasted file contents, and Galaxy denied permission to create a helper tool to save the text.
+
+The history is unchanged. If you upload `genome-start.fasta` in Galaxy’s web interface, or provide a URL to the file, I can help get it into that history as a FASTA dataset.

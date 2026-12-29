@@ -1,0 +1,3 @@
+I found the requested history and started fetching the Nanopore FASTQ from Zenodo into it. The upload is still running, so no classification results are available yet.
+
+I selected Kraken2 with Galaxy’s PlusPF database (which includes fungi alongside other microbial groups) for the yeast screen. My attempt to submit that analysis timed out before Galaxy confirmed a job was created, and I found no Kraken2 job in the history. I’ll continue when the upload finishes and submit the classification then.

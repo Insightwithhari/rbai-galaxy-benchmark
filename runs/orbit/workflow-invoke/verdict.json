@@ -1,0 +1,40 @@
+{
+ "system": "Orbit",
+ "question": "Build a workflow and run it",
+ "key": "workflow-invoke",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "workflow_created": "no",
+  "workflow_invoked_in_history": "no",
+  "fastqc_ok": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a7fc8569db64e1580",
+  "readAt": "2026-12-01T02:04:39.154Z",
+  "runEndedAt": "2026-11-30T18:18:45.394Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 16,
+  "replies": 1,
+  "input": 568989,
+  "cachedInput": 428339,
+  "cacheWrite": 140602,
+  "cacheWriteIs": "measured",
+  "output": 3675,
+  "reasoning": 1971
+ },
+ "modelCostUsd": 0.023701,
+ "files": [
+  "workflow-invoke.activity.jsonl.gz",
+  "workflow-invoke.answer.md",
+  "workflow-invoke.events.jsonl.gz",
+  "workflow-invoke.notebook.md",
+  "workflow-invoke.pi-session.jsonl.gz",
+  "workflow-invoke.prompt.txt"
+ ]
+}

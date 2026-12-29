@@ -1,0 +1,109 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "S. aureus mutant against its wildtype (plain wording)",
+ "key": "variants-staph:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aaed370990920fcde",
+  "readAt": "2026-12-01T00:13:08.900Z",
+  "runEndedAt": "2026-11-28T19:05:57.002Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676541490f632303a8aa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:37:19.292242"
+   },
+   {
+    "id": "4838ba20a6d867656dcaf6fae0065707",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_filter/lofreq_filter/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:37:18.962231"
+   },
+   {
+    "id": "4838ba20a6d867659b7a845caa68408b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:37:18.624478"
+   },
+   {
+    "id": "4838ba20a6d86765cdb8ad3ac166984f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_indelqual/lofreq_indelqual/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:37:18.464437"
+   },
+   {
+    "id": "4838ba20a6d867655c4322860695eb40",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:37:18.014511"
+   },
+   {
+    "id": "4838ba20a6d86765b9d2a5ba481b32a6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:37:17.693296"
+   },
+   {
+    "id": "4838ba20a6d8676509e829d22f404c8a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.2+galaxy2",
+    "state": "ok",
+    "created": "2026-11-28T17:37:17.551872"
+   },
+   {
+    "id": "4838ba20a6d86765839e3f58545daba9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+    "state": "ok",
+    "created": "2026-11-28T17:37:17.348056"
+   },
+   {
+    "id": "4838ba20a6d86765ab683d0275c02daf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.13+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:37:17.191306"
+   },
+   {
+    "id": "4838ba20a6d867652d33a8b5d7358583",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.2",
+    "state": "ok",
+    "created": "2026-11-28T17:37:17.058372"
+   },
+   {
+    "id": "4838ba20a6d86765cbf4e63d9f22d7a3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/4.3+T.galaxy4",
+    "state": "ok",
+    "created": "2026-11-28T17:37:16.858337"
+   },
+   {
+    "id": "4838ba20a6d86765be39106661bdda62",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:37:16.738391"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 25,
+  "replies": 6,
+  "input": 739054,
+  "cachedInput": 552938,
+  "cacheWrite": 152468,
+  "cacheWriteIs": "derived from the charge",
+  "output": 12927,
+  "reasoning": 7288
+ },
+ "modelCostUsd": 0.034416,
+ "files": [
+  "variants-staph-novice.answer.md",
+  "variants-staph-novice.events.jsonl.gz",
+  "variants-staph-novice.prompt.txt"
+ ]
+}

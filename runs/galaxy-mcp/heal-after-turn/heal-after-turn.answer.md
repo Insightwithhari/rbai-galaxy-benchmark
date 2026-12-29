@@ -1,0 +1,1 @@
+Started the chromosome grouping/count job in **rbai-bench heal 1795929157500** using the BED file from Zenodo. It’s queued in Galaxy; I didn’t wait for it to finish.

@@ -1,0 +1,173 @@
+{
+ "system": "galaxy-mcp",
+ "question": "S. aureus variants by a published workflow, written up",
+ "key": "variants-iwc-writeup",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "published_workflow_ran": "yes",
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes",
+  "page_shows_variants": "no",
+  "page_names_the_run": "no",
+  "run_record_in_history": "no"
+ },
+ "values": {
+  "runs": [
+   {
+    "id": "1b324935cc34e958",
+    "state": "completed",
+    "name": "Generic variation analysis on WGS PE data"
+   }
+  ],
+  "keyDatasets": [
+   "40160950115d555eec00690e8cc8f1c3",
+   "40160950115d555ea538017b154749f6",
+   "40160950115d555e4e72523dd238c1b2",
+   "40160950115d555ea056ace56382330b"
+  ],
+  "pages": [
+   {
+    "id": "54f056822abc596d",
+    "directives": []
+   }
+  ],
+  "crates": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a51d3f02de3812187",
+  "readAt": "2026-12-01T02:07:59.962Z",
+  "runEndedAt": "2026-11-29T21:26:10.076Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867651bff6263cbdbee9b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_extractFields/5.4.0c+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:36:06.159794"
+   },
+   {
+    "id": "4838ba20a6d86765c75aa9189cb66c96",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/4.3+T.galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.587874"
+   },
+   {
+    "id": "4838ba20a6d867653437e61c28a1ad2f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_filter/lofreq_filter/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.499258"
+   },
+   {
+    "id": "4838ba20a6d867650cfd6119abcc6408",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.423512"
+   },
+   {
+    "id": "4838ba20a6d867656a29c585fef349e1",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_indelqual/lofreq_indelqual/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.336906"
+   },
+   {
+    "id": "4838ba20a6d867659b1f117cb27779e9",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.240568"
+   },
+   {
+    "id": "4838ba20a6d86765b00a8c1f80cfd215",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.143416"
+   },
+   {
+    "id": "4838ba20a6d86765a5fd9eb0c8826846",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.2+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T19:30:25.061663"
+   },
+   {
+    "id": "4838ba20a6d8676505e073c4b9e2b2f0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/2.18.2.2",
+    "state": "ok",
+    "created": "2026-11-29T19:30:24.978555"
+   },
+   {
+    "id": "4838ba20a6d86765ba9c6e65f5c4ee00",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.13+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:30:24.892047"
+   },
+   {
+    "id": "4838ba20a6d86765a4ad1bf832b19a17",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.2",
+    "state": "ok",
+    "created": "2026-11-29T19:30:24.812513"
+   },
+   {
+    "id": "4838ba20a6d86765207e33b1cad845dd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/4.3+T.galaxy4",
+    "state": "ok",
+    "created": "2026-11-29T19:30:24.672756"
+   },
+   {
+    "id": "4838ba20a6d8676529eddbcfbdb89bd4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T19:30:24.601947"
+   },
+   {
+    "id": "4838ba20a6d86765e1e52459bfc4e71b",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-29T19:29:12.468112"
+   },
+   {
+    "id": "4838ba20a6d867658deb2fa9c5e298f1",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T19:28:29.737676"
+   },
+   {
+    "id": "4838ba20a6d867652db94f2d5ccf1788",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T19:28:28.853014"
+   },
+   {
+    "id": "4838ba20a6d867656cf96639e83ff8ff",
+    "tool": "__NEST__",
+    "state": "ok",
+    "created": "2026-11-29T19:28:14.371353"
+   },
+   {
+    "id": "4838ba20a6d86765ba21cd67aad064f2",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-29T19:27:39.679670"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 104,
+  "replies": 2,
+  "input": 10004660,
+  "cachedInput": 9790463,
+  "cacheWrite": 213885,
+  "cacheWriteIs": "measured",
+  "output": 22670,
+  "reasoning": 13594
+ },
+ "modelCostUsd": 0.136006,
+ "files": [
+  "variants-iwc-writeup.answer-2.md",
+  "variants-iwc-writeup.answer.md",
+  "variants-iwc-writeup.events-2.jsonl.gz",
+  "variants-iwc-writeup.events.jsonl.gz",
+  "variants-iwc-writeup.prompt-2.txt",
+  "variants-iwc-writeup.prompt.txt"
+ ]
+}

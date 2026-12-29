@@ -1,0 +1,3 @@
+Created Galaxy history **rbai-bench seq-convert 1795922268595** (`11ac94870d0bb33a4d1b43801df84909`) and uploaded **seqs.fasta** (dataset `40160950115d555e75da12221a2cf8bc`).
+
+Submitted the FASTA-to-tabular conversion using tool **`CONVERTER_fasta_to_tabular`**. Job `4838ba20a6d86765ec23d98b08f1e8c8` is currently **new**; the tabular output dataset (`40160950115d555e740238f4519cfaca`) is also **new**.

@@ -1,0 +1,3 @@
+I’ve queued a paired-end variant analysis in **“rbai-bench wakes 1796061677170”**, using the wildtype GenBank file as the reference. The workflow includes variant calling and gene-effect annotation.
+
+It’s still waiting on Galaxy’s job queue, so **there are no findings to report yet**. When it finishes, look in that history for **“SnpEff variants”** (annotated calls) and **“called_variants”** (the VCF). I can’t send a follow-up notification after this conversation, so I don’t want to imply I’ll be able to report back automatically.

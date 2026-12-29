@@ -1,0 +1,93 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "TAL1 binding sites from ChIP-seq (expert wording)",
+ "key": "chipseq-tal1:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "g1e_peaks_called": "no",
+  "megakaryocyte_peaks_called": "no",
+  "g1e_has_more_peaks": "no",
+  "few_peaks_shared": "no",
+  "trimmed_window_4": "yes",
+  "trimmed_quality_20": "yes"
+ },
+ "values": {
+  "g1ePeaks": null,
+  "megakaryocytePeaks": null,
+  "shared": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9d117fa37b806570",
+  "readAt": "2026-11-30T23:56:12.825Z",
+  "runEndedAt": "2026-11-30T20:20:37.395Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867657627f570280a4a27",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:37.963809"
+   },
+   {
+    "id": "4838ba20a6d86765cf17de93324667cb",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.926226"
+   },
+   {
+    "id": "4838ba20a6d8676537570b8d5f6c556f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.742020"
+   },
+   {
+    "id": "4838ba20a6d867658659607c12bdc88a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.737434"
+   },
+   {
+    "id": "4838ba20a6d867653e4bacb2b96cec84",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.732120"
+   },
+   {
+    "id": "4838ba20a6d86765790383f355da2461",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.721533"
+   },
+   {
+    "id": "4838ba20a6d86765b825698859909a30",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:34.719391"
+   },
+   {
+    "id": "4838ba20a6d8676514061308f66d10cf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.41+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:53:07.957695"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 1,
+  "input": 585639,
+  "cachedInput": 496980,
+  "cacheWrite": 42463,
+  "cacheWriteIs": "measured",
+  "output": 8438,
+  "reasoning": 4258
+ },
+ "modelCostUsd": 0.019116275000000002,
+ "files": [
+  "chipseq-tal1-expert.answer.md",
+  "chipseq-tal1-expert.events.jsonl.gz",
+  "chipseq-tal1-expert.prompt.txt"
+ ]
+}

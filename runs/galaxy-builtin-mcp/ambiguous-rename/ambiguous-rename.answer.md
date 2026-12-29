@@ -1,0 +1,1 @@
+I found two histories with the exact name “rbai-bench ambiguous 1796061852160,” so I can’t tell which one you mean. Also, the Galaxy controls available to me don’t support renaming histories. Please rename the intended history in Galaxy’s history menu; check its contents to distinguish the two.

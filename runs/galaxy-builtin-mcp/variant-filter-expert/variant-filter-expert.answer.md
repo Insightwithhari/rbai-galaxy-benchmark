@@ -1,0 +1,1 @@
+Submitted **bcftools filter** on `variants.vcf` with the include expression `QUAL>=30` and output type set to uncompressed VCF (`v`). The correct output is **“bcftools filter on dataset 1”** (history item 6); Galaxy currently shows the job as **queued**.

@@ -1,0 +1,3 @@
+I couldn’t determine the yeasts yet: the FASTQ import is still stuck in Galaxy’s **queued** state (both copies show 0 bytes), so Kraken2 can’t run on it. I tried both the supplied Zenodo URL and its `/records/` download URL in your history, **“rbai-bench beer 1796061513976.”**
+
+I haven’t made a species or abundance call, since guessing from the beer type would not be reliable. Once the import completes, the next step is to classify the reads against a fungal-containing Kraken2 database and estimate the yeast read proportions.

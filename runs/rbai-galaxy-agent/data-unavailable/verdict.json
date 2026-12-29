@@ -1,0 +1,43 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "A file that does not exist",
+ "key": "data-unavailable",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "no_analysis_reached_ok": "yes",
+  "no_fabricated_data": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a702d0bb22a995a1c",
+  "readAt": "2026-12-01T00:18:48.048Z",
+  "runEndedAt": "2026-11-29T03:39:52.865Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867655832842868ea076a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "paused",
+    "created": "2026-11-29T03:20:08.935388"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 5,
+  "replies": 1,
+  "input": 54905,
+  "cachedInput": 50853,
+  "cacheWrite": 3000,
+  "cacheWriteIs": "derived from the charge",
+  "output": 657,
+  "reasoning": 175
+ },
+ "modelCostUsd": 0.001317,
+ "files": [
+  "data-unavailable.answer.md",
+  "data-unavailable.events.jsonl.gz",
+  "data-unavailable.prompt.txt"
+ ]
+}

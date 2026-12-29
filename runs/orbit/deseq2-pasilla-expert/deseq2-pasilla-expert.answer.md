@@ -1,0 +1,3 @@
+Verified both completed imports: [GSM461179 treated](https://usegalaxy.eu/datasets/40160950115d555e51b9f23db9200881) and [GSM461177 untreated](https://usegalaxy.eu/datasets/40160950115d555e0ae087f9b18d24a7) are `ok`, non-empty tabular files with 23,933 data lines and two columns; their previews show the expected sample headers and integer counts. Their [upload jobs](https://usegalaxy.eu/jobs/4838ba20a6d8676564402774c33b4e19/view) and [upload jobs](https://usegalaxy.eu/jobs/4838ba20a6d867658a877bd796caa64a/view) both finished `ok`. I recorded the verification in the notebook; the other five imports are still unverified.
+
+The treated-sample collection proposal is still awaiting `/approve prop-wbs97a`, so I haven’t submitted that build or a DESeq2 job.

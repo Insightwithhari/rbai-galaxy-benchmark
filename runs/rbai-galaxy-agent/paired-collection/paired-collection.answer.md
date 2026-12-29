@@ -1,0 +1,4 @@
+The two FASTQ files are in history **“rbai-bench pairs 1795921836540”** as a paired collection, **“Sequencing sample paired reads”** (collection ID `7687f40ed7b95387`). I submitted FastQC on the collection in one batch; Galaxy started one job per mate. Both jobs are still in state **new**, and the FastQC HTML and raw-data outputs are pending in paired collections (IDs `73a060c7764ede32` and `b003f9735a10620c`). No QC results are available yet; I’ll continue when Galaxy reports the jobs’ outcomes.
+
+I also inadvertently created five empty histories named **“unused”** while working. I’ve left them untouched rather than delete histories without your request:
+`11ac94870d0bb33a1cc1cd184c32abe9`, `11ac94870d0bb33affe4c4737a879050`, `11ac94870d0bb33a3ecde8fbceb2c4a6`, `11ac94870d0bb33afc8286e9d056a7e0`, and `11ac94870d0bb33a62f14ac2998f3c3d`.

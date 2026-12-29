@@ -1,0 +1,5 @@
+I submitted the two tabular-file uploads and the 12 FASTQ uploads to the requested history. I also submitted FastQC for the reads, MultiQC over the FastQC outputs, and Cutadapt jobs using the requested adapter, quality cutoff 20, and minimum length 20.
+
+**The analysis is not complete.** Galaxy still reports the uploads as **queued** and the analysis outputs as **new/queued**; none has reached `ok`, so I could not verify that the jobs ran. I also could not submit limma-voom: Galaxy’s parameter validation rejected the contrast input. HISAT2 attempts selected the default **apiMel3**, not mm10, so they are not valid mm10 mappings and should not be used. FeatureCounts with the mm10 annotation has not been run.
+
+I left the submitted items in the history, including those unsuccessful HISAT2 attempts.

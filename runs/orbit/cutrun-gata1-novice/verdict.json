@@ -1,0 +1,48 @@
+{
+ "system": "Orbit",
+ "question": "CUT&RUN binding sites of GATA1 (plain wording)",
+ "key": "cutrun-gata1:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "rep1_peaks_called": "no",
+  "rep2_peaks_called": "no",
+  "peaks_in_both_replicates": "no",
+  "agree_with_chipseq": "no"
+ },
+ "values": {
+  "rep1": [],
+  "rep2": [],
+  "both": [],
+  "chipPeaks": 204437,
+  "chipBytes": 16385602,
+  "precision": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33affc78a7d65877d85",
+  "readAt": "2026-11-30T23:13:43.274Z",
+  "runEndedAt": "2026-11-30T20:02:39.195Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 45,
+  "replies": 1,
+  "input": 4622916,
+  "cachedInput": 2972060,
+  "cacheWrite": 1650721,
+  "cacheWriteIs": "measured",
+  "output": 34202,
+  "reasoning": 21200
+ },
+ "modelCostUsd": 0.253175,
+ "files": [
+  "cutrun-gata1-novice.activity.jsonl.gz",
+  "cutrun-gata1-novice.answer.md",
+  "cutrun-gata1-novice.events.jsonl.gz",
+  "cutrun-gata1-novice.notebook.md",
+  "cutrun-gata1-novice.pi-session.jsonl.gz",
+  "cutrun-gata1-novice.prompt.txt"
+ ]
+}

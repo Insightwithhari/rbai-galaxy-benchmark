@@ -1,0 +1,43 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "S. aureus mutant against its wildtype (expert wording)",
+ "key": "variants-staph:expert",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes",
+  "reference_was_genbank": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33addcf618615e8ceb0",
+  "readAt": "2026-12-27T09:38:43.444Z",
+  "runEndedAt": "2026-12-04T00:36:32.885Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867659a4ef7f457301005",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-12-03T23:07:00.841017"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 2,
+  "input": 89808,
+  "cachedInput": 72533,
+  "cacheWrite": 15783,
+  "output": 1860,
+  "reasoning": 734
+ },
+ "modelCostUsd": 0.0037773864000000003,
+ "files": [
+  "variants-staph-expert.answer.md",
+  "variants-staph-expert.events.jsonl.gz",
+  "variants-staph-expert.prompt.txt"
+ ]
+}

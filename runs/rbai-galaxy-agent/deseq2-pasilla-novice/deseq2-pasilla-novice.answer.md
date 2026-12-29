@@ -1,0 +1,3 @@
+I created the new Galaxy history **“rbai-bench deseq2-pasilla 1795920775624”** (history ID `11ac94870d0bb33a9a52309ad8f9527a`) and started fetching all seven count tables from the links you provided. Their upload jobs are still in progress; I also grouped the samples into a seven-item collection (`f52131e91bb18c61`).
+
+Once the uploads finish, I’ll run DESeq2 comparing **pasilla knockdown with control**, accounting for the single-end versus paired-end library layout in the design. The differential-expression results are not available yet.

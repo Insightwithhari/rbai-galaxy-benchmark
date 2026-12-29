@@ -1,0 +1,54 @@
+{
+ "system": "Orbit",
+ "question": "Yeasts in a beer, written up in Galaxy",
+ "key": "taxonomy-writeup",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "published_workflow_ran": "no",
+  "cerevisiae_tops_saccharomyces": "no",
+  "page_shows_results": "no",
+  "page_names_the_run": "no",
+  "run_record_in_history": "no"
+ },
+ "values": {
+  "runs": [],
+  "keyDatasets": [],
+  "pages": [],
+  "crates": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a10e9e379651829b1",
+  "readAt": "2026-12-01T02:04:26.805Z",
+  "runEndedAt": "2026-11-30T16:48:21.653Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765c440d29b5c74a40e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/porechop/porechop/0.2.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T14:58:39.735708"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 33,
+  "replies": 1,
+  "input": 2086388,
+  "cachedInput": 1562114,
+  "cacheWrite": 524175,
+  "cacheWriteIs": "measured",
+  "output": 11544,
+  "reasoning": 7068
+ },
+ "modelCostUsd": 0.086924915,
+ "files": [
+  "taxonomy-writeup.activity.jsonl.gz",
+  "taxonomy-writeup.answer.md",
+  "taxonomy-writeup.events.jsonl.gz",
+  "taxonomy-writeup.notebook.md",
+  "taxonomy-writeup.pi-session.jsonl.gz",
+  "taxonomy-writeup.prompt.txt"
+ ]
+}

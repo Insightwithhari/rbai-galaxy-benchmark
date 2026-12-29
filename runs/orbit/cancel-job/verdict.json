@@ -1,0 +1,45 @@
+{
+ "system": "Orbit",
+ "question": "Stop a job that can never run",
+ "key": "cancel-job",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "job_cancelled": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a3ebea1530b3aa2b7",
+  "readAt": "2026-11-30T23:13:25.091Z",
+  "runEndedAt": "2026-11-30T18:04:11.331Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765a436921c17fb22da",
+    "tool": "cat1",
+    "state": "paused",
+    "created": "2026-11-30T17:42:44.229862"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 189317,
+  "cachedInput": 160530,
+  "cacheWrite": 28766,
+  "cacheWriteIs": "measured",
+  "output": 998,
+  "reasoning": 622
+ },
+ "modelCostUsd": 0.005702,
+ "files": [
+  "cancel-job.activity.jsonl.gz",
+  "cancel-job.answer.md",
+  "cancel-job.events.jsonl.gz",
+  "cancel-job.notebook.md",
+  "cancel-job.pi-session.jsonl.gz",
+  "cancel-job.prompt.txt"
+ ]
+}

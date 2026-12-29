@@ -1,0 +1,42 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Keep variants of quality 30 or more (plain wording)",
+ "key": "variant-filter:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6efb17c817f64d82",
+  "readAt": "2026-12-01T00:18:59.852Z",
+  "runEndedAt": "2026-11-29T03:43:48.641Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765103d93286593c053",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T03:24:09.118863"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 9,
+  "replies": 2,
+  "input": 105729,
+  "cachedInput": 96193,
+  "cacheWrite": 7640,
+  "cacheWriteIs": "derived from the charge",
+  "output": 965,
+  "reasoning": 361
+ },
+ "modelCostUsd": 0.002589,
+ "files": [
+  "variant-filter-novice.answer.md",
+  "variant-filter-novice.events.jsonl.gz",
+  "variant-filter-novice.prompt.txt"
+ ]
+}

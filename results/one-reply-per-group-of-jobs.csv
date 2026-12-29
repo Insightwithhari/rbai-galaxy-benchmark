@@ -1,0 +1,23 @@
+﻿Question,Verdict,Checks that failed,Automatic replies,Model requests,Input tokens,Input tokens read from the cache,Input tokens written to the cache,Other input tokens,Output tokens,Model cost (USD)
+"Mouse RNA-seq, reads to changed genes (expert wording)",correct,,5,40,2338350,1689036,627027,22287,22787,0.108891
+CUT&RUN binding sites of GATA1 (plain wording),wrong,"rep1_peaks_called, rep2_peaks_called, peaks_in_both_replicates, agree_with_chipseq",2,29,1413900,1245743,155087,13070,17280,0.04179
+CUT&RUN binding sites of GATA1 (expert wording),correct,,3,40,2638436,1954858,671828,11750,17640,0.113522
+MRSA genome assembly and genes (expert wording),correct,,3,34,1856973,1562240,282658,12075,14871,0.059598
+"Fruit-fly RNA-seq, reads to changed genes (plain wording)",correct,,4,45,2150152,1731753,403004,15395,28733,0.08359900000000001
+"Fruit-fly RNA-seq, reads to changed genes (expert wording)",correct,,3,49,3500985,3079919,404500,16566,36085,0.101061
+TAL1 binding sites from ChIP-seq (plain wording),wrong,few_peaks_shared,1,20,1210410,1040663,164024,5723,20072,0.041518
+TAL1 binding sites from ChIP-seq (expert wording),wrong,few_peaks_shared,3,34,1264523,1054759,196625,13139,19176,0.046028
+S. aureus mutant against its wildtype (plain wording),correct,,1,27,1913594,1693252,206909,13433,11856,0.050067
+S. aureus mutant against its wildtype (expert wording),correct,,1,7,89808,72533,15783,1492,1860,0.003777
+"Yeasts in a beer, from Nanopore reads (plain wording)",correct,,3,20,393329,337935,49961,5433,5324,0.01283
+"Yeasts in a beer, from Nanopore reads (expert wording)",correct,,1,9,209172,149506,56511,3155,3230,0.010489
+Lysozyme ready for molecular dynamics (plain wording),correct,,2,15,315800,234891,77707,3202,6651,0.015708
+Lysozyme ready for molecular dynamics (expert wording),correct,,3,21,468133,399927,60925,7281,7419,0.016053
+"Mouse RNA-seq, reads to changed genes (plain wording)",correct,,2,33,2896887,2508620,374531,13736,37091,0.091822
+MRSA genome assembly and genes (plain wording),correct,,3,38,2531233,2021710,483227,26296,18323,0.09241199999999999
+
+"The 16 complex questions, three sets of runs"
+Runs,Correct,Automatic replies,Input tokens,Input tokens read from the cache,Input tokens written to the cache,Other input tokens,Output tokens,Model cost (USD)
+"RBAi Galaxy Agent, one reply per group of jobs (this sheet)",13,40,25191685,20777345,4230307,184033,268398,0.8892
+"RBAi Galaxy Agent, a reply after every job (sheet Runs)",14,165,52717053,41492059,10726378,498616,547808,2.0795
+galaxy-mcp (sheet Runs),13,,80431963,77550222,2880001,1740,187648,1.6607

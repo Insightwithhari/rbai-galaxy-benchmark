@@ -1,0 +1,35 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Upload a BED file with its genome build",
+ "key": "upload-dbkey",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "dataset_with_hg38_bed": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33acf5bda282e86af9c",
+  "readAt": "2026-11-30T23:48:44.448Z",
+  "runEndedAt": "2026-11-30T18:24:02.519Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 1,
+  "input": 32020,
+  "cachedInput": 29310,
+  "cacheWrite": 2692,
+  "cacheWriteIs": "measured",
+  "output": 308,
+  "reasoning": 52
+ },
+ "modelCostUsd": 0.000785,
+ "files": [
+  "upload-dbkey.answer.md",
+  "upload-dbkey.events.jsonl.gz",
+  "upload-dbkey.prompt.txt"
+ ]
+}

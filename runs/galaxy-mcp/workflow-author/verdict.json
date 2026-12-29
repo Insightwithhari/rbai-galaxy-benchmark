@@ -1,0 +1,36 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Write and save a workflow",
+ "key": "workflow-author",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "workflow_with_input_and_fastqc": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6876ba5eb7723b8c",
+  "readAt": "2026-12-01T02:05:25.538Z",
+  "runEndedAt": "2026-11-29T05:43:39.614Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 8,
+  "replies": 1,
+  "input": 137094,
+  "cachedInput": 112224,
+  "cacheWrite": 24846,
+  "cacheWriteIs": "measured",
+  "output": 1620,
+  "reasoning": 1215
+ },
+ "modelCostUsd": 0.00504,
+ "files": [
+  "workflow-author.answer.md",
+  "workflow-author.events.jsonl.gz",
+  "workflow-author.prompt.txt"
+ ]
+}

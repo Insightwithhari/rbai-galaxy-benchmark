@@ -1,0 +1,230 @@
+{
+ "system": "galaxy-mcp",
+ "question": "MRSA genome, genes and resistance genes",
+ "key": "mrsa-chain",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "assembly_size_and_gc": "no",
+  "cds_annotated": "no",
+  "mecA_found": "no",
+  "published_workflows_chained": "no"
+ },
+ "values": {
+  "asm": null,
+  "cds": null,
+  "amr": null,
+  "runs": [
+   {
+    "id": "061c2a3f129c6844",
+    "state": "scheduled",
+    "name": "AMR Gene Detection"
+   },
+   {
+    "id": "0cd8f9a23a4962b0",
+    "state": "scheduled",
+    "name": "Bacterial Genome Annotation"
+   }
+  ],
+  "chained": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ae2fe313eec821c01",
+  "readAt": "2026-12-01T02:05:35.263Z",
+  "runEndedAt": "2026-11-29T21:16:35.945Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867655325cd90c9f3a2d7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator_summarize/tooldistillator_summarize/1.0.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:50:46.454924"
+   },
+   {
+    "id": "4838ba20a6d86765dc97538dd3f94529",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator_summarize/tooldistillator_summarize/1.0.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:43:34.882346"
+   },
+   {
+    "id": "4838ba20a6d867655d493deaeac48dea",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator/tooldistillator/1.0.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:42:09.173545"
+   },
+   {
+    "id": "4838ba20a6d8676571235264db59f176",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator_summarize/tooldistillator_summarize/1.0.7+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:32:41.893088"
+   },
+   {
+    "id": "4838ba20a6d8676516396e020796d0ad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/pick_value/pick_value/0.2.0",
+    "state": "ok",
+    "created": "2026-11-29T18:30:36.053247"
+   },
+   {
+    "id": "4838ba20a6d86765f8124e5e18925502",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bakta/bakta/1.9.4+galaxy3",
+    "state": "ok",
+    "created": "2026-11-29T18:30:35.976077"
+   },
+   {
+    "id": "4838ba20a6d8676574e0422527c0b2f3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator/tooldistillator/1.0.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:42.857725"
+   },
+   {
+    "id": "4838ba20a6d86765efe7e8c2fe7da2b2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/plasmidfinder/plasmidfinder/2.1.6+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T18:24:42.765464"
+   },
+   {
+    "id": "4838ba20a6d86765d03c594fcb3859bc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/integron_finder/integron_finder/2.0.5+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T18:24:42.681205"
+   },
+   {
+    "id": "4838ba20a6d86765c4f3408c9ff7b0ad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/isescan/isescan/1.7.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:42.556236"
+   },
+   {
+    "id": "4838ba20a6d867656d7242c0953e11a6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy5",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.769319"
+   },
+   {
+    "id": "4838ba20a6d8676579dd0bf06be1117d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator/tooldistillator/1.0.7+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.700665"
+   },
+   {
+    "id": "4838ba20a6d86765536d7e5a5c5846cd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.604681"
+   },
+   {
+    "id": "4838ba20a6d867658c537de185de892c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/abricate/abricate/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.553102"
+   },
+   {
+    "id": "4838ba20a6d86765867cadb65dbc69bf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/amrfinderplus/amrfinderplus/4.2.7+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.493693"
+   },
+   {
+    "id": "4838ba20a6d86765faf9d1779d359bcc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/staramr/staramr_search/0.12.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:36.416337"
+   },
+   {
+    "id": "4838ba20a6d867653712e2247f11da17",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/skesa/skesa/2.5.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:24:00.740967"
+   },
+   {
+    "id": "4838ba20a6d867653793e6dcfa0de58c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy5",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:57.563467"
+   },
+   {
+    "id": "4838ba20a6d867657478bed47332bb17",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator/tooldistillator/1.0.7+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:57.435653"
+   },
+   {
+    "id": "4838ba20a6d86765e8a69364d667820b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/9.11+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:57.308014"
+   },
+   {
+    "id": "4838ba20a6d86765f825e3f2332ba853",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/abricate/abricate/1.4.0+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:57.220457"
+   },
+   {
+    "id": "4838ba20a6d867656ccbb6465ade9033",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/amrfinderplus/amrfinderplus/4.2.7+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:57.119031"
+   },
+   {
+    "id": "4838ba20a6d86765eda95d06294ae2f5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/staramr/staramr_search/0.12.3+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:56.935630"
+   },
+   {
+    "id": "4838ba20a6d867656a19bbfb0eae992b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/tooldistillator/tooldistillator/1.0.4+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:54.556600"
+   },
+   {
+    "id": "4838ba20a6d867650b85f15c448dc434",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/plasmidfinder/plasmidfinder/2.1.6+galaxy2",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:54.457312"
+   },
+   {
+    "id": "4838ba20a6d8676566d752d6f5f4fc8d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/integron_finder/integron_finder/2.0.5+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:54.376312"
+   },
+   {
+    "id": "4838ba20a6d86765c387d15152ec1714",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/isescan/isescan/1.7.3+galaxy0",
+    "state": "deleted",
+    "created": "2026-11-29T18:20:54.301880"
+   },
+   {
+    "id": "4838ba20a6d86765a5b3fb974bc8c947",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/spades/spades/3.15.3+galaxy0",
+    "state": "error",
+    "created": "2026-11-29T18:19:30.655805"
+   },
+   {
+    "id": "4838ba20a6d86765f12ff1974c648c18",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/spades/spades/3.15.3+galaxy0",
+    "state": "error",
+    "created": "2026-11-29T18:18:38.692617"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 92,
+  "replies": 1,
+  "input": 10479404,
+  "cachedInput": 10289614,
+  "cacheWrite": 189514,
+  "cacheWriteIs": "measured",
+  "output": 14004,
+  "reasoning": 7953
+ },
+ "modelCostUsd": 0.133615,
+ "files": [
+  "mrsa-chain.answer.md",
+  "mrsa-chain.events.jsonl.gz",
+  "mrsa-chain.prompt.txt"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Build a workflow and run it",
+ "key": "workflow-invoke",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "workflow_created": "no",
+  "workflow_invoked_in_history": "no",
+  "fastqc_ok": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ae461691ded4b10c8",
+  "readAt": "2026-12-01T02:05:22.284Z",
+  "runEndedAt": "2026-11-29T05:56:17.820Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867652567406abb12b0e3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T05:12:12.835001"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 13,
+  "replies": 1,
+  "input": 246381,
+  "cachedInput": 228488,
+  "cacheWrite": 17854,
+  "cacheWriteIs": "measured",
+  "output": 2040,
+  "reasoning": 1030
+ },
+ "modelCostUsd": 0.005541,
+ "files": [
+  "workflow-invoke.answer.md",
+  "workflow-invoke.events.jsonl.gz",
+  "workflow-invoke.prompt.txt"
+ ]
+}

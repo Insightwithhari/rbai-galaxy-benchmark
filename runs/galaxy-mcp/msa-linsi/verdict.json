@@ -1,0 +1,44 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Align three sequences with MAFFT L-INS-i",
+ "key": "msa-linsi",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "linsi_recorded": "yes",
+  "aligned_3_sequences": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a0d095c90c12ec21a",
+  "readAt": "2026-11-30T22:11:11.082Z",
+  "runEndedAt": "2026-11-29T03:00:58.474Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867659728b03288acc204",
+    "tool": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.526+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T02:43:48.165667"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 16,
+  "replies": 1,
+  "input": 1634450,
+  "cachedInput": 1430009,
+  "cacheWrite": 204393,
+  "cacheWriteIs": "measured",
+  "output": 3332,
+  "reasoning": 1390
+ },
+ "modelCostUsd": 0.04152,
+ "files": [
+  "msa-linsi.answer.md",
+  "msa-linsi.events.jsonl.gz",
+  "msa-linsi.prompt.txt"
+ ]
+}

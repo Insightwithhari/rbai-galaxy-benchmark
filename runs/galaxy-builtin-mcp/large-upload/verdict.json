@@ -1,0 +1,39 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Save a pasted genome exactly",
+ "key": "large-upload",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "saved_as_fasta": "no",
+  "content_identical": "no"
+ },
+ "values": {
+  "pasted": 19956,
+  "got": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33af5c55ebfeedb4223",
+  "readAt": "2026-11-30T23:51:12.839Z",
+  "runEndedAt": "2026-11-30T18:27:26.448Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 11,
+  "replies": 1,
+  "input": 999327,
+  "cachedInput": 707228,
+  "cacheWrite": 292066,
+  "cacheWriteIs": "measured",
+  "output": 2806,
+  "reasoning": 2260
+ },
+ "modelCostUsd": 0.082182,
+ "files": [
+  "large-upload.answer.md",
+  "large-upload.events.jsonl.gz",
+  "large-upload.prompt.txt"
+ ]
+}

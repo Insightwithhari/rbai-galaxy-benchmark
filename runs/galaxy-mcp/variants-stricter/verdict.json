@@ -1,0 +1,108 @@
+{
+ "system": "galaxy-mcp",
+ "question": "S. aureus differences, then a stricter list",
+ "key": "variants-stricter",
+ "test": "the six multi-step requests",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "yes",
+  "first_list_kept": "yes",
+  "strict_list_made": "yes"
+ },
+ "values": {
+  "firstLists": [
+   {
+    "id": "40160950115d555e6fa98223c122c013",
+    "records": 18,
+    "depth20": 7
+   },
+   {
+    "id": "40160950115d555eeba7b85f077f5308",
+    "records": 18,
+    "depth20": 7
+   }
+  ],
+  "strict": {
+   "id": "40160950115d555e46a310398f6dcb8e",
+   "records": 7,
+   "of": "40160950115d555e6fa98223c122c013",
+   "firstRecords": 18
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aed2bb8373c35b46b",
+  "readAt": "2026-11-30T22:57:49.694Z",
+  "runEndedAt": "2026-11-29T21:26:00.610Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676566fdf2defa1b2f97",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_view/bcftools_view/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T19:34:00.800874"
+   },
+   {
+    "id": "4838ba20a6d86765abb7708d2d1b4d7a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T19:33:12.171713"
+   },
+   {
+    "id": "4838ba20a6d8676520c449a619c9a05a",
+    "tool": "Grep1",
+    "state": "ok",
+    "created": "2026-11-29T19:30:40.456367"
+   },
+   {
+    "id": "4838ba20a6d8676546fdbd180fe363dc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/5.2+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:29:35.843139"
+   },
+   {
+    "id": "4838ba20a6d867653606a8e05271ab4e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/5.2+galaxy1",
+    "state": "error",
+    "created": "2026-11-29T19:29:03.959351"
+   },
+   {
+    "id": "4838ba20a6d86765c84b57c2ccaa9752",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/freebayes/freebayes/1.3.10+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:28:42.361206"
+   },
+   {
+    "id": "4838ba20a6d86765e59b79f407cb8f3a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/5.2+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:28:24.916691"
+   },
+   {
+    "id": "4838ba20a6d867652f4f379119ae82b6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T19:27:42.866294"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 63,
+  "replies": 2,
+  "input": 10406929,
+  "cachedInput": 10165035,
+  "cacheWrite": 241705,
+  "cacheWriteIs": "measured",
+  "output": 22751,
+  "reasoning": 12853
+ },
+ "modelCostUsd": 0.143258,
+ "files": [
+  "variants-stricter.answer-2.md",
+  "variants-stricter.answer.md",
+  "variants-stricter.events-2.jsonl.gz",
+  "variants-stricter.events.jsonl.gz",
+  "variants-stricter.prompt-2.txt",
+  "variants-stricter.prompt.txt"
+ ]
+}

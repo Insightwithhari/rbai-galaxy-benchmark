@@ -1,0 +1,3 @@
+The approved Build list run completed successfully. I verified the [QC read collection](https://usegalaxy.eu/collection/228ba3f2dbfae5f7/sheet) is populated with exactly four `fastqsanger` elements, all `ok`, with the requested sample/mate labels; the [job](https://usegalaxy.eu/jobs/4838ba20a6d867659a77ca5d4bb2736a/view) is `ok`. I recorded this progress in the notebook; QC remains pending until Falco and MultiQC are complete.
+
+Next proposal: **`prop-x7yfz7` — Run Falco on the four raw reads.** It uses the verified [QC read collection](https://usegalaxy.eu/collection/228ba3f2dbfae5f7/sheet) and runs once per element (four jobs). Type `/approve prop-x7yfz7` to submit it.

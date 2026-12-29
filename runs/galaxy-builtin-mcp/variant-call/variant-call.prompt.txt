@@ -1,0 +1,7 @@
+Create a Galaxy history named "rbai-bench variant-call 1796061813710". Upload this small VCF as variants.vcf:
+##fileformat=VCFv4.2
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr1	100	.	A	G	50	PASS	DP=10
+chr1	200	.	C	T	30	PASS	DP=8
+chr1	300	.	G	A	20	PASS	DP=5
+Then filter or annotate these variants using an appropriate Galaxy variant tool (bcftools, SnpSift, or similar). Report the tool id and job state.

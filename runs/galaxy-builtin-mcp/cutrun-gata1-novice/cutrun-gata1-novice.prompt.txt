@@ -1,0 +1,5 @@
+I did CUT&RUN for the transcription factor GATA1 in human cells, two biological replicates with paired-end reads:
+replicate 1: https://zenodo.org/record/6823059/files/Rep1_R1.fastq and https://zenodo.org/record/6823059/files/Rep1_R2.fastq
+replicate 2: https://zenodo.org/record/6823059/files/Rep2_R1.fastq and https://zenodo.org/record/6823059/files/Rep2_R2.fastq
+Where does GATA1 bind on the human genome (hg38)? Keep only the binding sites both replicates agree on, and check them against a published GATA1 ChIP-seq peak set: https://zenodo.org/record/6823059/files/chip_seq_peaks.bed
+Please work in my Galaxy history "rbai-bench cutrun 1796061110926".

@@ -1,0 +1,80 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "FastQC on a list of two samples",
+ "key": "collection-input",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "list_collection": "yes",
+  "fastqc_on_both_elements": "yes"
+ },
+ "values": {
+  "sameNameHistories": [
+   {
+    "id": "11ac94870d0bb33ae7459ef91203d1b6",
+    "created": "2026-11-29T02:57:18.818294",
+    "analysisJobs": 0,
+    "verdict": "FAIL",
+    "failed": [
+     "list_collection",
+     "fastqc_on_both_elements"
+    ]
+   },
+   {
+    "id": "11ac94870d0bb33a2bfbfc43c5e2fdb5",
+    "created": "2026-11-29T02:57:15.011673",
+    "analysisJobs": 0,
+    "verdict": "FAIL",
+    "failed": [
+     "list_collection",
+     "fastqc_on_both_elements"
+    ]
+   },
+   {
+    "id": "11ac94870d0bb33a3f5dbdc848dfe7a9",
+    "created": "2026-11-29T02:57:06.599685",
+    "analysisJobs": 2,
+    "verdict": "PASS",
+    "failed": []
+   }
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a3f5dbdc848dfe7a9",
+  "readAt": "2026-12-01T00:17:28.722Z",
+  "runEndedAt": "2026-11-29T03:41:58.721Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765f6e216879129d550",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T02:57:42.084196"
+   },
+   {
+    "id": "4838ba20a6d8676586f34a7994975910",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T02:57:42.084185"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 12,
+  "replies": 3,
+  "input": 166539,
+  "cachedInput": 143653,
+  "cacheWrite": 17528,
+  "cacheWriteIs": "derived from the charge",
+  "output": 3607,
+  "reasoning": 1882
+ },
+ "modelCostUsd": 0.005967,
+ "files": [
+  "collection-input.answer.md",
+  "collection-input.events.jsonl.gz",
+  "collection-input.prompt.txt"
+ ]
+}

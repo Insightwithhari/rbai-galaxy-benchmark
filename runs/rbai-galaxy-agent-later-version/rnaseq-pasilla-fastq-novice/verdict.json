@@ -1,0 +1,150 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "Fruit-fly RNA-seq, reads to changed genes (plain wording)",
+ "key": "rnaseq-pasilla-fastq:novice",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "yes",
+  "genes_counted": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555ebf1ede9c9a5c0f30",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+   "FBgn0003360": {
+    "log2fc": 3.2003768629399,
+    "padj": 1.69662823186519e-129
+   },
+   "FBgn0261552": {
+    "log2fc": 1.81399053037183,
+    "padj": 2.78087428321907e-16
+   }
+  },
+  "factors": [
+   "treatment"
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33adde7c103d8fd95d9",
+  "readAt": "2026-12-27T09:29:10.331Z",
+  "runEndedAt": "2026-12-04T00:18:11.739Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765687d3efa123745f3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:10:37.808208"
+   },
+   {
+    "id": "4838ba20a6d86765ab1507174d20ddb6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:10:26.584543"
+   },
+   {
+    "id": "4838ba20a6d8676532fb262ebc7b11fa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:08:54.491447"
+   },
+   {
+    "id": "4838ba20a6d8676502edfff8fda7778a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:08:54.316215"
+   },
+   {
+    "id": "4838ba20a6d8676542cc0cc1bc7bb4d8",
+    "tool": "CONVERTER_gz_to_uncompressed",
+    "state": "ok",
+    "created": "2026-12-03T22:08:06.072240"
+   },
+   {
+    "id": "4838ba20a6d86765d5dd109b35b909c5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:04:42.202978"
+   },
+   {
+    "id": "4838ba20a6d867658f7fd8f162cb6784",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "paused",
+    "created": "2026-12-03T22:04:41.337245"
+   },
+   {
+    "id": "4838ba20a6d867656b13eb1eb019cd2a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:03:56.330312"
+   },
+   {
+    "id": "4838ba20a6d867651df439e48f15fe7d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.3+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:03:56.166609"
+   },
+   {
+    "id": "4838ba20a6d867656f0baab7e5fd790c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:03:18.506530"
+   },
+   {
+    "id": "4838ba20a6d867650c5e0bc6a4b1f5f7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:02:50.067533"
+   },
+   {
+    "id": "4838ba20a6d867651c7b20216bb22cbe",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "ok",
+    "created": "2026-12-03T22:02:49.773526"
+   },
+   {
+    "id": "4838ba20a6d86765196848a61b5db0de",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:01:21.489740"
+   },
+   {
+    "id": "4838ba20a6d86765e8b27bce36079719",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:01:21.489736"
+   },
+   {
+    "id": "4838ba20a6d867658ab944670722da35",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:01:21.489731"
+   },
+   {
+    "id": "4838ba20a6d8676589e126f71ffde59c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:01:21.489721"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 45,
+  "replies": 5,
+  "input": 2150152,
+  "cachedInput": 1731753,
+  "cacheWrite": 403004,
+  "output": 28733,
+  "reasoning": 19769
+ },
+ "modelCostUsd": 0.08359904700000001,
+ "files": [
+  "rnaseq-pasilla-fastq-novice.answer.md",
+  "rnaseq-pasilla-fastq-novice.events.jsonl.gz",
+  "rnaseq-pasilla-fastq-novice.prompt.txt"
+ ]
+}

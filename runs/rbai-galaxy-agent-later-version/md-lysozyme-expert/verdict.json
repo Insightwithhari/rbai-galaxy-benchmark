@@ -1,0 +1,79 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "Lysozyme ready for molecular dynamics (expert wording)",
+ "key": "md-lysozyme:expert",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "neutralised_with_8_chloride": "yes",
+  "minimised": "yes",
+  "opls_spce_recorded": "yes",
+  "em_tolerance_1000": "yes"
+ },
+ "values": {
+  "system": {
+   "dataset": "40160950115d555e1ff2bb3834849a75",
+   "mol": {
+    "Protein_chain_A": 1,
+    "SOL": 10636,
+    "CL": 8
+   },
+   "ions": {
+    "chloride": 8,
+    "sodium": 0,
+    "net": 8
+   }
+  },
+  "integrators": [
+   "steep"
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ac22db9a73c89851d",
+  "readAt": "2026-12-27T09:39:30.740Z",
+  "runEndedAt": "2026-12-04T01:30:21.605Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867657680f3d227ee5152",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_em/gmx_em/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-04T00:03:29.729008"
+   },
+   {
+    "id": "4838ba20a6d867652185d81225b8d83f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_solvate/gmx_solvate/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-04T00:03:20.351218"
+   },
+   {
+    "id": "4838ba20a6d8676596c77350c83cb9fc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-04T00:03:13.953689"
+   },
+   {
+    "id": "4838ba20a6d8676520780c2bd20ab611",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_setup/gmx_setup/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-12-04T00:03:06.389686"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 4,
+  "input": 468133,
+  "cachedInput": 399927,
+  "cacheWrite": 60925,
+  "output": 7419,
+  "reasoning": 4732
+ },
+ "modelCostUsd": 0.016052515200000003,
+ "files": [
+  "md-lysozyme-expert.answer.md",
+  "md-lysozyme-expert.events.jsonl.gz",
+  "md-lysozyme-expert.prompt.txt"
+ ]
+}

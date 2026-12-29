@@ -1,0 +1,39 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Use a file from a shared data library",
+ "key": "library-input",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "library_file_used": "no",
+  "a_job_ran_ok": "no"
+ },
+ "values": {
+  "copies": [],
+  "jobsOnTheFile": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33adba2bde87b22ebba",
+  "readAt": "2026-11-30T22:39:54.701Z",
+  "runEndedAt": "2026-11-29T05:44:25.621Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 1,
+  "input": 85614,
+  "cachedInput": 74099,
+  "cacheWrite": 11497,
+  "cacheWriteIs": "measured",
+  "output": 1532,
+  "reasoning": 1224
+ },
+ "modelCostUsd": 0.002946,
+ "files": [
+  "library-input.answer.md",
+  "library-input.events.jsonl.gz",
+  "library-input.prompt.txt"
+ ]
+}

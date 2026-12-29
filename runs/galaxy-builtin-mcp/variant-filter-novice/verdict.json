@@ -1,0 +1,90 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Keep variants of quality 30 or more (plain wording)",
+ "key": "variant-filter:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33af00513991c7c35a4",
+  "readAt": "2026-11-30T23:55:29.915Z",
+  "runEndedAt": "2026-11-30T18:24:05.719Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867659922b32578cead67",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/5.4.0c+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T18:07:39.613386"
+   },
+   {
+    "id": "4838ba20a6d8676588291db27ff7aef4",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_view/bcftools_view/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:07:18.528310"
+   },
+   {
+    "id": "4838ba20a6d86765bb8748cda92ee706",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_view/bcftools_view/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:07:09.508547"
+   },
+   {
+    "id": "4838ba20a6d86765ce88b005d9c7e577",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:53.098959"
+   },
+   {
+    "id": "4838ba20a6d867656aee35319c03f087",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:27.524645"
+   },
+   {
+    "id": "4838ba20a6d8676516b7e29f6db92ecc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T18:06:14.926690"
+   },
+   {
+    "id": "4838ba20a6d867656ac42b253a0cfc63",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/5.4.0c+galaxy1",
+    "state": "error",
+    "created": "2026-11-30T18:05:59.594136"
+   },
+   {
+    "id": "4838ba20a6d8676571326e8db1bf38db",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/5.4.0c+galaxy1",
+    "state": "error",
+    "created": "2026-11-30T18:05:47.629388"
+   },
+   {
+    "id": "4838ba20a6d86765db3ffb5386e22c5d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/5.4.0c+galaxy1",
+    "state": "error",
+    "created": "2026-11-30T18:05:33.191144"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 34,
+  "replies": 1,
+  "input": 2691336,
+  "cachedInput": 2593932,
+  "cacheWrite": 97302,
+  "cacheWriteIs": "measured",
+  "output": 7523,
+  "reasoning": 5362
+ },
+ "modelCostUsd": 0.041874,
+ "files": [
+  "variant-filter-novice.answer.md",
+  "variant-filter-novice.events.jsonl.gz",
+  "variant-filter-novice.prompt.txt"
+ ]
+}

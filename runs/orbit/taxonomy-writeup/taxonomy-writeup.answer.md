@@ -1,0 +1,1 @@
+The approved Porechop run is submitted and recorded in the notebook. The [Porechop job](https://usegalaxy.eu/jobs/4838ba20a6d86765c440d29b5c74a40e) is still running, so its [trimmed FASTQ output](https://usegalaxy.eu/datasets/40160950115d555e3b48338cf0417dc0) is not verified yet.

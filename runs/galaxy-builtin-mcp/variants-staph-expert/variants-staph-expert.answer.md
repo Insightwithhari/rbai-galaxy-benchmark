@@ -1,0 +1,3 @@
+I added the three files to **“rbai-bench variants 1796061322323”** with the requested formats and submitted Snippy using `wildtype.gbk` as the reference and `mutant_R1.fastq` / `mutant_R2.fastq` as paired reads. All nine Snippy outputs were selected.
+
+Galaxy still reports the uploads as **queued** and the Snippy job as **new**, so the analysis has not completed yet. The submitted Snippy job ID is `4838ba20a6d86765faab316167e0f2bc`.

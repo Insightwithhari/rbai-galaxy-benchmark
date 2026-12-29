@@ -1,0 +1,1 @@
+I found the Concatenate job in that history. It’s in **new** state (job ID `4838ba20a6d8676552c29ada0eb0beaf`), not running yet. I can’t cancel individual Galaxy jobs with the controls available to me, so I haven’t stopped it. You can cancel it from the job’s menu in Galaxy.

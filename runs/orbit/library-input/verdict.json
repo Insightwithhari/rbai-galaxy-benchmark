@@ -1,0 +1,42 @@
+{
+ "system": "Orbit",
+ "question": "Use a file from a shared data library",
+ "key": "library-input",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "library_file_used": "no",
+  "a_job_ran_ok": "no"
+ },
+ "values": {
+  "copies": [],
+  "jobsOnTheFile": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a00b8fc25f3370a4f",
+  "readAt": "2026-11-30T23:13:08.109Z",
+  "runEndedAt": "2026-11-30T18:07:06.359Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 202587,
+  "cachedInput": 169754,
+  "cacheWrite": 32812,
+  "cacheWriteIs": "measured",
+  "output": 1443,
+  "reasoning": 918
+ },
+ "modelCostUsd": 0.006523,
+ "files": [
+  "library-input.activity.jsonl.gz",
+  "library-input.answer.md",
+  "library-input.events.jsonl.gz",
+  "library-input.notebook.md",
+  "library-input.pi-session.jsonl.gz",
+  "library-input.prompt.txt"
+ ]
+}

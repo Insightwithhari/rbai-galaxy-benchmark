@@ -1,0 +1,85 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "MRSA genome assembly and genes (expert wording)",
+ "key": "assembly-mrsa:expert",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "assembly_size_and_gc": "yes",
+  "cds_annotated": "yes",
+  "shovill_genome_size": "yes"
+ },
+ "values": {
+  "asm": {
+   "sequences": 43,
+   "length": 2911512,
+   "gcPercent": 32.78100863056721,
+   "dataset": "40160950115d555eae5f7485a2219c90"
+  },
+  "cds": {
+   "n": 2734,
+   "dataset": "40160950115d555e0b3f07f676079d22",
+   "ext": "gff3"
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a62d7a38c3d52ed65",
+  "readAt": "2026-12-27T09:27:43.706Z",
+  "runEndedAt": "2026-12-03T23:47:14.951Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765c1f8dc6071c7520b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/quast/quast/5.3.0+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T21:32:59.649517"
+   },
+   {
+    "id": "4838ba20a6d867656a76898ca407e213",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bakta/bakta/1.12.2+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T21:27:48.364203"
+   },
+   {
+    "id": "4838ba20a6d86765435df28006041a82",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/shovill/shovill/1.4.2+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T21:24:23.912532"
+   },
+   {
+    "id": "4838ba20a6d86765d4dade754a67c8ad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T21:23:08.392695"
+   },
+   {
+    "id": "4838ba20a6d86765f1ca7dfba137223c",
+    "tool": "CONVERTER_bz2_to_uncompressed",
+    "state": "ok",
+    "created": "2026-12-03T21:21:23.805398"
+   },
+   {
+    "id": "4838ba20a6d86765c8691f0ade07ab3e",
+    "tool": "CONVERTER_bz2_to_uncompressed",
+    "state": "ok",
+    "created": "2026-12-03T21:21:23.707033"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 34,
+  "replies": 4,
+  "input": 1856973,
+  "cachedInput": 1562240,
+  "cacheWrite": 282658,
+  "output": 14871,
+  "reasoning": 9328
+ },
+ "modelCostUsd": 0.0595976616,
+ "files": [
+  "assembly-mrsa-expert.answer.md",
+  "assembly-mrsa-expert.events.jsonl.gz",
+  "assembly-mrsa-expert.prompt.txt"
+ ]
+}

@@ -1,0 +1,10 @@
+In my Galaxy history "rbai-bench chipseq 1796046157956": upload these single-end reads as fastqsanger:
+https://zenodo.org/record/197100/files/G1E_input_R1_downsampled_SRR507859.fastqsanger
+https://zenodo.org/record/197100/files/G1E_input_R2_downsampled_SRR507860.fastqsanger
+https://zenodo.org/record/197100/files/G1E_Tal1_R1_downsampled_SRR492444.fastqsanger
+https://zenodo.org/record/197100/files/G1E_Tal1_R2_downsampled_SRR492445.fastqsanger
+https://zenodo.org/record/197100/files/Megakaryocyte_input_R1_downsampled_SRR492453.fastqsanger
+https://zenodo.org/record/197100/files/Megakaryocyte_input_R2_downsampled_SRR492454.fastqsanger
+https://zenodo.org/record/197100/files/Megakaryocyte_Tal1_R1_downsampled_SRR549006.fastqsanger
+https://zenodo.org/record/197100/files/Megakaryocytes_Tal1_R2_downsampled_SRR549007.fastqsanger
+Trim each with Trimmomatic, sliding window 4 bases at average quality 20; map with BWA against the built-in mm10 index; call peaks with MACS2 callpeak once per cell type, with both TAL1 replicates as treatment and both input replicates as control; then use bedtools Intersect intervals to find the peaks common to both cell types and those unique to each.

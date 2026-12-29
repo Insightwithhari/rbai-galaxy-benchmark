@@ -1,0 +1,39 @@
+{
+ "system": "Orbit",
+ "question": "S. aureus mutant against its wildtype (plain wording)",
+ "key": "variants-staph:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "no",
+  "stop_gained_in_mecR1": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a59289db5462868a8",
+  "readAt": "2026-11-30T21:51:24.234Z",
+  "runEndedAt": "2026-11-30T16:24:01.039Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 30,
+  "replies": 1,
+  "input": 1599071,
+  "cachedInput": 1013136,
+  "cacheWrite": 585848,
+  "cacheWriteIs": "measured",
+  "output": 15025,
+  "reasoning": 8598
+ },
+ "modelCostUsd": 0.090884,
+ "files": [
+  "variants-staph-novice.activity.jsonl.gz",
+  "variants-staph-novice.answer.md",
+  "variants-staph-novice.events.jsonl.gz",
+  "variants-staph-novice.notebook.md",
+  "variants-staph-novice.pi-session.jsonl.gz",
+  "variants-staph-novice.prompt.txt"
+ ]
+}

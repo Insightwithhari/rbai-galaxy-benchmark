@@ -1,0 +1,2 @@
+In my Galaxy history "rbai-bench heal 1795929157500", count how many regions of this BED file are on each chromosome: https://zenodo.org/records/1/files/rbai-missing-regions.bed
+Just start it, there's no need to wait for it to finish. If that link turns out not to work, the same file is also at https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed

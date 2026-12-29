@@ -1,0 +1,190 @@
+{
+ "system": "RBAi Galaxy Agent, later version (one reply per group of jobs)",
+ "question": "Fruit-fly RNA-seq, reads to changed genes (expert wording)",
+ "key": "rnaseq-pasilla-fastq:expert",
+ "test": "the 16 complex questions, later version",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "yes",
+  "genes_counted": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes",
+  "cutadapt_quality_20": "yes",
+  "cutadapt_min_length_20": "yes",
+  "deseq2_two_factors": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555edc92e55805985f89",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+   "FBgn0003360": {
+    "log2fc": -3.17011249669054,
+    "padj": 2.50463600764164e-170
+   },
+   "FBgn0261552": {
+    "log2fc": -1.77977389226532,
+    "padj": 3.75995034565826e-29
+   }
+  },
+  "factors": [
+   "Treatment",
+   "Sequencing"
+  ]
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9fb5600a3304939c",
+  "readAt": "2026-12-27T09:30:40.603Z",
+  "runEndedAt": "2026-12-04T00:36:06.719Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765c452fb8d8ba2ae93",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:20:58.029854"
+   },
+   {
+    "id": "4838ba20a6d867659af81774cb9f34b3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:20:57.781131"
+   },
+   {
+    "id": "4838ba20a6d8676516005d49647f59bc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:20:43.571886"
+   },
+   {
+    "id": "4838ba20a6d867650332f0432ac6544b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "ok",
+    "created": "2026-12-03T22:20:43.221051"
+   },
+   {
+    "id": "4838ba20a6d867659ac958a09adeea65",
+    "tool": "CONVERTER_gz_to_uncompressed",
+    "state": "ok",
+    "created": "2026-12-03T22:18:40.979412"
+   },
+   {
+    "id": "4838ba20a6d86765aefcedf9d08b3b3b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "deleting",
+    "created": "2026-12-03T22:17:59.763667"
+   },
+   {
+    "id": "4838ba20a6d86765fe859102df002af0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "deleting",
+    "created": "2026-12-03T22:17:59.285365"
+   },
+   {
+    "id": "4838ba20a6d8676573b6f68d42f227cf",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy6",
+    "state": "ok",
+    "created": "2026-12-03T22:17:47.559690"
+   },
+   {
+    "id": "4838ba20a6d8676560f551dd91fa08a7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:17:13.708669"
+   },
+   {
+    "id": "4838ba20a6d86765753149105d3c4b70",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:16:54.513085"
+   },
+   {
+    "id": "4838ba20a6d86765f06201ec4c911e20",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T22:16:29.549673"
+   },
+   {
+    "id": "4838ba20a6d8676547302f970f8d31da",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:14:01.226831"
+   },
+   {
+    "id": "4838ba20a6d867653647edc6fb1d13a3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+    "state": "error",
+    "created": "2026-12-03T22:13:44.043102"
+   },
+   {
+    "id": "4838ba20a6d8676500ec58464976f2f8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.1.1+galaxy3",
+    "state": "paused",
+    "created": "2026-12-03T22:09:48.696466"
+   },
+   {
+    "id": "4838ba20a6d86765490385200b908405",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11b+galaxy1",
+    "state": "error",
+    "created": "2026-12-03T22:08:52.721187"
+   },
+   {
+    "id": "4838ba20a6d86765a151d0c47f8965df",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "ok",
+    "created": "2026-12-03T22:08:48.979247"
+   },
+   {
+    "id": "4838ba20a6d86765ae5cdb747b6894b3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:07:51.454944"
+   },
+   {
+    "id": "4838ba20a6d86765d0c12701137a8337",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.3.2+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T22:07:47.653113"
+   },
+   {
+    "id": "4838ba20a6d86765e9ada8c47e2c247f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.3.2+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T22:07:47.568997"
+   },
+   {
+    "id": "4838ba20a6d86765ca44548c370e9164",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.3.2+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T22:07:47.148151"
+   },
+   {
+    "id": "4838ba20a6d86765813209170ee54556",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.3.2+galaxy0",
+    "state": "ok",
+    "created": "2026-12-03T22:07:46.103661"
+   },
+   {
+    "id": "4838ba20a6d867654955841b28dff1ad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-12-03T22:07:43.930524"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 49,
+  "replies": 4,
+  "input": 3500985,
+  "cachedInput": 3079919,
+  "cacheWrite": 404500,
+  "output": 36085,
+  "reasoning": 23359
+ },
+ "modelCostUsd": 0.10106078400000001,
+ "files": [
+  "rnaseq-pasilla-fastq-expert.answer.md",
+  "rnaseq-pasilla-fastq-expert.events.jsonl.gz",
+  "rnaseq-pasilla-fastq-expert.prompt.txt"
+ ]
+}

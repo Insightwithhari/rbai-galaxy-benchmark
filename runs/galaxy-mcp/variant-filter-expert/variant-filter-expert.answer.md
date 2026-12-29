@@ -1,0 +1,1 @@
+Submitted **bcftools filter** on `variants.vcf` with the include expression `QUAL>=30` and **uncompressed VCF** output. The job is queued in the history, and its output is **“bcftools filter on dataset 1”** (item 2). The input dataset is still processing, so the result is not ready yet.

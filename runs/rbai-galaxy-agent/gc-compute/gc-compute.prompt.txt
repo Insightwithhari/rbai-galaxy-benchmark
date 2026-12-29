@@ -1,0 +1,10 @@
+Create a Galaxy history named "rbai-bench gc-compute 1795922448333". Upload this FASTQ as reads.fastq datatype fastqsanger:
+@r1
+GATTACAGATTACAGATTACAGATTACA
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+@r2
+TTTTGGGGCCCCAAAATTTTGGGGCCCC
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+Then compute sequence composition or summary statistics with a Galaxy tool of your choosing. Report tool id and state.

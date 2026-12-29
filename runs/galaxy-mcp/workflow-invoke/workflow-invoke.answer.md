@@ -1,0 +1,3 @@
+I uploaded `1.fastqsanger` to **rbai-bench wf 1795929071609** and submitted FastQC. The upload is still running, so FastQC is queued; its HTML report and raw-data outputs have been added to the history but are not ready yet.
+
+I could not create the reusable workflow **rbai-bench qc 1795929071609**: the available Galaxy operations don’t include creating a workflow from scratch or importing one from a workflow file, and there wasn’t a matching IWC workflow to import. So the FastQC run was submitted directly, not through the requested workflow.

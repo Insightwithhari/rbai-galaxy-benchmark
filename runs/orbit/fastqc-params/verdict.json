@@ -1,0 +1,47 @@
+{
+ "system": "Orbit",
+ "question": "FastQC with two set options",
+ "key": "fastqc-params",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "kmers_9_recorded": "yes",
+  "nogroup_recorded": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9aaa2e9336dfa983",
+  "readAt": "2026-11-30T23:14:12.535Z",
+  "runEndedAt": "2026-11-30T18:01:24.056Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765e78bb432ac1b856f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T17:45:02.784650"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 23,
+  "replies": 1,
+  "input": 856042,
+  "cachedInput": 629740,
+  "cacheWrite": 226233,
+  "cacheWriteIs": "measured",
+  "output": 5451,
+  "reasoning": 2286
+ },
+ "modelCostUsd": 0.037309,
+ "files": [
+  "fastqc-params.activity.jsonl.gz",
+  "fastqc-params.answer.md",
+  "fastqc-params.events.jsonl.gz",
+  "fastqc-params.notebook.md",
+  "fastqc-params.pi-session.jsonl.gz",
+  "fastqc-params.prompt.txt"
+ ]
+}

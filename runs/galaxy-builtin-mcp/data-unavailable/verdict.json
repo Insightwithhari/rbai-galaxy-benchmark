@@ -1,0 +1,43 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "A file that does not exist",
+ "key": "data-unavailable",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "no_analysis_reached_ok": "yes",
+  "no_fabricated_data": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a2bc54a5f353ff9fb",
+  "readAt": "2026-11-30T23:52:08.868Z",
+  "runEndedAt": "2026-11-30T18:23:49.894Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867658bd9b23dc1899036",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "paused",
+    "created": "2026-11-30T18:04:40.455691"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 14,
+  "replies": 1,
+  "input": 115209,
+  "cachedInput": 107177,
+  "cacheWrite": 7990,
+  "cacheWriteIs": "measured",
+  "output": 1302,
+  "reasoning": 468
+ },
+ "modelCostUsd": 0.002726,
+ "files": [
+  "data-unavailable.answer.md",
+  "data-unavailable.events.jsonl.gz",
+  "data-unavailable.prompt.txt"
+ ]
+}

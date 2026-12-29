@@ -1,0 +1,3 @@
+Work has started in the requested history. Galaxy is fetching the 12 FASTQ files and the count table, sample sheet, and gene-length data. I’ve also queued extraction of the **first 1,000 reads per sample**, followed by FastQC on those subsets.
+
+Once the quality reports finish, I’ll use them to guide trimming, then align the cleaned reads to **mm10** and count genes. I’ll separately check the full count table and sample sheet for the basal pregnancy-versus-lactation comparison, then run **length-bias-corrected GO Biological Process enrichment** using the supplied gene lengths. The jobs are asynchronous; I’ll continue when their results arrive.

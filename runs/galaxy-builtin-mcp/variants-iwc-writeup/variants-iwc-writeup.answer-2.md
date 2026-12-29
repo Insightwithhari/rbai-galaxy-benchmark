@@ -1,0 +1,5 @@
+I can’t create a truthful differences-and-effects write-up yet: the R1/R2 reads and GenBank reference are still **queued**, and invocation **22dc4b14a3db4b0a** remains **scheduled**. Its analysis jobs are still `new`, so there are no completed variants to summarize.
+
+I haven’t added a report page or a purported workflow-run RO-Crate to the history. Without completed results, a report would be incomplete, and this Galaxy connection doesn’t provide a tool to export the invocation’s RO-Crate. I don’t want to substitute a hand-made archive and present it as Galaxy’s run crate.
+
+The submitted run uses the published IWC workflow **“Generic variation analysis on WGS PE data”**. Its configured steps include fastp preprocessing, BWA-MEM mapping, duplicate removal, LoFreq calling/filtering, and SnpEff annotation from the supplied GenBank file. The run’s database name is `saureus_wildtype`; the workflow’s call settings include minimum coverage 5, minimum base quality 30, and a LoFreq significance threshold of 0.0005. Once Galaxy processes the inputs, the annotated VCF and run provenance can support the lab write-up and paper archive.

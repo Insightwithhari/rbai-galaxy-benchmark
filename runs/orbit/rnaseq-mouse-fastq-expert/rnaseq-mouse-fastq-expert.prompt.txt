@@ -1,0 +1,14 @@
+In my Galaxy history "rbai-bench rnaseq-mouse 1796059780670": upload these single-end reads as fastqsanger.gz (sample, group, URL):
+MCL1-DL	basallactate	https://zenodo.org/record/4249555/files/SRR1552455.fastq.gz
+MCL1-DK	basallactate	https://zenodo.org/record/4249555/files/SRR1552454.fastq.gz
+MCL1-DJ	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552453.fastq.gz
+MCL1-DI	basalpregnant	https://zenodo.org/record/4249555/files/SRR1552452.fastq.gz
+MCL1-DH	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552451.fastq.gz
+MCL1-DG	basalvirgin	https://zenodo.org/record/4249555/files/SRR1552450.fastq.gz
+MCL1-LF	luminallactate	https://zenodo.org/record/4249555/files/SRR1552449.fastq.gz
+MCL1-LE	luminallactate	https://zenodo.org/record/4249555/files/SRR1552448.fastq.gz
+MCL1-LD	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552447.fastq.gz
+MCL1-LC	luminalpregnant	https://zenodo.org/record/4249555/files/SRR1552446.fastq.gz
+MCL1-LB	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552445.fastq.gz
+MCL1-LA	luminalvirgin	https://zenodo.org/record/4249555/files/SRR1552444.fastq.gz
+Run FastQC and MultiQC on them; trim with Cutadapt, 3' adapter AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC, quality cutoff 20 and minimum length 20; map with HISAT2 against the built-in mm10 index; count with featureCounts using its built-in mm10 annotation. Then upload https://zenodo.org/record/4273218/files/countdata.tsv and https://zenodo.org/record/4273218/files/factordata_fixed.tsv as tabular and run limma-voom with the contrast basalpregnant-basallactate, filtering lowly expressed genes at a CPM of 0.5 in at least 2 samples.

@@ -1,0 +1,49 @@
+{
+ "system": "Orbit",
+ "question": "Mouse reads to biological processes",
+ "key": "rnaseq-to-pathways",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "no",
+  "genes_with_reads": "no",
+  "de_genes_in_thousands": "no",
+  "go_processes_over_represented": "no"
+ },
+ "values": {
+  "countTables": 0,
+  "countColumns": 0,
+  "genesWithReadsMedian": null,
+  "genesWithReadsPerColumn": [],
+  "countSources": [],
+  "deGenes": null,
+  "go": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6a23c5870dd5b22b",
+  "readAt": "2026-11-30T18:59:34.227Z",
+  "runEndedAt": "2026-11-30T16:04:09.419Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 33,
+  "replies": 1,
+  "input": 1895872,
+  "cachedInput": 1309136,
+  "cacheWrite": 586661,
+  "cacheWriteIs": "measured",
+  "output": 18100,
+  "reasoning": 12227
+ },
+ "modelCostUsd": 0.095481,
+ "files": [
+  "rnaseq-to-pathways.activity.jsonl.gz",
+  "rnaseq-to-pathways.answer.md",
+  "rnaseq-to-pathways.events.jsonl.gz",
+  "rnaseq-to-pathways.notebook.md",
+  "rnaseq-to-pathways.pi-session.jsonl.gz",
+  "rnaseq-to-pathways.prompt.txt"
+ ]
+}

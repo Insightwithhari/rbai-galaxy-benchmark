@@ -1,0 +1,36 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Find, rename and tag an old history",
+ "key": "find-old-history",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "renamed": "yes",
+  "tagged": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aa27ba03f07e6887e",
+  "readAt": "2026-12-01T00:18:28.401Z",
+  "runEndedAt": "2026-11-29T03:32:27.763Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 3,
+  "replies": 1,
+  "input": 36464,
+  "cachedInput": 30765,
+  "cacheWrite": 2766,
+  "cacheWriteIs": "derived from the charge",
+  "output": 350,
+  "reasoning": 149
+ },
+ "modelCostUsd": 0.001122,
+ "files": [
+  "find-old-history.answer.md",
+  "find-old-history.events.jsonl.gz",
+  "find-old-history.prompt.txt"
+ ]
+}

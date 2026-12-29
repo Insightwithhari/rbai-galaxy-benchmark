@@ -1,0 +1,5 @@
+Analysis is underway in Galaxy history **`rbai-bench chipseq 1796336593456`** (`11ac94870d0bb33a5e3a823b2d9feba6`).
+
+The eight FASTQ uploads are still processing, and the alignments and peak-calling jobs are queued behind them. I’m using the mouse **mm10** reference, aligning the single-end reads, then calling narrow TAL1 peaks with MACS2 against each replicate’s matched input control (q-value cutoff 0.05). To make the comparison replicate-supported, I’ve also started intersections requiring at least **50% reciprocal overlap** between replicate peaks and between cell-type consensus sets.
+
+The four MACS2 calls are queued as jobs `4838ba20a6d86765e33735296268eaea`, `4838ba20a6d8676551af4e06951fc0b5`, `4838ba20a6d867659693e5c58656bc97`, and `4838ba20a6d867651e8beca31405dfe7`. The final shared-site comparison is queued as `4838ba20a6d86765f48161b8e7d5fd10`. I’ll report the peak coordinates, counts, and shared sites once Galaxy finishes and I’ve read the resulting datasets.

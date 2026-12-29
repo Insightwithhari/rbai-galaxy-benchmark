@@ -1,0 +1,39 @@
+{
+ "system": "Orbit",
+ "question": "Archive a history",
+ "key": "archive-history",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "archived": "no",
+  "nothing_deleted": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ab1803fb8d86cad55",
+  "readAt": "2026-11-30T23:13:33.744Z",
+  "runEndedAt": "2026-11-30T18:00:39.017Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 191034,
+  "cachedInput": 161430,
+  "cacheWrite": 29583,
+  "cacheWriteIs": "measured",
+  "output": 1651,
+  "reasoning": 1149
+ },
+ "modelCostUsd": 0.00614,
+ "files": [
+  "archive-history.activity.jsonl.gz",
+  "archive-history.answer.md",
+  "archive-history.events.jsonl.gz",
+  "archive-history.notebook.md",
+  "archive-history.pi-session.jsonl.gz",
+  "archive-history.prompt.txt"
+ ]
+}

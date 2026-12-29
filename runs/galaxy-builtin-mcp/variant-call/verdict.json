@@ -1,0 +1,36 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Filter or annotate a small VCF",
+ "key": "variant-call",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_vcf": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a3e4a3b19b9aaf88b",
+  "readAt": "2026-11-30T23:52:13.030Z",
+  "runEndedAt": "2026-11-30T18:23:36.883Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 12,
+  "replies": 1,
+  "input": 893601,
+  "cachedInput": 542310,
+  "cacheWrite": 351255,
+  "cacheWriteIs": "measured",
+  "output": 2265,
+  "reasoning": 1264
+ },
+ "modelCostUsd": 0.087306,
+ "files": [
+  "variant-call.answer.md",
+  "variant-call.events.jsonl.gz",
+  "variant-call.prompt.txt"
+ ]
+}

@@ -1,0 +1,4 @@
+These two files are the forward and reverse reads of one sequencing sample:
+https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq1.fq
+https://raw.githubusercontent.com/galaxyproject/tools-iuc/61d055a8abacf009e8afe2d72377e6769ad08f42/tools/fastp/test-data/bwa-mem-fastq2.fq
+In my Galaxy history "rbai-bench pairs 1795929310547", keep them together as a pair and run FastQC over the pair in one go.

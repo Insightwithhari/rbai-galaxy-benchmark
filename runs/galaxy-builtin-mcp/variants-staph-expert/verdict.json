@@ -1,0 +1,56 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "S. aureus mutant against its wildtype (expert wording)",
+ "key": "variants-staph:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "yes",
+  "reference_was_genbank": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a404f615da6e62daa",
+  "readAt": "2026-11-30T23:19:54.046Z",
+  "runEndedAt": "2026-11-30T19:25:30.299Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765faab316167e0f2bc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:58:37.819899"
+   },
+   {
+    "id": "4838ba20a6d86765f2904b5e565f719c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "running",
+    "created": "2026-11-30T17:57:59.135795"
+   },
+   {
+    "id": "4838ba20a6d86765d04d6aeb4a11f726",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:57:14.940424"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 18,
+  "replies": 1,
+  "input": 279289,
+  "cachedInput": 241155,
+  "cacheWrite": 38080,
+  "cacheWriteIs": "measured",
+  "output": 6403,
+  "reasoning": 4309
+ },
+ "modelCostUsd": 0.010378,
+ "files": [
+  "variants-staph-expert.answer.md",
+  "variants-staph-expert.events.jsonl.gz",
+  "variants-staph-expert.prompt.txt"
+ ]
+}

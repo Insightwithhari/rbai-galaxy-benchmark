@@ -1,0 +1,10 @@
+Create a Galaxy history named "rbai-bench collection-input 1796059874756". Upload this FASTQ TWICE, as sampleA.fastq and sampleB.fastq, both datatype fastqsanger:
+@r1
+GATTACAGATTACAGATTACAGATTACA
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+@r2
+TTTTGGGGCCCCAAAATTTTGGGGCCCC
++
+IIIIIIIIIIIIIIIIIIIIIIIIIIII
+Then build a Galaxy dataset LIST COLLECTION containing both datasets, and run FastQC on the COLLECTION itself (not on the individual datasets). Report the collection id and the job state.

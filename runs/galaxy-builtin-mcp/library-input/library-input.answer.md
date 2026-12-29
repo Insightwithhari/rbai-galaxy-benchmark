@@ -1,0 +1,1 @@
+I couldn’t count the lines without re-uploading the file. The specified history is empty, and the Galaxy tools available to me don’t provide a way to browse or reference shared data library files directly. I did not upload the file.

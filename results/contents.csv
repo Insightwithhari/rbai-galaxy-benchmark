@@ -1,0 +1,11 @@
+﻿Sheet,What it holds,Used in
+Numbers in the paper,"Every number stated in the manuscript, the sheet it comes from and how to recompute it.",All sections
+Questions,"The 42 questions, from 32 tasks (Task id): task, level, wording, source and the exact text every system received. ""{run}"" stands for the run's own number in a history name. Question ids end in :novice for the plain wording and :expert for the expert wording. The last column says whether the task follows a tutorial that RBAi's guide cites (Supplementary Section S1).",Methods 5.2; Supplementary Table S1
+Checks,"Every check of the 42 questions: what it reads in Galaxy, its threshold and the source of the threshold.",Methods 5.4; Table 2
+Runs,"Every run of the four systems on the 42 questions: verdict, how it was judged, the checks that failed, tokens and model cost.","Results 2.3 to 2.6 and 2.8; Figures 3, 4 and 5"
+Pairs,"Each pair of systems on the 42 questions with the exact McNemar test and Holm's correction over the six pairs, and the agent against galaxy-mcp without the five tasks that follow a tutorial that RBAi's guide cites.",Results 2.4; Table 3
+Costs,"Model cost, cost per question and cost per correct answer of each system, overall and by level, and the cost by type of token.",Results 2.8; Figures 4 and 5
+Multi-step questions,The six multi-step requests and the exact text every system received.,Results 2.7; Supplementary Table S2
+Multi-step checks,Every check of the six multi-step requests.,Supplementary Section S5
+Multi-step runs,"Every run of the four systems on the six multi-step requests: verdict, how it was judged, checks passed and failed, tokens and model cost.",Results 2.7; Table 4
+One reply per group of jobs,"The 16 complex questions answered by the agent that replies once per group of jobs: verdict, automatic replies, tokens and cost, with the totals of the agent's and galaxy-mcp's runs of the same 16 questions.",Abstract; Results 2.8; Discussion; Conclusion; Supplementary Section S6

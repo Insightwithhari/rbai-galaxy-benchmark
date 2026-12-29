@@ -1,0 +1,43 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Filter or annotate a small VCF",
+ "key": "variant-call",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_vcf": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a243cabea92918426",
+  "readAt": "2026-12-01T00:18:45.404Z",
+  "runEndedAt": "2026-11-29T03:38:48.530Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765d70952134bea8a0a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T03:19:02.161521"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 9,
+  "replies": 3,
+  "input": 107587,
+  "cachedInput": 95896,
+  "cacheWrite": 9801,
+  "cacheWriteIs": "derived from the charge",
+  "output": 1685,
+  "reasoning": 551
+ },
+ "modelCostUsd": 0.003216,
+ "files": [
+  "variant-call.answer.md",
+  "variant-call.events.jsonl.gz",
+  "variant-call.prompt.txt"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "system": "Orbit",
+ "question": "MRSA genome assembly and genes (expert wording)",
+ "key": "assembly-mrsa:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "assembly_size_and_gc": "no",
+  "cds_annotated": "no",
+  "shovill_genome_size": "no"
+ },
+ "values": {
+  "asm": null,
+  "cds": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a89ab2a0d9ca0dd2d",
+  "readAt": "2026-11-30T21:40:18.446Z",
+  "runEndedAt": "2026-11-30T16:25:16.773Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867652efdebc9d35f1482",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-30T16:22:01.031620"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 50,
+  "replies": 1,
+  "input": 3089156,
+  "cachedInput": 2366730,
+  "cacheWrite": 722276,
+  "cacheWriteIs": "measured",
+  "output": 14130,
+  "reasoning": 8528
+ },
+ "modelCostUsd": 0.1210318,
+ "files": [
+  "assembly-mrsa-expert.activity.jsonl.gz",
+  "assembly-mrsa-expert.answer.md",
+  "assembly-mrsa-expert.events.jsonl.gz",
+  "assembly-mrsa-expert.notebook.md",
+  "assembly-mrsa-expert.pi-session.jsonl.gz",
+  "assembly-mrsa-expert.prompt.txt"
+ ]
+}

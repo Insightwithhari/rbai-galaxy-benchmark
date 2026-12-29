@@ -1,0 +1,58 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Changed genes from count tables (expert wording)",
+ "key": "deseq2-pasilla:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes",
+  "treatment_factor_recorded": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555ec6d7b48430e485ac",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+   "FBgn0003360": {
+    "log2fc": -3.20037667769995,
+    "padj": 1.69668912425412e-129
+   },
+   "FBgn0261552": {
+    "log2fc": -1.8139900168957,
+    "padj": 2.7809369877586e-16
+   }
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6f5f683b8d2890b0",
+  "readAt": "2026-12-01T00:17:17.124Z",
+  "runEndedAt": "2026-11-29T03:40:44.274Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765b82947b0fb4e7b71",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy6",
+    "state": "ok",
+    "created": "2026-11-29T02:56:05.640302"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 16,
+  "replies": 4,
+  "input": 688276,
+  "cachedInput": 426031,
+  "cacheWrite": 258873,
+  "cacheWriteIs": "derived from the charge",
+  "output": 5685,
+  "reasoning": 3533
+ },
+ "modelCostUsd": 0.039799,
+ "files": [
+  "deseq2-pasilla-expert.answer.md",
+  "deseq2-pasilla-expert.events.jsonl.gz",
+  "deseq2-pasilla-expert.prompt.txt"
+ ]
+}

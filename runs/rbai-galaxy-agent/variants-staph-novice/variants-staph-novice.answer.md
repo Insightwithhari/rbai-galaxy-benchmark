@@ -1,0 +1,5 @@
+I’ve started the analysis in **“rbai-bench variants 1795887355452”** (history ID `11ac94870d0bb33aaed370990920fcde`).
+
+I uploaded the paired mutant reads and wildtype GenBank, FASTA, and GFF files from your links, and grouped the reads as a paired sample. Galaxy showed the uploads as **queued** when I submitted the analysis. The selected workflow uses the wildtype **GenBank** file to build a matching reference and gene-annotation database, then maps the reads, calls variants, and annotates their effects. I also configured it to retain noncoding/intergenic calls rather than filtering them out.
+
+The workflow invocation is **new/running asynchronously**, with invocation ID `992e8c7ea34fdc41`. I’ll report the called differences and their predicted gene effects once Galaxy finishes and the results are available. These predictions describe sequence consequences; they do not by themselves establish an experimentally measured effect on gene function.

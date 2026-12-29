@@ -1,0 +1,1 @@
+Put the BED file https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.bed into my Galaxy history "rbai-bench dbkey 1796060574588" as a BED dataset. Its coordinates are on the human hg38 assembly, so record that on the dataset.

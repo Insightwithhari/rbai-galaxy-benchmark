@@ -1,0 +1,90 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "Lysozyme ready for molecular dynamics (expert wording)",
+ "key": "md-lysozyme:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "neutralised_with_8_chloride": "yes",
+  "minimised": "no",
+  "opls_spce_recorded": "yes",
+  "em_tolerance_1000": "no"
+ },
+ "values": {
+  "system": {
+   "dataset": "40160950115d555e1f5bd8d311da36f9",
+   "mol": {
+    "Protein_chain_A": 1,
+    "SOL": 3376,
+    "CL": 8
+   },
+   "ions": {
+    "chloride": 8,
+    "sodium": 0,
+    "net": 8
+   }
+  },
+  "integrators": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a8df4119850ac129d",
+  "readAt": "2026-11-30T23:52:18.632Z",
+  "runEndedAt": "2026-11-30T19:30:14.879Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765a3475067fa1684fd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_solvate/gmx_solvate/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:03:31.766133"
+   },
+   {
+    "id": "4838ba20a6d86765e7e9bb9d8154ebad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:03:01.917906"
+   },
+   {
+    "id": "4838ba20a6d86765aa6f16af31f6d984",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_setup/gmx_setup/2022+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:02:47.193564"
+   },
+   {
+    "id": "4838ba20a6d867659986d47b03fb88f2",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:02:41.474533"
+   },
+   {
+    "id": "4838ba20a6d867653548a55b00e85139",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T18:02:25.949805"
+   },
+   {
+    "id": "4838ba20a6d86765703e92c9221d20d5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/get_pdb/get_pdb/0.1.1",
+    "state": "ok",
+    "created": "2026-11-30T18:00:40.708973"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 29,
+  "replies": 1,
+  "input": 5867569,
+  "cachedInput": 5393532,
+  "cacheWrite": 473950,
+  "cacheWriteIs": "measured",
+  "output": 8659,
+  "reasoning": 5632
+ },
+ "modelCostUsd": 0.15437,
+ "files": [
+  "md-lysozyme-expert.answer.md",
+  "md-lysozyme-expert.events.jsonl.gz",
+  "md-lysozyme-expert.prompt.txt"
+ ]
+}

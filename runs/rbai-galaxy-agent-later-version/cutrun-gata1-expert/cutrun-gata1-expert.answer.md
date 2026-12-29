@@ -1,0 +1,3 @@
+I found the requested history and started fetching the reads and BED file into it as `fastqsanger` and `bed` (hg38), respectively. Three uploads have completed; `Rep1_R2.fastq` is still running.
+
+The `Rep2_R1.fastq` upload requests returned Galaxy 504 errors. A history check also timed out, so I can’t yet tell whether that dataset was created. I haven’t started trimming or downstream analysis until both replicates’ paired reads are available. I’ll continue when the running upload finishes and Galaxy is reachable.

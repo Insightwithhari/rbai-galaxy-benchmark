@@ -1,0 +1,1 @@
+Make me a small reusable Galaxy workflow named "rbai-bench qc 1795921101794" that takes one FASTQ file and runs FastQC on it. Then use it on the reads at https://raw.githubusercontent.com/galaxyproject/galaxy/dev/test-data/1.fastqsanger in my history "rbai-bench wf 1795921101794".

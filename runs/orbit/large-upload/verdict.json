@@ -1,0 +1,42 @@
+{
+ "system": "Orbit",
+ "question": "Save a pasted genome exactly",
+ "key": "large-upload",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "saved_as_fasta": "no",
+  "content_identical": "no"
+ },
+ "values": {
+  "pasted": 19956,
+  "got": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a7e4156bb11b3f0ab",
+  "readAt": "2026-11-30T23:13:08.829Z",
+  "runEndedAt": "2026-11-30T18:04:35.630Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 5,
+  "replies": 1,
+  "input": 160879,
+  "cachedInput": 123716,
+  "cacheWrite": 37148,
+  "cacheWriteIs": "measured",
+  "output": 2134,
+  "reasoning": 1872
+ },
+ "modelCostUsd": 0.006949,
+ "files": [
+  "large-upload.activity.jsonl.gz",
+  "large-upload.answer.md",
+  "large-upload.events.jsonl.gz",
+  "large-upload.notebook.md",
+  "large-upload.pi-session.jsonl.gz",
+  "large-upload.prompt.txt"
+ ]
+}

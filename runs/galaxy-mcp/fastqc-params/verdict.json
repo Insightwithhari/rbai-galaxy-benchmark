@@ -1,0 +1,44 @@
+{
+ "system": "galaxy-mcp",
+ "question": "FastQC with two set options",
+ "key": "fastqc-params",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "kmers_9_recorded": "yes",
+  "nogroup_recorded": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a658c1f14d12f65af",
+  "readAt": "2026-11-30T22:40:05.249Z",
+  "runEndedAt": "2026-11-29T05:38:50.432Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867653590ef8dc46702cd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T05:20:13.624821"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 19,
+  "replies": 1,
+  "input": 1755835,
+  "cachedInput": 1646613,
+  "cacheWrite": 109165,
+  "cacheWriteIs": "measured",
+  "output": 2922,
+  "reasoning": 1621
+ },
+ "modelCostUsd": 0.031578,
+ "files": [
+  "fastqc-params.answer.md",
+  "fastqc-params.events.jsonl.gz",
+  "fastqc-params.prompt.txt"
+ ]
+}

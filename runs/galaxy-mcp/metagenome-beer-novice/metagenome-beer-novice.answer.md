@@ -1,0 +1,3 @@
+I’ve added the Nanopore FASTQ to **rbai-bench beer 1795926403739** and submitted Kraken2 using Galaxy’s **Fungi genomes (2019)** database. The FASTQ upload is still running, so Kraken2 is waiting and there are no classification results yet. I can’t reliably name the yeasts or quantify them until the report is produced.
+
+The Galaxy history now contains the input plus the pending Kraken2 report and classification outputs. The report’s read percentages will indicate **relative sequence abundance**, not the beer’s exact yeast-cell or biomass proportions.

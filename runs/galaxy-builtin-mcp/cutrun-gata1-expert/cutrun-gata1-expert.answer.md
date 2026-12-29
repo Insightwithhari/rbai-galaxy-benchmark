@@ -1,0 +1,5 @@
+I submitted the requested workflow in **“rbai-bench cutrun 1796080813728”**, but Galaxy has not started processing it yet. The five uploads are still **queued**, all downstream analysis jobs are **new**, and the history currently has **0 completed datasets**. So the final intersection exists only as a pending job; there are no completed peaks to report yet.
+
+The submitted analysis is configured for adapter trimming with Trim Galore, BWA-MEM mapping to hg38, Picard duplicate removal, and bedtools BAM-to-BED conversion. MACS2 is configured for BED input with no model, extension size 200, shift −100, and all duplicate tags retained. The replicate intersection is configured for **0.5 reciprocal overlap**, followed by intersection with the ChIP-seq BED.
+
+The pending final BED is **hid 70**. I can’t verify or claim completion until Galaxy’s jobs run.

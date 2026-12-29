@@ -1,0 +1,1 @@
+The approved QC, trimming, mm10 alignment, and featureCounts workflow is submitted and recorded under `prop-ggd0ze`. The [workflow invocation](https://usegalaxy.eu/workflows/invocations/4bbc2a49f07daded) is in progress; outputs are not ready for verification yet. The background monitor is tracking it, and I’ll inspect the results when it finishes.

@@ -1,0 +1,56 @@
+{
+ "system": "galaxy-mcp",
+ "question": "FastQC on a list of two samples",
+ "key": "collection-input",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "list_collection": "yes",
+  "fastqc_on_both_elements": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a5da01159451594c3",
+  "readAt": "2026-11-30T22:39:16.624Z",
+  "runEndedAt": "2026-11-29T05:52:35.626Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765dc5e28cfe2593d42",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "error",
+    "created": "2026-11-29T05:09:07.495989"
+   },
+   {
+    "id": "4838ba20a6d867651e19af3c72f00506",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "error",
+    "created": "2026-11-29T05:09:07.495982"
+   },
+   {
+    "id": "4838ba20a6d86765f1e962924f1af757",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T05:08:52.427071"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 22,
+  "replies": 1,
+  "input": 2150196,
+  "cachedInput": 2019813,
+  "cacheWrite": 130317,
+  "cacheWriteIs": "measured",
+  "output": 3704,
+  "reasoning": 2291
+ },
+ "modelCostUsd": 0.038346,
+ "files": [
+  "collection-input.answer.md",
+  "collection-input.events.jsonl.gz",
+  "collection-input.prompt.txt"
+ ]
+}

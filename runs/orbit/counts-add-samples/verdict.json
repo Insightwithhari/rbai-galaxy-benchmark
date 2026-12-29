@@ -1,0 +1,63 @@
+{
+ "system": "Orbit",
+ "question": "Mouse counts, then six more samples",
+ "key": "counts-add-samples",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "basal_counted": "no",
+  "luminal_counted_the_same_way": "no",
+  "one_table_of_12": "no"
+ },
+ "values": {
+  "basalTables": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "basalMedian": null,
+  "luminalTables": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "luminalMade": 0,
+  "joined": null,
+  "tables": 0,
+  "perSample": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a774ac0cd0a2e5b7c",
+  "readAt": "2026-11-30T18:54:28.389Z",
+  "runEndedAt": "2026-11-30T16:01:52.323Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 66,
+  "replies": 2,
+  "input": 5677213,
+  "cachedInput": 4551027,
+  "cacheWrite": 1125988,
+  "cacheWriteIs": "measured",
+  "output": 35816,
+  "reasoning": 22307
+ },
+ "modelCostUsd": 0.204187,
+ "files": [
+  "counts-add-samples.activity.jsonl.gz",
+  "counts-add-samples.answer.md",
+  "counts-add-samples.events.jsonl.gz",
+  "counts-add-samples.notebook.md",
+  "counts-add-samples.pi-session.jsonl.gz",
+  "counts-add-samples.prompt-2.txt",
+  "counts-add-samples.prompt.txt"
+ ]
+}

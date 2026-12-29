@@ -1,0 +1,5 @@
+I couldn’t determine the yeasts or their abundances because the analysis has not actually run. The Nanopore FASTQ is still **queued** in the requested history, with a reported size of **0 bytes**, and the workflow’s Kraken2 and Krona jobs remain **new**.
+
+I imported the IWC community workflow **Taxonomy Profiling and Visualization with Krona** and scheduled it in **“rbai-bench taxonomy-writeup 1796061114234”** (invocation `6c99b134d56926b5`), using the PlusPFP database selection. The workflow’s results are not available yet, so I can’t create a results page or include a chart and species table without inventing findings. I also don’t have a Galaxy page-creation or workflow RO-Crate export action available through the tools in this session, so I couldn’t create those requested items.
+
+I retried the FASTQ URL with Zenodo’s `/records/` download link, but that upload is queued too. The history now contains both the original and retry upload entries.

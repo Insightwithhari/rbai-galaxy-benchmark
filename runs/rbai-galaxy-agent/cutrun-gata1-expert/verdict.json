@@ -1,0 +1,187 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "CUT&RUN binding sites of GATA1 (expert wording)",
+ "key": "cutrun-gata1:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "rep1_peaks_called": "yes",
+  "rep2_peaks_called": "yes",
+  "peaks_in_both_replicates": "yes",
+  "agree_with_chipseq": "yes",
+  "macs2_extsize_200_shift_minus_100": "yes"
+ },
+ "values": {
+  "rep1": [
+   7064,
+   7064,
+   359968,
+   7064,
+   7064,
+   359968
+  ],
+  "rep2": [
+   8598,
+   8598,
+   388074
+  ],
+  "both": [
+   3285,
+   3285
+  ],
+  "chipPeaks": 204437,
+  "chipBytes": 16385602,
+  "precision": 0.936986301369863
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a8e5eb3d95319fe00",
+  "readAt": "2026-11-30T23:07:20.618Z",
+  "runEndedAt": "2026-11-28T19:43:27.269Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765287725fc4cbb6a4f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T18:32:59.900172"
+   },
+   {
+    "id": "4838ba20a6d86765841138ae7a60dacd",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T18:32:47.125122"
+   },
+   {
+    "id": "4838ba20a6d8676581b9b3f21c20af6a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "deleted",
+    "created": "2026-11-28T18:32:02.359703"
+   },
+   {
+    "id": "4838ba20a6d86765e16f859e8bf2a179",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T18:11:47.812503"
+   },
+   {
+    "id": "4838ba20a6d8676592804bf8efce44c6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_bamtobed/2.31.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T18:11:04.471472"
+   },
+   {
+    "id": "4838ba20a6d86765884c220d1caa48c3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/3.1.1.0",
+    "state": "ok",
+    "created": "2026-11-28T18:10:15.689540"
+   },
+   {
+    "id": "4838ba20a6d86765a7cf9633494de34d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T18:09:08.274085"
+   },
+   {
+    "id": "4838ba20a6d86765430e69e4a0907191",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:22:06.865724"
+   },
+   {
+    "id": "4838ba20a6d867655324725fa3697cfa",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_intersectbed/2.31.1+galaxy1",
+    "state": "ok",
+    "created": "2026-11-28T17:21:59.411987"
+   },
+   {
+    "id": "4838ba20a6d867657cea7f24e9454c4a",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:21:49.537409"
+   },
+   {
+    "id": "4838ba20a6d86765772493833cb407f0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/macs2/macs2_callpeak/2.2.9.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:21:32.116999"
+   },
+   {
+    "id": "4838ba20a6d867655cd85ddb5d9b23ba",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_bamtobed/2.31.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:57.666816"
+   },
+   {
+    "id": "4838ba20a6d867653766761395d71525",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_bamtobed/2.31.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:57.541762"
+   },
+   {
+    "id": "4838ba20a6d8676509bf3c0d38e4312e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/3.1.1.0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:44.841144"
+   },
+   {
+    "id": "4838ba20a6d86765e1fb403a312ede12",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/3.1.1.0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:44.753249"
+   },
+   {
+    "id": "4838ba20a6d86765af7a4a8b912143e6",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:26.702790"
+   },
+   {
+    "id": "4838ba20a6d867657c5891da37827455",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-28T17:20:26.534407"
+   },
+   {
+    "id": "4838ba20a6d86765db9100a4defdfd5b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:19:41.312317"
+   },
+   {
+    "id": "4838ba20a6d86765989264521bf6045f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "ok",
+    "created": "2026-11-28T17:19:40.472405"
+   },
+   {
+    "id": "4838ba20a6d867650c941a9683f72041",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "deleted",
+    "created": "2026-11-28T17:14:30.609576"
+   },
+   {
+    "id": "4838ba20a6d8676521b1aec7cfb98257",
+    "tool": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.2+galaxy3",
+    "state": "deleted",
+    "created": "2026-11-28T17:14:28.894780"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 127,
+  "replies": 19,
+  "input": 6232813,
+  "cachedInput": 5160341,
+  "cacheWrite": 1014506,
+  "cacheWriteIs": "derived from the charge",
+  "output": 64706,
+  "reasoning": 41071
+ },
+ "modelCostUsd": 0.216566,
+ "files": [
+  "cutrun-gata1-expert.answer.md",
+  "cutrun-gata1-expert.events.jsonl.gz",
+  "cutrun-gata1-expert.prompt.txt"
+ ]
+}

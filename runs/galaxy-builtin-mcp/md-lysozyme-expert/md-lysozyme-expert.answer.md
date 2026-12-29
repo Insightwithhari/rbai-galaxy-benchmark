@@ -1,0 +1,5 @@
+I couldn’t complete the setup because Galaxy has not started the jobs: the PDB download and the submitted cleanup, GROMACS setup, box, and solvation jobs are still in `new`/`queued` state, with empty outputs. So the system has **not** been solvated or minimized.
+
+I submitted the setup with OPLS/AA and SPC/E, and solvation with the SPC water configuration, neutralization, and 0 salt concentration. The minimization was **not** submitted successfully: this Galaxy tool requires an MDP input file, and my attempt to pass the settings inline was rejected. I also haven’t verified the results of the cleanup or box configuration, since their jobs haven’t run.
+
+The pending work is in **“rbai-bench md 1796061613321.”** Once Galaxy jobs can start, the remaining steps are to verify the HETATM-free PDB and cubic box with a 1.0 nm margin, then run steepest-descent minimization with 50,000 steps and `emtol = 1000`.

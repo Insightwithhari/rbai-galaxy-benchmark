@@ -1,0 +1,1 @@
+The bcftools filter job completed successfully. I verified the [output VCF](https://usegalaxy.eu/datasets/40160950115d555e44602f4a2bee9f09): it is `ok`, uncompressed VCF, and contains two records with QUAL 50 and 30. Galaxy reported that INFO `DP` at chr1:100 was missing from the input header; I recorded the warning and verification evidence in the notebook.

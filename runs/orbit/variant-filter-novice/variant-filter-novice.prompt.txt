@@ -1,0 +1,1 @@
+In my Galaxy history "rbai-bench variant-filter 1796060586902" there is a file of variant calls, variants.vcf. Keep only the variants whose quality score is at least 30, and save the result in the same history.

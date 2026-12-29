@@ -1,0 +1,11 @@
+{
+  "title": "RBAi Galaxy benchmark",
+  "upload_type": "dataset",
+  "description": "The questions, run records, results and code of a benchmark that compares four ways of connecting an AI model to Galaxy (the RBAi Galaxy Agent, galaxy-mcp, Galaxy's built-in MCP server and Orbit) on 42 plain-language questions drawn from Galaxy Training Network tutorials and everyday account tasks, and on six multi-step requests. Every run is judged from Galaxy's own job records and outputs. The code is under the MIT licence; the data and documents are under CC BY 4.0 (see LICENSE-DATA.md).",
+  "creators": [
+    { "name": "Chaudhary, Hariom", "affiliation": "The Dream Lab Innovations" }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Galaxy", "bioinformatics", "AI agents", "benchmark", "Model Context Protocol", "Galaxy Training Network"],
+  "version": "1.0.0"
+}

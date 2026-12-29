@@ -1,0 +1,1 @@
+The reverse upload is verified: Galaxy reports it as `ok` (`fastqsanger.bz2`, 65,522,025 bytes), and its preview shows valid FASTQ headers, sequences, and quality lines. The forward upload is still running, so I’m waiting for it before decompressing the pair and continuing; I recorded the verification and current status in the notebook.

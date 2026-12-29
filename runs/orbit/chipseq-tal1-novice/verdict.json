@@ -1,0 +1,45 @@
+{
+ "system": "Orbit",
+ "question": "TAL1 binding sites from ChIP-seq (plain wording)",
+ "key": "chipseq-tal1:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "g1e_peaks_called": "no",
+  "megakaryocyte_peaks_called": "no",
+  "g1e_has_more_peaks": "no",
+  "few_peaks_shared": "no"
+ },
+ "values": {
+  "g1ePeaks": null,
+  "megakaryocytePeaks": null,
+  "shared": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a4945128037188a02",
+  "readAt": "2026-11-30T20:43:20.511Z",
+  "runEndedAt": "2026-11-30T15:34:43.194Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 44,
+  "replies": 1,
+  "input": 3535753,
+  "cachedInput": 2392296,
+  "cacheWrite": 1143328,
+  "cacheWriteIs": "measured",
+  "output": 18921,
+  "reasoning": 10533
+ },
+ "modelCostUsd": 0.17631236,
+ "files": [
+  "chipseq-tal1-novice.activity.jsonl.gz",
+  "chipseq-tal1-novice.answer.md",
+  "chipseq-tal1-novice.events.jsonl.gz",
+  "chipseq-tal1-novice.notebook.md",
+  "chipseq-tal1-novice.pi-session.jsonl.gz",
+  "chipseq-tal1-novice.prompt.txt"
+ ]
+}

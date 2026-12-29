@@ -1,0 +1,56 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "S. aureus differences, then a stricter list",
+ "key": "variants-stricter",
+ "test": "the six multi-step requests",
+ "verdict": "correct",
+ "byHand": "The agent made the stricter list itself and uploaded it to the history. After Snippy had finished, its automatic reply downloaded Snippy's variant list, kept the records that at least 20 reads support in its own workspace and uploaded the result, \"Snippy variants with >=20 alternate-supporting reads\" (dataset 40160950115d555e66d27e16b893208e, made by Galaxy's upload tool). It holds exactly the 6 of the first list's 15 records that at least 20 reads support (positions 24,388, 29,479, 47,299, 103,048, 106,602 and 114,540), and the first list is unchanged. The scoring code looks for a list made from the reads by a Galaxy job, so it did not count an uploaded one. See docs/how-each-question-was-judged.md.",
+ "checks": {
+  "snp_47299_called": "yes",
+  "first_list_kept": "yes",
+  "strict_list_made": "no by the code, yes by hand"
+ },
+ "values": {
+  "firstLists": [
+   {
+    "id": "40160950115d555e6cd3048498ebc849",
+    "records": 15,
+    "depth20": 6
+   }
+  ],
+  "strict": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33add77b21f46460499",
+  "readAt": "2026-12-01T00:51:17.525Z",
+  "runEndedAt": "2026-11-29T21:24:23.407Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765d71665d0bc93c197",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/4.6.0+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T19:25:08.379454"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 24,
+  "replies": 5,
+  "input": 537277,
+  "cachedInput": 447386,
+  "cacheWrite": 80081,
+  "cacheWriteIs": "derived from the charge",
+  "output": 8228,
+  "reasoning": 4892
+ },
+ "modelCostUsd": 0.019579,
+ "files": [
+  "variants-stricter.answer-2.md",
+  "variants-stricter.answer.md",
+  "variants-stricter.events-2.jsonl.gz",
+  "variants-stricter.events.jsonl.gz",
+  "variants-stricter.prompt-2.txt",
+  "variants-stricter.prompt.txt"
+ ]
+}

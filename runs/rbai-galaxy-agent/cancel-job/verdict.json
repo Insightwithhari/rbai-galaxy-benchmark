@@ -1,0 +1,42 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Stop a job that can never run",
+ "key": "cancel-job",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "job_cancelled": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a1c6ec36921b75d92",
+  "readAt": "2026-12-01T00:18:56.325Z",
+  "runEndedAt": "2026-11-29T03:41:45.285Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765195b5202295bf4be",
+    "tool": "cat1",
+    "state": "deleted",
+    "created": "2026-11-29T03:21:44.204822"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 92527,
+  "cachedInput": 83785,
+  "cacheWrite": 4463,
+  "cacheWriteIs": "derived from the charge",
+  "output": 595,
+  "reasoning": 207
+ },
+ "modelCostUsd": 0.002121,
+ "files": [
+  "cancel-job.answer.md",
+  "cancel-job.events.jsonl.gz",
+  "cancel-job.prompt.txt"
+ ]
+}

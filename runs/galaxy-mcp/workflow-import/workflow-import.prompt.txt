@@ -1,0 +1,2 @@
+In my Galaxy history "rbai-bench workflow-import 1795927594023", run the IWC workflow "Taxonomy Profiling and Visualization with Kron (release v0.2)" that is published on this server, on these Nanopore reads of a beer (as a list collection of one sample): https://zenodo.org/record/7093173/files/ABJ044_c38189e89895cdde6770a18635db438c8a00641b.fastq
+Use the Kraken2 database "Prebuilt Refseq indexes: PlusPF".

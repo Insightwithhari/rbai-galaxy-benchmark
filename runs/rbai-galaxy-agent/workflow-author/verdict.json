@@ -1,0 +1,36 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Write and save a workflow",
+ "key": "workflow-author",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "workflow_with_input_and_fastqc": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a80d49e5a756de25f",
+  "readAt": "2026-12-01T02:06:10.619Z",
+  "runEndedAt": "2026-11-29T03:33:30.576Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 99191,
+  "cachedInput": 87947,
+  "cacheWrite": 8315,
+  "cacheWriteIs": "derived from the charge",
+  "output": 1193,
+  "reasoning": 660
+ },
+ "modelCostUsd": 0.002808,
+ "files": [
+  "workflow-author.answer.md",
+  "workflow-author.events.jsonl.gz",
+  "workflow-author.prompt.txt"
+ ]
+}

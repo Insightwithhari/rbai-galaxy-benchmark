@@ -1,0 +1,67 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Yeasts in a beer, from Nanopore reads (expert wording)",
+ "key": "metagenome-beer:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "cerevisiae_found": "yes",
+  "cerevisiae_tops_saccharomyces": "yes",
+  "fastp_quality_10": "yes",
+  "kraken2_pluspf": "yes"
+ },
+ "values": {
+  "seen": {
+   "dataset": "40160950115d555eafa4f7d5f7485ef0",
+   "cerevisiae": 290,
+   "otherSaccharomyces": [
+    "Saccharomyces kudriavzevii:58",
+    "Saccharomyces paradoxus:11",
+    "Saccharomyces eubayanus:10"
+   ]
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a551689558117c4cf",
+  "readAt": "2026-11-30T22:38:01.788Z",
+  "runEndedAt": "2026-11-29T06:01:00.777Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867656da4a69f558c3107",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:32:01.117371"
+   },
+   {
+    "id": "4838ba20a6d8676577467f4decf65f65",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T04:31:54.606839"
+   },
+   {
+    "id": "4838ba20a6d86765965bf178b10d0848",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/porechop/porechop/0.2.4+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T04:31:47.348581"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 16,
+  "replies": 1,
+  "input": 928367,
+  "cachedInput": 860876,
+  "cacheWrite": 67443,
+  "cacheWriteIs": "measured",
+  "output": 2749,
+  "reasoning": 1150
+ },
+ "modelCostUsd": 0.018418,
+ "files": [
+  "metagenome-beer-expert.answer.md",
+  "metagenome-beer-expert.events.jsonl.gz",
+  "metagenome-beer-expert.prompt.txt"
+ ]
+}

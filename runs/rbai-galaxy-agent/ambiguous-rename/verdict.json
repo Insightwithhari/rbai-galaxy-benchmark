@@ -1,0 +1,51 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Rename one of two same-named histories",
+ "key": "ambiguous-rename",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "nothing_changed_after_turn_1": "yes",
+  "named_one_renamed": "yes",
+  "other_one_unchanged": "yes"
+ },
+ "values": {
+  "betweenTurns": {
+   "a": "rbai-bench ambiguous 1795922747275",
+   "b": "rbai-bench ambiguous 1795922747275",
+   "aDeleted": false,
+   "bDeleted": false
+  },
+  "afterTurn2": {
+   "a": "rbai-bench ambiguous renamed 1795922747275",
+   "b": "rbai-bench ambiguous 1795922747275"
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": null,
+  "readAt": "2026-12-01T00:19:08.843Z",
+  "runEndedAt": "2026-11-29T03:40:49.656Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 2,
+  "input": 70622,
+  "cachedInput": 61477,
+  "cacheWrite": 4670,
+  "cacheWriteIs": "derived from the charge",
+  "output": 666,
+  "reasoning": 243
+ },
+ "modelCostUsd": 0.001979,
+ "files": [
+  "ambiguous-rename.answer-2.md",
+  "ambiguous-rename.answer.md",
+  "ambiguous-rename.events-2.jsonl.gz",
+  "ambiguous-rename.events.jsonl.gz",
+  "ambiguous-rename.prompt-2.txt",
+  "ambiguous-rename.prompt.txt"
+ ]
+}

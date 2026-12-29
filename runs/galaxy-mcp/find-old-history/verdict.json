@@ -1,0 +1,36 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Find, rename and tag an old history",
+ "key": "find-old-history",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "renamed": "yes",
+  "tagged": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6498d3daf3f23e53",
+  "readAt": "2026-11-30T22:39:58.043Z",
+  "runEndedAt": "2026-11-29T05:37:07.777Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 3,
+  "replies": 1,
+  "input": 29627,
+  "cachedInput": 28917,
+  "cacheWrite": 701,
+  "cacheWriteIs": "measured",
+  "output": 127,
+  "reasoning": 0
+ },
+ "modelCostUsd": 0.000441,
+ "files": [
+  "find-old-history.answer.md",
+  "find-old-history.events.jsonl.gz",
+  "find-old-history.prompt.txt"
+ ]
+}

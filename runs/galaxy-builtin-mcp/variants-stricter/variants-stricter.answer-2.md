@@ -1,0 +1,3 @@
+I can’t make a valid ≥20-read list or identify which differences dropped out: there is **no trustworthy first variant list** to filter. The input files are still queued in the history, and the Snippy outputs from my earlier attempts did not use the intended reference and paired reads. Those outputs should not be used as the original list.
+
+So, for now, the original list remains unchanged (no validated calls), and the filtered list and dropout comparison are **undetermined**—not evidence that no variants passed the threshold. Once the reads and reference are processed correctly, I can preserve the full call list, make a separate list restricted to variants supported by at least 20 reads, and report the excluded differences.

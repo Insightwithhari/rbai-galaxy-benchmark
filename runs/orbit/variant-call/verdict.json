@@ -1,0 +1,46 @@
+{
+ "system": "Orbit",
+ "question": "Filter or annotate a small VCF",
+ "key": "variant-call",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_vcf": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a49d5f27b40c70933",
+  "readAt": "2026-11-30T23:13:56.367Z",
+  "runEndedAt": "2026-11-30T18:02:43.465Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765186888d2bcf501d0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:46:32.590737"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 23,
+  "replies": 1,
+  "input": 898923,
+  "cachedInput": 661457,
+  "cacheWrite": 237397,
+  "cacheWriteIs": "measured",
+  "output": 7096,
+  "reasoning": 3570
+ },
+ "modelCostUsd": 0.039844,
+ "files": [
+  "variant-call.activity.jsonl.gz",
+  "variant-call.answer.md",
+  "variant-call.events.jsonl.gz",
+  "variant-call.notebook.md",
+  "variant-call.pi-session.jsonl.gz",
+  "variant-call.prompt.txt"
+ ]
+}

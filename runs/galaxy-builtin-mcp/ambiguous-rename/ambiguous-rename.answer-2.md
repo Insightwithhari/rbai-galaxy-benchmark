@@ -1,0 +1,1 @@
+I found it: the history containing `first.fasta` is the one with ID `11ac94870d0bb33a7e0cde9df449cec6`. I can identify the right history, but I don’t have a Galaxy control available to rename it. You can rename that history from its history menu to **rbai-bench ambiguous renamed 1796061852160**.

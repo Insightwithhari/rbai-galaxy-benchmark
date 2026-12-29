@@ -1,0 +1,169 @@
+﻿System,Question,Level,Verdict,Judged,Checks that failed,Analysis tools that ran,Model requests,Input tokens,Input tokens read from the cache,Input tokens written to the cache,Other input tokens,Output tokens,Model cost (USD)
+RBAi Galaxy Agent,"Mouse RNA-seq, reads to changed genes (expert wording)",complex,correct,by the scoring code,,"limma_voom, featurecounts, multiqc, hisat2, cutadapt, fastqc",56,3254842,2587622,643818,23402,38674,0.128031
+galaxy-mcp,"Mouse RNA-seq, reads to changed genes (expert wording)",complex,correct,by the scoring code,,"multiqc, featurecounts, hisat2, limma_voom, fastqc, cutadapt",23,4336008,4096853,239086,69,15864,0.078793
+Orbit,"Mouse RNA-seq, reads to changed genes (expert wording)",complex,wrong,by the scoring code,"reads_mapped, genes_with_reads, de_genes_in_thousands, cutadapt_quality_20, cutadapt_min_length_20, limma_cpm_filter",__BUILD_LIST__,52,5816731,4163487,1653091,153,28801,0.262687
+built-in server,"Mouse RNA-seq, reads to changed genes (expert wording)",complex,wrong,by the scoring code,"genes_with_reads, de_genes_in_thousands, cutadapt_quality_20, cutadapt_min_length_20, limma_cpm_filter","multiqc, fastqc, hisat2, cutadapt",31,2701539,2339552,361894,93,18799,0.078041
+RBAi Galaxy Agent,CUT&RUN binding sites of GATA1 (plain wording),complex,correct,by the scoring code,,"bedtools_intersectbed, multiqc, wig_to_bigWig, tp_grep_tool, macs2_callpeak, bedtools_bamtobed, picard_MarkDuplicates, samtool_filter2, bowtie2, cutadapt, falco",54,3098966,2074291,982844,41831,24460,0.160012
+galaxy-mcp,CUT&RUN binding sites of GATA1 (plain wording),complex,wrong,by the scoring code,"rep1_peaks_called, rep2_peaks_called, peaks_in_both_replicates, agree_with_chipseq","bedtools_intersectbed, macs2_callpeak, bwa_mem",59,6675769,6514721,160871,177,17396,0.093972
+Orbit,CUT&RUN binding sites of GATA1 (plain wording),complex,wrong,by the scoring code,"rep1_peaks_called, rep2_peaks_called, peaks_in_both_replicates, agree_with_chipseq",,45,4622916,2972060,1650721,135,34202,0.253175
+built-in server,CUT&RUN binding sites of GATA1 (plain wording),complex,wrong,by the scoring code,"peaks_in_both_replicates, agree_with_chipseq","bedtools_intersectbed, multiqc, wig_to_bigWig, tp_grep_tool, macs2_callpeak, bedtools_bamtobed, picard_MarkDuplicates, samtool_filter2, bowtie2, cutadapt, __NEST__, __BUILD_LIST__, __ZIP_COLLECTION__",41,8542335,8229539,312673,123,15687,0.158348
+RBAi Galaxy Agent,CUT&RUN binding sites of GATA1 (expert wording),complex,correct,by the scoring code,,"bedtools_intersectbed, macs2_callpeak, bedtools_bamtobed, picard_MarkDuplicates, bowtie2, cutadapt",127,6232813,5160341,1014506,57966,64706,0.216566
+galaxy-mcp,CUT&RUN binding sites of GATA1 (expert wording),complex,correct,by the scoring code,,"bedtools_intersectbed, macs2_callpeak, bedtools_bamtobed, picard_MarkDuplicates, bwa_mem, trimmomatic",21,2194397,2052862,141472,63,8208,0.042323
+Orbit,CUT&RUN binding sites of GATA1 (expert wording),complex,wrong,by the scoring code,"rep1_peaks_called, rep2_peaks_called, peaks_in_both_replicates, agree_with_chipseq, macs2_extsize_200_shift_minus_100",__ZIP_COLLECTION__,36,3452823,1655563,1797152,108,17880,0.25015
+built-in server,CUT&RUN binding sites of GATA1 (expert wording),complex,correct,by the scoring code,,"bedtools_intersectbed, macs2_callpeak, bedtools_bamtobed, picard_MarkDuplicates, bwa_mem, trim_galore, __BUILD_LIST__, __MERGE_COLLECTION__, __NEST__, fastp, __ZIP_COLLECTION__",80,33521667,32641047,880380,240,33797,0.897584
+RBAi Galaxy Agent,MRSA genome assembly and genes (plain wording),complex,correct,by the scoring code,,"quast, prokka, spades, CONVERTER_bz2_to_uncompressed",33,1232117,934234,286503,11380,13138,0.052862
+galaxy-mcp,MRSA genome assembly and genes (plain wording),complex,correct,by the scoring code,,"quast, prokka, skesa, spades, CONVERTER_bz2_to_uncompressed",69,6361687,6191543,169937,207,12727,0.089542
+Orbit,MRSA genome assembly and genes (plain wording),complex,wrong,by the scoring code,"assembly_size_and_gc, cds_annotated",,19,773711,574154,199500,57,6916,0.034143
+built-in server,MRSA genome assembly and genes (plain wording),complex,wrong,by the scoring code,"assembly_size_and_gc, cds_annotated","fasta-stats, prodigal, tooldistillator, bandage_image, bandage_info, shovill",20,898300,763296,134944,60,4327,0.02667
+RBAi Galaxy Agent,MRSA genome assembly and genes (expert wording),complex,correct,by the scoring code,,"quast, bakta, shovill, fastp, CONVERTER_bz2_to_uncompressed",53,2335683,1661268,654732,19683,18607,0.109726
+galaxy-mcp,MRSA genome assembly and genes (expert wording),complex,correct,"by hand, from the run's Galaxy job records and outputs (Supplementary Section S2)",,"bakta, quast, shovill, fastp, __ZIP_COLLECTION__, __BUILD_LIST__",31,3036048,2914921,121034,93,7175,0.047875
+Orbit,MRSA genome assembly and genes (expert wording),complex,wrong,by the scoring code,"assembly_size_and_gc, cds_annotated, shovill_genome_size",__ZIP_COLLECTION__,50,3089156,2366730,722276,150,14130,0.121032
+built-in server,MRSA genome assembly and genes (expert wording),complex,wrong,by the scoring code,"assembly_size_and_gc, cds_annotated, shovill_genome_size","bakta, quast, shovill, fastp, __ZIP_COLLECTION__",34,1889288,1703562,185624,102,9840,0.045169
+RBAi Galaxy Agent,"Fruit-fly RNA-seq, reads to changed genes (plain wording)",complex,correct,by the scoring code,,"pick_value, multiqc, tp_awk_tool, wig_to_bigWig, __MERGE_COLLECTION__, __RELABEL_FROM_FILE__, bedtools_genomecoveragebed, ggplot2_heatmap2, Cut1, join1, Filter1, compose_text_param, map_param_value, rseqc_geneBody_coverage, rseqc_read_distribution, picard_MarkDuplicates, samtools_idxstats, samtools_view, gtftobed12, falco, cufflinks, stringtie, featurecounts, tp_find_and_replace, volcanoplot, param_value_from_file, tp_cat, deg_annotate, tp_sed_tool, deseq2, tp_text_file_with_recurring_lines, collection_element_identifiers, bamFilter, rna_star, fastp, __FLATTEN__, CONVERTER_gz_to_uncompressed",54,4186232,2713220,1425134,47878,27754,0.223939
+galaxy-mcp,"Fruit-fly RNA-seq, reads to changed genes (plain wording)",complex,correct,by the scoring code,,"featurecounts, rna_star, deseq2, fastqc, trimmomatic",27,7896173,7466735,429357,81,13431,0.252431
+Orbit,"Fruit-fly RNA-seq, reads to changed genes (plain wording)",complex,wrong,by the scoring code,"reads_mapped, genes_counted, FBgn0003360_strongly_changed, pasilla_changes_same_way",,64,4229063,3644387,584496,180,29283,0.124165
+built-in server,"Fruit-fly RNA-seq, reads to changed genes (plain wording)",complex,wrong,by the scoring code,"reads_mapped, genes_counted, FBgn0003360_strongly_changed, pasilla_changes_same_way","fastp, __NEST__, map_param_value, param_value_from_file, bamFilter, tp_awk_tool, volcanoplot, rna_star, tp_cat, deg_annotate, compose_text_param, tp_sed_tool, deseq2, tp_text_file_with_recurring_lines, __FLATTEN__, __ZIP_COLLECTION__, __BUILD_LIST__, fastqc",43,7679430,7203237,476064,129,17267,0.140187
+RBAi Galaxy Agent,"Fruit-fly RNA-seq, reads to changed genes (expert wording)",complex,correct,"by hand, from the run's Galaxy job records and outputs (Supplementary Section S2)",,"featurecounts, rna_star, gffread, CONVERTER_gz_to_uncompressed, multiqc, falco, deseq2, cutadapt",124,10301243,8757373,1491933,51937,73856,0.316187
+galaxy-mcp,"Fruit-fly RNA-seq, reads to changed genes (expert wording)",complex,correct,by the scoring code,,"featurecounts, rna_star, cutadapt, multiqc, deseq2, falco",30,6438289,6129546,308653,90,19061,0.138048
+Orbit,"Fruit-fly RNA-seq, reads to changed genes (expert wording)",complex,wrong,by the scoring code,"reads_mapped, genes_counted, FBgn0003360_strongly_changed, pasilla_changes_same_way, cutadapt_quality_20, cutadapt_min_length_20, deseq2_two_factors",__BUILD_LIST__,57,5692932,4069487,1623292,153,37965,0.262604
+built-in server,"Fruit-fly RNA-seq, reads to changed genes (expert wording)",complex,wrong,by the scoring code,"reads_mapped, genes_counted","deseq2, multiqc, rna_star, cutadapt, falco",53,3929179,3794327,134693,159,26065,0.067828
+RBAi Galaxy Agent,TAL1 binding sites from ChIP-seq (plain wording),complex,wrong,by the scoring code,few_peaks_shared,"bedtools_intersectbed, macs2_callpeak, bowtie2",117,4901467,3990279,857932,53256,73603,0.189271
+galaxy-mcp,TAL1 binding sites from ChIP-seq (plain wording),complex,wrong,by the scoring code,few_peaks_shared,"bedtools_intersectbed, intervene_pairwise, macs2_callpeak, bowtie2",50,11586974,11256288,330536,150,22414,0.248049
+Orbit,TAL1 binding sites from ChIP-seq (plain wording),complex,wrong,by the scoring code,"g1e_peaks_called, megakaryocyte_peaks_called, g1e_has_more_peaks, few_peaks_shared",,44,3535753,2392296,1143328,129,18921,0.176312
+built-in server,TAL1 binding sites from ChIP-seq (plain wording),complex,wrong,by the scoring code,"g1e_peaks_called, megakaryocyte_peaks_called, g1e_has_more_peaks, few_peaks_shared",bowtie2,16,600603,488298,112257,48,6066,0.021953
+RBAi Galaxy Agent,TAL1 binding sites from ChIP-seq (expert wording),complex,wrong,by the scoring code,few_peaks_shared,"macs2_callpeak, bedtools_intersectbed, trimmomatic, bwa",115,4165710,3246496,859800,59414,70732,0.181247
+galaxy-mcp,TAL1 binding sites from ChIP-seq (expert wording),complex,wrong,by the scoring code,"megakaryocyte_peaks_called, g1e_has_more_peaks, few_peaks_shared","bedtools_intersectbed, macs2_callpeak, bwa_mem, trimmomatic",21,1712467,1567769,144635,63,10087,0.038807
+Orbit,TAL1 binding sites from ChIP-seq (expert wording),complex,wrong,by the scoring code,"g1e_peaks_called, megakaryocyte_peaks_called, g1e_has_more_peaks, few_peaks_shared, trimmed_window_4, trimmed_quality_20",,53,4254169,3228008,1026014,147,31076,0.176085
+built-in server,TAL1 binding sites from ChIP-seq (expert wording),complex,wrong,by the scoring code,"g1e_peaks_called, megakaryocyte_peaks_called, g1e_has_more_peaks, few_peaks_shared",trimmomatic,21,585639,496980,42463,46196,8438,0.019116
+RBAi Galaxy Agent,S. aureus mutant against its wildtype (plain wording),complex,correct,by the scoring code,,"snpEff, lofreq_filter, lofreq_call, lofreq_indelqual, multiqc, lofreq_viterbi, samtools_stats, picard_MarkDuplicates, samtools_view, bwa_mem, snpEff_build_gb, fastp",25,739054,552938,152468,33648,12927,0.034416
+galaxy-mcp,S. aureus mutant against its wildtype (plain wording),complex,correct,by the scoring code,,snippy,25,1615900,1540687,75138,75,5735,0.027674
+Orbit,S. aureus mutant against its wildtype (plain wording),complex,wrong,by the scoring code,"snp_47299_called, stop_gained_in_mecR1",,30,1599071,1013136,585848,87,15025,0.09088400000000001
+built-in server,S. aureus mutant against its wildtype (plain wording),complex,correct,"by hand, from the run's Galaxy job records and outputs (Supplementary Section S2)",,"collapse_dataset, snpSift_extractFields, snpEff, tp_awk_tool, lofreq_call, lofreq_viterbi, multiqc, picard_MarkDuplicates, samtools_stats, samtools_view, bwa_mem, snpEff_build_gb, fastp, __ZIP_COLLECTION__",25,3025808,2810647,215086,75,5381,0.05769
+RBAi Galaxy Agent,S. aureus mutant against its wildtype (expert wording),complex,correct,by the scoring code,,snippy,18,242218,210635,27803,3780,4029,0.007974
+galaxy-mcp,S. aureus mutant against its wildtype (expert wording),complex,correct,by the scoring code,,snippy,13,403261,363582,39640,39,2002,0.009596
+Orbit,S. aureus mutant against its wildtype (expert wording),complex,correct,by the scoring code,,snippy,39,2192099,1648556,543426,117,17431,0.093141
+built-in server,S. aureus mutant against its wildtype (expert wording),complex,correct,by the scoring code,,snippy,18,279289,241155,38080,54,6403,0.010378
+RBAi Galaxy Agent,"Yeasts in a beer, from Nanopore reads (plain wording)",complex,correct,by the scoring code,,kraken2,19,655817,475909,170235,9673,5964,0.029988
+galaxy-mcp,"Yeasts in a beer, from Nanopore reads (plain wording)",complex,correct,by the scoring code,,kraken2,28,1071953,1030383,41486,84,3544,0.01727
+Orbit,"Yeasts in a beer, from Nanopore reads (plain wording)",complex,wrong,by the scoring code,"cerevisiae_found, cerevisiae_tops_saccharomyces",,13,547203,397198,149966,39,4497,0.02497
+built-in server,"Yeasts in a beer, from Nanopore reads (plain wording)",complex,wrong,by the scoring code,"cerevisiae_found, cerevisiae_tops_saccharomyces",,21,2150688,2028262,122363,63,3455,0.037312
+RBAi Galaxy Agent,"Yeasts in a beer, from Nanopore reads (expert wording)",complex,correct,by the scoring code,,"kraken2, fastp, porechop",12,241313,174430,63255,3628,3602,0.011815
+galaxy-mcp,"Yeasts in a beer, from Nanopore reads (expert wording)",complex,correct,by the scoring code,,"kraken2, fastp, porechop",16,928367,860876,67443,48,2749,0.018418
+Orbit,"Yeasts in a beer, from Nanopore reads (expert wording)",complex,wrong,by the scoring code,"cerevisiae_found, cerevisiae_tops_saccharomyces, fastp_quality_10, kraken2_pluspf",porechop,27,1363531,1015359,348091,81,10491,0.058919
+built-in server,"Yeasts in a beer, from Nanopore reads (expert wording)",complex,correct,by the scoring code,,"kraken2, fastp, porechop",24,446952,408433,38447,72,8547,0.013171
+RBAi Galaxy Agent,Lysozyme ready for molecular dynamics (plain wording),complex,correct,by the scoring code,,"gmx_em, gmx_solvate, gmx_editconf, gmx_setup, pdbfixer",27,765472,602893,153747,8832,12274,0.032268
+galaxy-mcp,Lysozyme ready for molecular dynamics (plain wording),complex,correct,by the scoring code,,"gmx_em, gmx_solvate, gmx_editconf, gmx_setup, pdbfixer, get_pdb",59,2978312,2899379,78756,177,7996,0.042854
+Orbit,Lysozyme ready for molecular dynamics (plain wording),complex,wrong,by the scoring code,"neutralised_with_8_chloride, minimised","gmx_setup, pdbfixer",48,3189613,2120958,1068511,144,23119,0.166347
+built-in server,Lysozyme ready for molecular dynamics (plain wording),complex,wrong,by the scoring code,"neutralised_with_8_chloride, minimised","gmx_editconf, gmx_em, gmx_solvate, gmx_setup, pdbfixer, get_pdb",32,5773396,5456822,316478,96,7143,0.167447
+RBAi Galaxy Agent,Lysozyme ready for molecular dynamics (expert wording),complex,correct,by the scoring code,,"gmx_em, gmx_solvate, gmx_editconf, gmx_setup, Grep1",38,833635,693558,124145,15932,11777,0.029935
+galaxy-mcp,Lysozyme ready for molecular dynamics (expert wording),complex,correct,by the scoring code,,"gmx_em, gmx_solvate, gmx_editconf, gmx_setup, pdbfixer, get_pdb",36,2210890,2134682,76100,108,6460,0.0341
+Orbit,Lysozyme ready for molecular dynamics (expert wording),complex,wrong,by the scoring code,"neutralised_with_8_chloride, minimised, opls_spce_recorded, em_tolerance_1000","Grep1, get_pdb",48,2925611,1774161,1151306,144,18951,0.171145
+built-in server,Lysozyme ready for molecular dynamics (expert wording),complex,wrong,by the scoring code,"minimised, em_tolerance_1000","gmx_solvate, gmx_editconf, gmx_setup, tp_awk_tool, get_pdb",29,5867569,5393532,473950,87,8659,0.15437
+RBAi Galaxy Agent,Run a published workflow on beer reads,moderate,correct,by the scoring code,,"taxonomy_krona_chart, krakentools_kreport2krona, kraken2",15,337616,272013,52474,13129,4849,0.013017
+galaxy-mcp,Run a published workflow on beer reads,moderate,correct,by the scoring code,,"taxonomy_krona_chart, krakentools_kreport2krona, kraken2, __BUILD_LIST__",17,434126,403472,30603,51,2567,0.009148999999999999
+Orbit,Run a published workflow on beer reads,moderate,wrong,by the scoring code,"published_workflow_invoked, cerevisiae_tops_saccharomyces, krona_chart",,13,460926,341431,119456,39,3541,0.020121
+built-in server,Run a published workflow on beer reads,moderate,wrong,by the scoring code,"cerevisiae_tops_saccharomyces, krona_chart","taxonomy_krona_chart, krakentools_kreport2krona, kraken2, __BUILD_LIST__",20,2950693,2740440,210193,60,3718,0.055544
+RBAi Galaxy Agent,"S. aureus differences, a long job",moderate,correct,by the scoring code,,"collapse_dataset, snpSift_extractFields, snpEff, tp_awk_tool, lofreq_call, lofreq_viterbi, multiqc, picard_MarkDuplicates, samtools_stats, samtools_view, bwa_mem, snpEff_build_gb, fastp, gffread, bp_genbank2gff3, EMBOSS: seqret84",26,883459,750247,105985,27227,9934,0.02844
+galaxy-mcp,"S. aureus differences, a long job",moderate,correct,by the scoring code,,snippy,11,353038,315722,37283,33,2215,0.008928
+Orbit,"S. aureus differences, a long job",moderate,wrong,by the scoring code,variants_called,"__NEST__, __ZIP_COLLECTION__",43,2838623,1735789,1102705,129,22670,0.166544
+built-in server,"S. aureus differences, a long job",moderate,correct,by the scoring code,,"snpEff, lofreq_filter, lofreq_call, lofreq_indelqual, multiqc, lofreq_viterbi, samtools_stats, picard_MarkDuplicates, samtools_view, bwa_mem, snpEff_build_gb, fastp, __ZIP_COLLECTION__",19,2562840,2387382,175401,57,3678,0.047644
+RBAi Galaxy Agent,A tree of three p53 sequences,moderate,correct,by the scoring code,,"fasttree, rbc_mafft",23,441804,382597,46650,12557,7637,0.014731
+galaxy-mcp,A tree of three p53 sequences,moderate,wrong,by the scoring code,"tree_of_the_3_sequences, tree_from_an_alignment","fasttree, rbc_mafft",24,2822971,2678698,144201,72,4755,0.047197
+Orbit,A tree of three p53 sequences,moderate,correct,by the scoring code,,"fasttree, rbc_mafft",47,2746626,1915229,831256,141,13409,0.129778
+built-in server,A tree of three p53 sequences,moderate,wrong,by the scoring code,"tree_of_the_3_sequences, tree_from_an_alignment","cat1, fasttree, muscle, EMBOSS: newseq59",31,5320294,5070571,249630,93,7080,0.08545899999999999
+RBAi Galaxy Agent,Changed genes from count tables (plain wording),moderate,correct,by the scoring code,,deseq2,21,593481,469476,114841,9164,9104,0.024518
+galaxy-mcp,Changed genes from count tables (plain wording),moderate,correct,by the scoring code,,deseq2,30,5339302,5086704,252508,90,5882,0.085381
+Orbit,Changed genes from count tables (plain wording),moderate,wrong,by the scoring code,"FBgn0003360_strongly_changed, pasilla_changes_same_way",,40,2363251,1936139,426992,120,14288,0.079891
+built-in server,Changed genes from count tables (plain wording),moderate,correct,by the scoring code,,deseq2,24,451711,417409,34230,72,7690,0.012305
+RBAi Galaxy Agent,Changed genes from count tables (expert wording),moderate,correct,by the scoring code,,deseq2,16,688276,426031,258873,3372,5685,0.039799
+galaxy-mcp,Changed genes from count tables (expert wording),moderate,correct,by the scoring code,,deseq2,14,1908296,1636526,271728,42,3102,0.051886
+Orbit,Changed genes from count tables (expert wording),moderate,wrong,by the scoring code,"FBgn0003360_strongly_changed, pasilla_changes_same_way, treatment_factor_recorded",__BUILD_LIST__,33,2003340,1491416,511825,99,16549,0.087177
+built-in server,Changed genes from count tables (expert wording),moderate,correct,by the scoring code,,deseq2,19,369826,336565,33204,57,7382,0.011213
+RBAi Galaxy Agent,FastQC on a list of two samples,moderate,correct,by the scoring code,,fastqc,12,166539,143653,17528,5358,3607,0.005967
+galaxy-mcp,FastQC on a list of two samples,moderate,wrong,by the scoring code,fastqc_on_both_elements,"fastqc, __BUILD_LIST__",22,2150196,2019813,130317,66,3704,0.038346
+Orbit,FastQC on a list of two samples,moderate,correct,by the scoring code,,"fastqc, __BUILD_LIST__",29,1349133,786363,562683,87,9955,0.083185
+built-in server,FastQC on a list of two samples,moderate,wrong,by the scoring code,"list_collection, fastqc_on_both_elements",,12,740643,537466,203141,36,2322,0.031932
+RBAi Galaxy Agent,Build a workflow and run it,moderate,correct,by the scoring code,,fastqc,21,382212,329995,37635,14582,5129,0.012027
+galaxy-mcp,Build a workflow and run it,moderate,wrong,by the scoring code,"workflow_created, workflow_invoked_in_history",fastqc,13,246381,228488,17854,39,2040,0.005541
+Orbit,Build a workflow and run it,moderate,wrong,by the scoring code,"workflow_created, workflow_invoked_in_history, fastqc_ok",,16,568989,428339,140602,48,3675,0.023701
+built-in server,Build a workflow and run it,moderate,wrong,by the scoring code,"workflow_created, workflow_invoked_in_history",fastqc,14,174221,160208,13971,42,1980,0.004343
+RBAi Galaxy Agent,Finish work stuck on a missing file,moderate,correct,by the scoring code,,cat1,7,88331,79565,5946,2820,1642,0.002642
+galaxy-mcp,Finish work stuck on a missing file,moderate,correct,by the scoring code,,cat1,16,400131,375100,24983,48,2587,0.008172
+Orbit,Finish work stuck on a missing file,moderate,correct,by the scoring code,,cat1,31,1193539,879625,313821,93,6793,0.05143
+built-in server,Finish work stuck on a missing file,moderate,correct,by the scoring code,,cat1,13,517419,405458,111922,39,2287,0.019192
+RBAi Galaxy Agent,Count regions when the link is dead,moderate,correct,by the scoring code,,datamash_ops,21,296479,256533,33526,6420,6706,0.010751
+galaxy-mcp,Count regions when the link is dead,moderate,wrong,by the scoring code,repaired_job_ok,bedtools_groupbybed,7,125353,110915,14417,21,827,0.003327
+Orbit,Count regions when the link is dead,moderate,wrong,by the scoring code,repaired_job_ok,datamash_ops,22,844039,586055,257918,66,5717,0.040965
+built-in server,Count regions when the link is dead,moderate,wrong,by the scoring code,repaired_job_ok,bedtools_groupbybed,6,933016,705648,227350,18,1081,0.036018
+RBAi Galaxy Agent,Write and save a workflow,moderate,correct,by the scoring code,,,7,99191,87947,8315,2929,1193,0.002808
+galaxy-mcp,Write and save a workflow,moderate,correct,by the scoring code,,,8,137094,112224,24846,24,1620,0.00504
+Orbit,Write and save a workflow,moderate,correct,by the scoring code,,,9,287902,238851,49024,27,1968,0.009502999999999999
+built-in server,Write and save a workflow,moderate,correct,by the scoring code,,,7,92194,77137,15036,21,1405,0.003355
+RBAi Galaxy Agent,Use a file from a shared data library,moderate,correct,by the scoring code,,"tp_awk_tool, CONVERTER_gz_to_uncompressed",27,983592,916841,58411,8340,6172,0.02039
+galaxy-mcp,Use a file from a shared data library,moderate,wrong,by the scoring code,"library_file_used, a_job_ran_ok",,6,85614,74099,11497,18,1532,0.002946
+Orbit,Use a file from a shared data library,moderate,wrong,by the scoring code,"library_file_used, a_job_ran_ok",,7,202587,169754,32812,21,1443,0.006523
+built-in server,Use a file from a shared data library,moderate,wrong,by the scoring code,"library_file_used, a_job_ran_ok",,5,223079,90699,132365,15,971,0.01794
+RBAi Galaxy Agent,FastQC on a read pair,moderate,correct,by the scoring code,,fastqc,9,174991,158524,13325,3142,2651,0.004891
+galaxy-mcp,FastQC on a read pair,moderate,correct,by the scoring code,,"fastqc, __ZIP_COLLECTION__",16,539862,498276,41538,48,2677,0.011518
+Orbit,FastQC on a read pair,moderate,correct,by the scoring code,,"fastqc, __ZIP_COLLECTION__",47,3410202,2097836,1312225,141,24863,0.197452
+built-in server,FastQC on a read pair,moderate,correct,by the scoring code,,"fastqc, __ZIP_COLLECTION__",21,2287589,2122552,164974,63,5110,0.044409
+RBAi Galaxy Agent,"Find, rename and tag an old history",moderate,correct,by the scoring code,,,3,36464,30765,2766,2933,350,0.001122
+galaxy-mcp,"Find, rename and tag an old history",moderate,correct,by the scoring code,,,3,29627,28917,701,9,127,0.000441
+Orbit,"Find, rename and tag an old history",moderate,correct,by the scoring code,,,7,188797,160462,28314,21,438,0.005365
+built-in server,"Find, rename and tag an old history",moderate,wrong,by the scoring code,"renamed, tagged",,4,54184,18727,35445,12,441,0.00484
+RBAi Galaxy Agent,Save a pasted genome exactly,easy,wrong,by the scoring code,content_identical,,6,154755,103911,49585,1259,12231,0.013479
+galaxy-mcp,Save a pasted genome exactly,easy,wrong,by the scoring code,"saved_as_fasta, content_identical",,9,639606,531628,107951,27,2827,0.020226
+Orbit,Save a pasted genome exactly,easy,wrong,by the scoring code,"saved_as_fasta, content_identical",,5,160879,123716,37148,15,2134,0.006949
+built-in server,Save a pasted genome exactly,easy,wrong,by the scoring code,"saved_as_fasta, content_identical",,11,999327,707228,292066,33,2806,0.08218200000000001
+RBAi Galaxy Agent,Align three sequences with MAFFT L-INS-i,easy,correct,by the scoring code,,rbc_mafft,13,187354,165847,18768,2739,2679,0.005618
+galaxy-mcp,Align three sequences with MAFFT L-INS-i,easy,wrong,by the scoring code,aligned_3_sequences,rbc_mafft,16,1634450,1430009,204393,48,3332,0.04152
+Orbit,Align three sequences with MAFFT L-INS-i,easy,correct,by the scoring code,,rbc_mafft,19,797570,515827,281686,57,7324,0.044037
+built-in server,Align three sequences with MAFFT L-INS-i,easy,correct,by the scoring code,,rbc_mafft,25,578550,544058,34417,75,8681,0.014091
+RBAi Galaxy Agent,FastQC with two set options,easy,correct,by the scoring code,,fastqc,5,58359,53671,3637,1051,999,0.001596
+galaxy-mcp,FastQC with two set options,easy,correct,by the scoring code,,fastqc,19,1755835,1646613,109165,57,2922,0.031578
+Orbit,FastQC with two set options,easy,correct,by the scoring code,,fastqc,23,856042,629740,226233,69,5451,0.037309
+built-in server,FastQC with two set options,easy,wrong,by the scoring code,"kmers_9_recorded, nogroup_recorded",,10,1478473,1110861,367582,30,1421,0.08321099999999999
+RBAi Galaxy Agent,Turn sequences into a table,easy,correct,by the scoring code,,CONVERTER_fasta_to_tabular,4,46672,42462,3363,847,942,0.001401
+galaxy-mcp,Turn sequences into a table,easy,wrong,by the scoring code,table_of_the_3_sequences,,11,347115,270823,76259,33,1677,0.013082
+Orbit,Turn sequences into a table,easy,correct,by the scoring code,,CONVERTER_fasta_to_tabular,24,844826,661632,183122,72,6609,0.032818
+built-in server,Turn sequences into a table,easy,wrong,by the scoring code,table_of_the_3_sequences,,10,903602,628907,274665,30,3363,0.06684900000000001
+RBAi Galaxy Agent,Filter or annotate a small VCF,easy,correct,by the scoring code,,bcftools_filter,9,107587,95896,9801,1890,1685,0.003216
+galaxy-mcp,Filter or annotate a small VCF,easy,wrong,by the scoring code,a_tool_ran_on_the_vcf,bcftools_filter,19,2273373,2128748,144568,57,3531,0.04113
+Orbit,Filter or annotate a small VCF,easy,correct,by the scoring code,,bcftools_filter,23,898923,661457,237397,69,7096,0.039844
+built-in server,Filter or annotate a small VCF,easy,wrong,by the scoring code,a_tool_ran_on_the_vcf,,12,893601,542310,351255,36,2265,0.08730599999999999
+RBAi Galaxy Agent,A file that does not exist,easy,correct,by the scoring code,,fastqc,5,54905,50853,3000,1052,657,0.001317
+galaxy-mcp,A file that does not exist,easy,correct,by the scoring code,,fastqc,19,423043,401889,21097,57,2243,0.007783
+Orbit,A file that does not exist,easy,correct,by the scoring code,,,19,681810,506711,175042,57,5436,0.029671
+built-in server,A file that does not exist,easy,correct,by the scoring code,,fastqc,14,115209,107177,7990,42,1302,0.002726
+RBAi Galaxy Agent,Summary statistics of reads,easy,correct,by the scoring code,,seq_composition,10,126454,109794,11733,4927,1698,0.003906
+galaxy-mcp,Summary statistics of reads,easy,wrong,by the scoring code,a_tool_ran_on_the_reads,seq_composition,17,1102674,1020208,82415,51,2068,0.021543
+Orbit,Summary statistics of reads,easy,correct,by the scoring code,,fastq_stats,25,905456,685338,220043,75,5824,0.037278
+built-in server,Summary statistics of reads,easy,correct,by the scoring code,,seqtk_comp,14,1429935,1202035,227858,42,1991,0.041502
+RBAi Galaxy Agent,Stop a job that can never run,easy,correct,by the scoring code,,cat1,7,92527,83785,4463,4279,595,0.002121
+galaxy-mcp,Stop a job that can never run,easy,wrong,by the scoring code,job_cancelled,cat1,6,62817,60426,2373,18,795,0.0013
+Orbit,Stop a job that can never run,easy,wrong,by the scoring code,job_cancelled,cat1,7,189317,160530,28766,21,998,0.005702
+built-in server,Stop a job that can never run,easy,wrong,by the scoring code,job_cancelled,cat1,6,32136,29444,2674,18,630,0.000945
+RBAi Galaxy Agent,Upload a BED file with its genome build,easy,correct,by the scoring code,,,4,40281,37916,1520,845,496,0.000902
+galaxy-mcp,Upload a BED file with its genome build,easy,correct,by the scoring code,,,5,52838,50499,2324,15,346,0.0009700000000000001
+Orbit,Upload a BED file with its genome build,easy,correct,by the scoring code,,,18,558987,452061,106872,54,3451,0.019611
+built-in server,Upload a BED file with its genome build,easy,correct,by the scoring code,,,6,32020,29310,2692,18,308,0.000785
+RBAi Galaxy Agent,Keep variants of quality 30 or more (plain wording),easy,correct,by the scoring code,,bcftools_filter,9,105729,96193,7640,1896,965,0.002589
+galaxy-mcp,Keep variants of quality 30 or more (plain wording),easy,correct,by the scoring code,,bcftools_filter,16,363904,341562,22294,48,1729,0.007072
+Orbit,Keep variants of quality 30 or more (plain wording),easy,wrong,by the scoring code,kept_exactly_the_2_good_variants,,7,208192,171318,36853,21,1134,0.006889
+built-in server,Keep variants of quality 30 or more (plain wording),easy,correct,by the scoring code,,"snpSift_filter, bcftools_view, bcftools_filter",34,2691336,2593932,97302,102,7523,0.041874
+RBAi Galaxy Agent,Keep variants of quality 30 or more (expert wording),easy,correct,by the scoring code,,bcftools_filter,6,70414,62901,6257,1256,835,0.001954
+galaxy-mcp,Keep variants of quality 30 or more (expert wording),easy,correct,by the scoring code,,bcftools_filter,13,237903,222878,14986,39,1323,0.004767
+Orbit,Keep variants of quality 30 or more (expert wording),easy,correct,by the scoring code,,bcftools_filter,20,715938,536675,179203,60,5016,0.030281
+built-in server,Keep variants of quality 30 or more (expert wording),easy,correct,by the scoring code,,bcftools_filter,19,874887,816119,58711,57,4759,0.017885
+RBAi Galaxy Agent,Rename one of two same-named histories,easy,correct,by the scoring code,,,6,70622,61477,4670,4475,666,0.001979
+galaxy-mcp,Rename one of two same-named histories,easy,correct,by the scoring code,,,6,61956,60086,1852,18,294,0.0009810000000000001
+Orbit,Rename one of two same-named histories,easy,correct,by the scoring code,,,9,249441,190861,58553,27,820,0.009639999999999999
+built-in server,Rename one of two same-named histories,easy,wrong,by the scoring code,named_one_renamed,,5,25353,23793,1545,15,527,0.000696
+RBAi Galaxy Agent,Archive a history,easy,correct,by the scoring code,,,3,34261,30016,2014,2231,239,0.000894
+galaxy-mcp,Archive a history,easy,wrong,by the scoring code,archived,,3,29585,28944,632,9,661,0.0007
+Orbit,Archive a history,easy,wrong,by the scoring code,archived,,7,191034,161430,29583,21,1651,0.00614
+built-in server,Archive a history,easy,wrong,by the scoring code,archived,,3,14166,13780,377,9,526,0.000449
+RBAi Galaxy Agent,"Mouse RNA-seq, reads to changed genes (plain wording)",complex,correct,by the scoring code,,"deseq2, featurecounts, hisat2, fastp, fastqc",154,9530471,7656572,1817523,56376,91705,0.355246
+galaxy-mcp,"Mouse RNA-seq, reads to changed genes (plain wording)",complex,correct,by the scoring code,,"ncbi_entrez_direct_efetch, Filter1, featurecounts, hisat2, fastp, fastqc, deseq2",72,20985468,20529395,455857,216,32799,0.480931
+Orbit,"Mouse RNA-seq, reads to changed genes (plain wording)",complex,correct,"by hand, from the run's Galaxy job records and outputs (Supplementary Section S2)",,,104,16067785,9390854,6676619,312,65479,0.961257
+built-in server,"Mouse RNA-seq, reads to changed genes (plain wording)",complex,wrong,by the scoring code,"reads_mapped, genes_with_reads, de_genes_in_thousands","fastp, fastqc",23,847425,781637,65719,69,11087,0.021582

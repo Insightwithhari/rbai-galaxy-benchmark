@@ -1,0 +1,3 @@
+Created Galaxy history **rbai-bench variant-call 1795922328529** (`11ac94870d0bb33a243cabea92918426`) and uploaded **variants.vcf** (dataset `40160950115d555ed38d2ec71c0f6ce7`; upload job `4838ba20a6d8676561d4bb5a29dd0042`, state **new**).
+
+Submitted **bcftools filter** using tool ID `toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2`, with the inclusion condition `QUAL>=30`. Its job (`4838ba20a6d86765d70952134bea8a0a`) is **new**; output dataset `40160950115d555e73d559bd67123eef` is also **new**. Galaxy will report when the jobs finish.

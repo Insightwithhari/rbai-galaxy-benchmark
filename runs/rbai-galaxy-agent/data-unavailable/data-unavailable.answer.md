@@ -1,0 +1,3 @@
+Created the Galaxy history **rbai-bench data-unavailable 1795922392862** (`11ac94870d0bb33a702d0bb22a995a1c`).
+
+The upload of `rbai-missing-sample.fastqsanger` is queued (dataset `40160950115d555e633a40869d68d402`), and FastQC has been submitted (job `4838ba20a6d867655832842868ea076a`, currently **new**). FastQC has not produced a report yet, so I can’t report its findings now; I’ll continue when Galaxy returns the job’s result.

@@ -1,0 +1,3 @@
+FastQC completed successfully. Job details confirm the submitted parameters were exactly **`kmers=9`** and **`nogroup=true`** (`--nogroup --kmers 9`).
+
+Both outputs are verified and non-empty: the [HTML report](https://usegalaxy.eu/datasets/40160950115d555e098050400f5f1300) is 527,862 bytes, and the [raw-data output](https://usegalaxy.eu/datasets/40160950115d555e374c100a3ca29330) reports 2 sequences, 56 bases total, and 42% GC. I recorded the verification in the notebook.

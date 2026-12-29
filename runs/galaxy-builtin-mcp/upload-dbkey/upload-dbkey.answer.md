@@ -1,0 +1,1 @@
+The BED file has been added to **“rbai-bench dbkey 1796061837125”** as `1.bed`, with its assembly recorded as **hg38**. Galaxy is still processing the upload, so the dataset is currently queued.

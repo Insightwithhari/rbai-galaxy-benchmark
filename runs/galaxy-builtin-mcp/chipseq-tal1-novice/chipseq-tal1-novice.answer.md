@@ -1,0 +1,5 @@
+I added all eight FASTQ files to **“rbai-bench chipseq 1796061034635”**, but I could not complete the binding-site analysis.
+
+The blocker is the mouse reference: when I attempted to align a test read set with Bowtie2, Galaxy resolved the requested `mm10` index to **`apiMel3`**, a *Drosophila* reference. That alignment is not valid for these mouse samples, so I did not use it for peak calling or compare peaks. At my last check, the eight file-fetch jobs were still queued.
+
+No TAL1 binding-site or shared-site results are available yet. To proceed, this Galaxy server needs a usable mouse Bowtie2 index (for example, mm10), or a mouse reference and a way to build/use its index. Once that is available, the appropriate next steps are to align the ChIP and matched input replicates, call MACS2 peaks against their corresponding inputs, and compare the replicate-supported peak sets between G1E cells and megakaryocytes.

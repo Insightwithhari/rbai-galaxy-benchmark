@@ -1,0 +1,38 @@
+{
+ "system": "Orbit",
+ "question": "Keep variants of quality 30 or more (plain wording)",
+ "key": "variant-filter:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6059d9f9fc9df0eb",
+  "readAt": "2026-11-30T23:13:26.010Z",
+  "runEndedAt": "2026-11-30T18:05:07.317Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 208192,
+  "cachedInput": 171318,
+  "cacheWrite": 36853,
+  "cacheWriteIs": "measured",
+  "output": 1134,
+  "reasoning": 620
+ },
+ "modelCostUsd": 0.006889,
+ "files": [
+  "variant-filter-novice.activity.jsonl.gz",
+  "variant-filter-novice.answer.md",
+  "variant-filter-novice.events.jsonl.gz",
+  "variant-filter-novice.notebook.md",
+  "variant-filter-novice.pi-session.jsonl.gz",
+  "variant-filter-novice.prompt.txt"
+ ]
+}

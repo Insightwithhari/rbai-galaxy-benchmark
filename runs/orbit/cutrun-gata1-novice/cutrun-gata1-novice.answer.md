@@ -1,0 +1,3 @@
+I rechecked the completed uploads: all five datasets are `ok`, and their FASTQ/BED previews and metadata are readable. The paired FASTQs have matching SRR identifiers. The ChIP peak file is a 10-column, narrowPeak-like BED; its assembly is not explicitly declared, so hg38 compatibility is supported by the GTN tutorial’s use of these same data, not by Galaxy metadata.
+
+The Replicate 1 pairing operation is still awaiting approval. Type **`/approve prop-et7c5s`** to proceed; no collection or analysis workflow has been run yet.

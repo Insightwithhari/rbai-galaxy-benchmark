@@ -1,0 +1,1 @@
+I found the requested history, **rbai-bench md 1795919759968** (`11ac94870d0bb33ad800839babfa10ec`), and started fetching **1AKI.pdb** from RCSB into it. The fetch is still running (job `4838ba20a6d86765c581f41448e3e150`; dataset `40160950115d555e4ce4ceff9a48ee12`), so I haven’t started filtering or the GROMACS steps yet. I’ll continue when Galaxy reports the fetch has finished.

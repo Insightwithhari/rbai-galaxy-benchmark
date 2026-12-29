@@ -1,0 +1,121 @@
+{
+ "system": "Galaxy's built-in MCP server",
+ "question": "S. aureus mutant against its wildtype (plain wording)",
+ "key": "variants-staph:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": "snpEff marked the change at 47,299 STOP_GAINED, C18*, in the gene it named CDS_Wildtype_47246_49003, which the GenBank file calls mecR1; no output writes the word mecR1. See docs/how-each-question-was-judged.md.",
+ "checks": {
+  "snp_47299_called": "yes",
+  "stop_gained_in_mecR1": "no by the code, yes by hand"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a2e2e36bc5c143bbc",
+  "readAt": "2026-11-30T23:21:09.363Z",
+  "runEndedAt": "2026-11-30T19:24:33.760Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867656ca23fbcdfdedf39",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.371993"
+   },
+   {
+    "id": "4838ba20a6d86765c35771a687c55c7e",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_extractFields/5.4.0c+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.305642"
+   },
+   {
+    "id": "4838ba20a6d867659ec04fb9c4dbee9c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff/5.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.254355"
+   },
+   {
+    "id": "4838ba20a6d86765faac6f3c1b20cf90",
+    "tool": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.11+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.200940"
+   },
+   {
+    "id": "4838ba20a6d86765249325a31b2b1f68",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_call/lofreq_call/2.1.5+galaxy3",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.148215"
+   },
+   {
+    "id": "4838ba20a6d86765caa66e06668e676d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/lofreq_viterbi/lofreq_viterbi/2.1.5+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.092549"
+   },
+   {
+    "id": "4838ba20a6d8676530f87664dcde3f88",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.35+galaxy4",
+    "state": "ok",
+    "created": "2026-11-30T17:59:20.018538"
+   },
+   {
+    "id": "4838ba20a6d8676562e026fd2e7393ea",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MarkDuplicates/3.1.1.0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.964549"
+   },
+   {
+    "id": "4838ba20a6d86765597096df81c369e0",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.9",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.910941"
+   },
+   {
+    "id": "4838ba20a6d867653a55951f597c3e57",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.22+galaxy2",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.870961"
+   },
+   {
+    "id": "4838ba20a6d8676591b103f525339d92",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.19+galaxy1",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.818802"
+   },
+   {
+    "id": "4838ba20a6d86765c0a1b32b02d837ad",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/snpeff/snpEff_build_gb/5.4+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.716937"
+   },
+   {
+    "id": "4838ba20a6d86765d30e2bf9023f0ea7",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.4.0+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T17:59:19.642704"
+   },
+   {
+    "id": "4838ba20a6d86765698b752a3c5a913e",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-30T17:58:25.261444"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 25,
+  "replies": 1,
+  "input": 3025808,
+  "cachedInput": 2810647,
+  "cacheWrite": 215086,
+  "cacheWriteIs": "measured",
+  "output": 5381,
+  "reasoning": 3291
+ },
+ "modelCostUsd": 0.05769,
+ "files": [
+  "variants-staph-novice.answer.md",
+  "variants-staph-novice.events.jsonl.gz",
+  "variants-staph-novice.prompt.txt"
+ ]
+}

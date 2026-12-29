@@ -1,0 +1,3 @@
+I found the requested history and staged the reviewed IWC workflow chain there: **raw-read QC/trimming → Shovill assembly → bacterial annotation → AMR gene detection**. The assembly workflow is set to use the trimmed reads, and the annotation and AMR workflows are staged to use its contigs.
+
+I can’t report the genes or resistance findings yet: Galaxy’s read-fetch jobs are still **running with 0-byte files**, so the analysis steps have no usable input and have not produced results. I also tried alternate download URLs; those attempts have not progressed either. The staged workflows and fetch attempts are visible in **“rbai-bench mrsa-chain 1796060881408”** on usegalaxy.eu. I did not infer or guess any resistance genes.

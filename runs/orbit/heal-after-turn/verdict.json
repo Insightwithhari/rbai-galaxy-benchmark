@@ -1,0 +1,49 @@
+{
+ "system": "Orbit",
+ "question": "Count regions when the link is dead",
+ "key": "heal-after-turn",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "repaired_job_ok": "no"
+ },
+ "values": {
+  "repairedJobCreated": null,
+  "repairedAfterTurn": null,
+  "healMessages": 0
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a6f83eea1f1ee52b7",
+  "readAt": "2026-11-30T23:14:20.370Z",
+  "runEndedAt": "2026-11-30T18:29:41.605Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676591a9be3c68310929",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.9+galaxy0",
+    "state": "paused",
+    "created": "2026-11-30T17:40:57.526809"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 22,
+  "replies": 1,
+  "input": 844039,
+  "cachedInput": 586055,
+  "cacheWrite": 257918,
+  "cacheWriteIs": "measured",
+  "output": 5717,
+  "reasoning": 2318
+ },
+ "modelCostUsd": 0.040965,
+ "files": [
+  "heal-after-turn.activity.jsonl.gz",
+  "heal-after-turn.answer.md",
+  "heal-after-turn.events.jsonl.gz",
+  "heal-after-turn.notebook.md",
+  "heal-after-turn.pi-session.jsonl.gz",
+  "heal-after-turn.prompt.txt"
+ ]
+}

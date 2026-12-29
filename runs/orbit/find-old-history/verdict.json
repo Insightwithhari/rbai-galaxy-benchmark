@@ -1,0 +1,39 @@
+{
+ "system": "Orbit",
+ "question": "Find, rename and tag an old history",
+ "key": "find-old-history",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "renamed": "yes",
+  "tagged": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aae1fb7b334fd304c",
+  "readAt": "2026-11-30T23:13:24.611Z",
+  "runEndedAt": "2026-11-30T18:03:40.997Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 7,
+  "replies": 1,
+  "input": 188797,
+  "cachedInput": 160462,
+  "cacheWrite": 28314,
+  "cacheWriteIs": "measured",
+  "output": 438,
+  "reasoning": 109
+ },
+ "modelCostUsd": 0.005365,
+ "files": [
+  "find-old-history.activity.jsonl.gz",
+  "find-old-history.answer.md",
+  "find-old-history.events.jsonl.gz",
+  "find-old-history.notebook.md",
+  "find-old-history.pi-session.jsonl.gz",
+  "find-old-history.prompt.txt"
+ ]
+}

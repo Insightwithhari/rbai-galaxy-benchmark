@@ -1,0 +1,62 @@
+{
+ "system": "Orbit",
+ "question": "S. aureus variants by a published workflow, written up",
+ "key": "variants-iwc-writeup",
+ "test": "the six multi-step requests",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "published_workflow_ran": "no",
+  "snp_47299_called": "no",
+  "stop_gained_in_mecR1": "no",
+  "page_shows_variants": "no",
+  "page_names_the_run": "no",
+  "run_record_in_history": "no"
+ },
+ "values": {
+  "runs": [],
+  "keyDatasets": [],
+  "pages": [],
+  "crates": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aa107f45df2b62dda",
+  "readAt": "2026-12-01T02:04:18.879Z",
+  "runEndedAt": "2026-11-30T16:53:19.585Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d8676548111f70947b540d",
+    "tool": "__NEST__",
+    "state": "ok",
+    "created": "2026-11-30T16:12:51.942589"
+   },
+   {
+    "id": "4838ba20a6d8676503d38a62a5ee5b74",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-30T16:09:53.226123"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 64,
+  "replies": 2,
+  "input": 4803388,
+  "cachedInput": 3132486,
+  "cacheWrite": 1670713,
+  "cacheWriteIs": "measured",
+  "output": 27319,
+  "reasoning": 14907
+ },
+ "modelCostUsd": 0.253842,
+ "files": [
+  "variants-iwc-writeup.activity.jsonl.gz",
+  "variants-iwc-writeup.answer.md",
+  "variants-iwc-writeup.events.jsonl.gz",
+  "variants-iwc-writeup.notebook.md",
+  "variants-iwc-writeup.pi-session.jsonl.gz",
+  "variants-iwc-writeup.prompt-2.txt",
+  "variants-iwc-writeup.prompt.txt"
+ ]
+}

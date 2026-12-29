@@ -1,0 +1,58 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Count regions when the link is dead",
+ "key": "heal-after-turn",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "repaired_job_ok": "yes"
+ },
+ "values": {
+  "repairedJobCreated": "2026-11-29T03:08:27.955742",
+  "repairedAfterTurn": true,
+  "healMessages": 0
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33afe9df72b0e3b39ff",
+  "readAt": "2026-12-01T00:17:41.266Z",
+  "runEndedAt": "2026-11-29T03:32:32.364Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867654e6a8c4605f3d009",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.9+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T03:09:00.128677"
+   },
+   {
+    "id": "4838ba20a6d867650e06af672dab7f67",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.9+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T03:08:27.955742"
+   },
+   {
+    "id": "4838ba20a6d867655d8eae84141b6dcc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.9+galaxy0",
+    "state": "paused",
+    "created": "2026-11-29T03:02:53.411969"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 21,
+  "replies": 5,
+  "input": 296479,
+  "cachedInput": 256533,
+  "cacheWrite": 33526,
+  "cacheWriteIs": "derived from the charge",
+  "output": 6706,
+  "reasoning": 4351
+ },
+ "modelCostUsd": 0.010751,
+ "files": [
+  "heal-after-turn.answer.md",
+  "heal-after-turn.events.jsonl.gz",
+  "heal-after-turn.prompt.txt"
+ ]
+}

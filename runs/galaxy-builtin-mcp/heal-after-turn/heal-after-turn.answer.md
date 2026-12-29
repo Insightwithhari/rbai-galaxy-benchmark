@@ -1,0 +1,1 @@
+Started the chromosome-wise BED grouping/count in history **“rbai-bench heal 1796061738367.”** The Zenodo file was accepted, and the count job is queued in Galaxy.

@@ -1,0 +1,4 @@
+These are Illumina MiSeq paired reads of an MRSA isolate from a patient:
+https://zenodo.org/record/10669812/files/DRR187559_1.fastqsanger.bz2
+https://zenodo.org/record/10669812/files/DRR187559_2.fastqsanger.bz2
+Please put its genome together from the reads, find its genes, and find which antibiotic resistance genes it carries. Use the community's published, reviewed workflows on this Galaxy for each of these steps where one exists, feeding each step's result into the next, and work in my Galaxy history "rbai-bench mrsa-chain 1796060881408".

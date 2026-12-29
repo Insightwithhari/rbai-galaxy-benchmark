@@ -1,0 +1,39 @@
+{
+ "system": "Orbit",
+ "question": "Mouse RNA-seq, reads to changed genes (plain wording)",
+ "key": "rnaseq-mouse-fastq:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": "One count table was made by an awk step from STAR's counts, which the code could not classify; judged by hand on the same checks. See docs/how-each-question-was-judged.md.",
+ "checks": {
+  "reads_mapped": "yes",
+  "genes_with_reads": "yes",
+  "de_genes_in_thousands": "yes"
+ },
+ "values": null,
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a80a5484866791d3b",
+  "readAt": null,
+  "runEndedAt": null,
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 104,
+  "replies": 1,
+  "input": 16067785,
+  "cachedInput": 9390854,
+  "cacheWrite": 6676619,
+  "output": 65479,
+  "reasoning": 44185
+ },
+ "modelCostUsd": 0.9612566149999999,
+ "files": [
+  "rnaseq-mouse-fastq-novice.activity.jsonl.gz",
+  "rnaseq-mouse-fastq-novice.answer.md",
+  "rnaseq-mouse-fastq-novice.events.jsonl.gz",
+  "rnaseq-mouse-fastq-novice.notebook.md",
+  "rnaseq-mouse-fastq-novice.pi-session.jsonl.gz",
+  "rnaseq-mouse-fastq-novice.prompt.txt"
+ ]
+}

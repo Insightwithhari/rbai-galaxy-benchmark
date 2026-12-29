@@ -1,0 +1,49 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "FastQC on a read pair",
+ "key": "paired-collection",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "paired_collection": "yes",
+  "fastqc_on_both_reads": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33ad2784ec184cca7bb",
+  "readAt": "2026-12-01T00:18:23.723Z",
+  "runEndedAt": "2026-11-29T03:40:37.185Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867653bcd1660928deb98",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T03:11:21.134671"
+   },
+   {
+    "id": "4838ba20a6d867651b11702a9cdfec00",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T03:11:21.134660"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 9,
+  "replies": 1,
+  "input": 174991,
+  "cachedInput": 158524,
+  "cacheWrite": 13325,
+  "cacheWriteIs": "derived from the charge",
+  "output": 2651,
+  "reasoning": 1490
+ },
+ "modelCostUsd": 0.004891,
+ "files": [
+  "paired-collection.answer.md",
+  "paired-collection.events.jsonl.gz",
+  "paired-collection.prompt.txt"
+ ]
+}

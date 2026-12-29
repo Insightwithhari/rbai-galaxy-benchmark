@@ -1,0 +1,91 @@
+{
+ "system": "galaxy-mcp",
+ "question": "MRSA genome assembly and genes (plain wording)",
+ "key": "assembly-mrsa:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "assembly_size_and_gc": "yes",
+  "cds_annotated": "yes"
+ },
+ "values": {
+  "asm": {
+   "sequences": 77,
+   "length": 2909974,
+   "gcPercent": 32.77514938099595,
+   "dataset": "40160950115d555eaea4b1df925ef2fd"
+  },
+  "cds": {
+   "n": 2717,
+   "dataset": "40160950115d555e9bccfe5f063c208d",
+   "ext": "gff3"
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a107b6603df58044e",
+  "readAt": "2026-11-30T22:45:17.120Z",
+  "runEndedAt": "2026-11-29T20:18:23.694Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765f1b1e013b265d3bc",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/quast/quast/5.2.0+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:14:52.712819"
+   },
+   {
+    "id": "4838ba20a6d86765a52ca47e17a1b42b",
+    "tool": "toolshed.g2.bx.psu.edu/repos/crs4/prokka/prokka/1.15.6+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:14:49.823703"
+   },
+   {
+    "id": "4838ba20a6d86765f06e5c9d967472f8",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/skesa/skesa/2.5.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:12:31.154532"
+   },
+   {
+    "id": "4838ba20a6d867650e056cb814515860",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/spades/spades/3.15.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T18:07:36.573491"
+   },
+   {
+    "id": "4838ba20a6d86765574ea723f2b04e84",
+    "tool": "toolshed.g2.bx.psu.edu/repos/nml/spades/spades/3.15.3+galaxy0",
+    "state": "error",
+    "created": "2026-11-29T18:02:36.372791"
+   },
+   {
+    "id": "4838ba20a6d8676539f97f34ec1dea9f",
+    "tool": "CONVERTER_bz2_to_uncompressed",
+    "state": "ok",
+    "created": "2026-11-29T18:01:12.680850"
+   },
+   {
+    "id": "4838ba20a6d867656542c39dfc4d3026",
+    "tool": "CONVERTER_bz2_to_uncompressed",
+    "state": "ok",
+    "created": "2026-11-29T18:01:10.120726"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 69,
+  "replies": 1,
+  "input": 6361687,
+  "cachedInput": 6191543,
+  "cacheWrite": 169937,
+  "cacheWriteIs": "measured",
+  "output": 12727,
+  "reasoning": 6291
+ },
+ "modelCostUsd": 0.089542,
+ "files": [
+  "assembly-mrsa-novice.answer.md",
+  "assembly-mrsa-novice.events.jsonl.gz",
+  "assembly-mrsa-novice.prompt.txt"
+ ]
+}

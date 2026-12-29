@@ -1,0 +1,43 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Summary statistics of reads",
+ "key": "gc-compute",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "a_tool_ran_on_the_reads": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aca0b8e95cce05731",
+  "readAt": "2026-12-01T00:18:51.456Z",
+  "runEndedAt": "2026-11-29T03:40:48.336Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867656aabbeba69d18142",
+    "tool": "toolshed.g2.bx.psu.edu/repos/peterjc/seq_composition/seq_composition/0.0.5",
+    "state": "ok",
+    "created": "2026-11-29T03:21:01.763754"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 10,
+  "replies": 3,
+  "input": 126454,
+  "cachedInput": 109794,
+  "cacheWrite": 11733,
+  "cacheWriteIs": "derived from the charge",
+  "output": 1698,
+  "reasoning": 638
+ },
+ "modelCostUsd": 0.003906,
+ "files": [
+  "gc-compute.answer.md",
+  "gc-compute.events.jsonl.gz",
+  "gc-compute.prompt.txt"
+ ]
+}

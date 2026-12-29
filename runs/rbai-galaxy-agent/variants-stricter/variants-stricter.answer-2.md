@@ -1,0 +1,1 @@
+I’ll keep the original Snippy variant list unchanged and make a separate list requiring **at least 20 reads supporting the alternate allele**—not merely 20 reads covering the site. The initial Snippy job is still `new`, and its outputs are not ready yet, so I haven’t created the filtered list or identified which variants drop out. I’ll do that once the call results are available.

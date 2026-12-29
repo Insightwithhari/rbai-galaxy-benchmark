@@ -1,0 +1,3 @@
+The three files were added to **rbai-bench variants 1795926308589** with the requested formats, and Snippy 4.6.0 was submitted using `wildtype.gbk` as the history reference and `mutant_R1.fastq`/`mutant_R2.fastq` as paired-end reads.
+
+I selected **all Snippy outputs**: VCF, GFF3, variant table, summary, log, aligned FASTA, consensus FASTA, BAM, and the Snippy-core ZIP. The uploads are still processing, so the Snippy job is not finished yet; its outputs have been created in the history and are pending.

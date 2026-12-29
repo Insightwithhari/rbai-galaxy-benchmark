@@ -1,0 +1,1 @@
+Create a Galaxy history named "rbai-bench workflow-author 1795929205551". Then CREATE and SAVE a new reusable Galaxy workflow in my account that takes a FASTQ input and runs FastQC on it. Give it a clear name and report the workflow id you created. You do not need to invoke it.

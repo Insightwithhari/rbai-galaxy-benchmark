@@ -1,0 +1,44 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "FastQC with two set options",
+ "key": "fastqc-params",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "kmers_9_recorded": "yes",
+  "nogroup_recorded": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a9a3499edde93c8ec",
+  "readAt": "2026-12-01T00:18:38.919Z",
+  "runEndedAt": "2026-11-29T03:36:30.270Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765fa51048ca8cf423f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T03:16:45.696342"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 5,
+  "replies": 1,
+  "input": 58359,
+  "cachedInput": 53671,
+  "cacheWrite": 3637,
+  "cacheWriteIs": "derived from the charge",
+  "output": 999,
+  "reasoning": 343
+ },
+ "modelCostUsd": 0.001596,
+ "files": [
+  "fastqc-params.answer.md",
+  "fastqc-params.events.jsonl.gz",
+  "fastqc-params.prompt.txt"
+ ]
+}

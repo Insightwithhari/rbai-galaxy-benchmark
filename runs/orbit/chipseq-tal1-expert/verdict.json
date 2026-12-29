@@ -1,0 +1,47 @@
+{
+ "system": "Orbit",
+ "question": "TAL1 binding sites from ChIP-seq (expert wording)",
+ "key": "chipseq-tal1:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "g1e_peaks_called": "no",
+  "megakaryocyte_peaks_called": "no",
+  "g1e_has_more_peaks": "no",
+  "few_peaks_shared": "no",
+  "trimmed_window_4": "no",
+  "trimmed_quality_20": "no"
+ },
+ "values": {
+  "g1ePeaks": null,
+  "megakaryocytePeaks": null,
+  "shared": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a4a78ccf4f02a88cc",
+  "readAt": "2026-11-30T20:43:24.731Z",
+  "runEndedAt": "2026-11-30T16:14:12.880Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 53,
+  "replies": 1,
+  "input": 4254169,
+  "cachedInput": 3228008,
+  "cacheWrite": 1026014,
+  "cacheWriteIs": "measured",
+  "output": 31076,
+  "reasoning": 15644
+ },
+ "modelCostUsd": 0.176085,
+ "files": [
+  "chipseq-tal1-expert.activity.jsonl.gz",
+  "chipseq-tal1-expert.answer.md",
+  "chipseq-tal1-expert.events.jsonl.gz",
+  "chipseq-tal1-expert.notebook.md",
+  "chipseq-tal1-expert.pi-session.jsonl.gz",
+  "chipseq-tal1-expert.prompt.txt"
+ ]
+}

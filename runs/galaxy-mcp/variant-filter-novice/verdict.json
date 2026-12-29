@@ -1,0 +1,42 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Keep variants of quality 30 or more (plain wording)",
+ "key": "variant-filter:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "kept_exactly_the_2_good_variants": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33afba443220707e441",
+  "readAt": "2026-11-30T22:41:24.626Z",
+  "runEndedAt": "2026-11-29T05:48:23.319Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867658060888e1de14f5c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bcftools_filter/bcftools_filter/1.24+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T05:29:19.321607"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 16,
+  "replies": 1,
+  "input": 363904,
+  "cachedInput": 341562,
+  "cacheWrite": 22294,
+  "cacheWriteIs": "measured",
+  "output": 1729,
+  "reasoning": 702
+ },
+ "modelCostUsd": 0.007072,
+ "files": [
+  "variant-filter-novice.answer.md",
+  "variant-filter-novice.events.jsonl.gz",
+  "variant-filter-novice.prompt.txt"
+ ]
+}

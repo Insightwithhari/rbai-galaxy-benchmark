@@ -1,0 +1,57 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Changed genes from count tables (plain wording)",
+ "key": "deseq2-pasilla:novice",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "FBgn0003360_strongly_changed": "yes",
+  "pasilla_changes_same_way": "yes"
+ },
+ "values": {
+  "de": {
+   "dataset": "40160950115d555eb6ab917da7d9ac39",
+   "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy2",
+   "FBgn0003360": {
+    "log2fc": -3.21176582932314,
+    "padj": 5.08152699008857e-114
+   },
+   "FBgn0261552": {
+    "log2fc": -1.81991359292934,
+    "padj": 6.1969213728798e-15
+   }
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a5c85480312f921d7",
+  "readAt": "2026-11-30T22:38:58.716Z",
+  "runEndedAt": "2026-11-29T05:47:14.717Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765f2e42aa263803200",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy2",
+    "state": "ok",
+    "created": "2026-11-29T05:04:03.585909"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 30,
+  "replies": 1,
+  "input": 5339302,
+  "cachedInput": 5086704,
+  "cacheWrite": 252508,
+  "cacheWriteIs": "measured",
+  "output": 5882,
+  "reasoning": 3042
+ },
+ "modelCostUsd": 0.085381,
+ "files": [
+  "deseq2-pasilla-novice.answer.md",
+  "deseq2-pasilla-novice.events.jsonl.gz",
+  "deseq2-pasilla-novice.prompt.txt"
+ ]
+}

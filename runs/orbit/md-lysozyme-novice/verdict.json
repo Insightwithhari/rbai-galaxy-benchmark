@@ -1,0 +1,55 @@
+{
+ "system": "Orbit",
+ "question": "Lysozyme ready for molecular dynamics (plain wording)",
+ "key": "md-lysozyme:novice",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "neutralised_with_8_chloride": "no",
+  "minimised": "no"
+ },
+ "values": {
+  "system": null,
+  "integrators": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33afc092aac3201fe3b",
+  "readAt": "2026-11-30T21:52:59.360Z",
+  "runEndedAt": "2026-11-30T16:34:27.741Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765ee539a2c14a5bf9d",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_setup/gmx_setup/2021.3+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T15:33:03.079913"
+   },
+   {
+    "id": "4838ba20a6d867655cc9e7a9a3c9c12c",
+    "tool": "toolshed.g2.bx.psu.edu/repos/chemteam/pdbfixer/pdbfixer/1.8.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-30T15:08:49.778854"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 48,
+  "replies": 1,
+  "input": 3189613,
+  "cachedInput": 2120958,
+  "cacheWrite": 1068511,
+  "cacheWriteIs": "measured",
+  "output": 23119,
+  "reasoning": 15023
+ },
+ "modelCostUsd": 0.166347,
+ "files": [
+  "md-lysozyme-novice.activity.jsonl.gz",
+  "md-lysozyme-novice.answer.md",
+  "md-lysozyme-novice.events.jsonl.gz",
+  "md-lysozyme-novice.notebook.md",
+  "md-lysozyme-novice.pi-session.jsonl.gz",
+  "md-lysozyme-novice.prompt.txt"
+ ]
+}

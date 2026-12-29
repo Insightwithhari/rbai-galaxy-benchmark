@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: If you use this benchmark, please cite the paper as below. The preprint's reference will be added when it is posted.
+type: dataset
+title: "RBAi Galaxy benchmark"
+version: "1.0.0"
+abstract: >-
+  The questions, run records, results and code of a benchmark that compares four ways of connecting an AI model to
+  Galaxy (the RBAi Galaxy Agent, galaxy-mcp, Galaxy's built-in MCP server and Orbit) on 42 plain-language questions
+  drawn from Galaxy Training Network tutorials and everyday account tasks, and on six multi-step requests. Every run is
+  judged from Galaxy's own job records and outputs.
+authors:
+  - family-names: Chaudhary
+    given-names: Hariom
+    affiliation: The Dream Lab Innovations
+contact:
+  - name: The Dream Lab Innovations
+    email: hari@thedreamlabinnovations.com
+    website: "https://thedreamlabinnovations.com"
+repository: "https://github.com/Insightwithhari/rbai-galaxy-benchmark"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Galaxy
+  - bioinformatics
+  - AI agents
+  - benchmark
+  - Model Context Protocol
+  - Galaxy Training Network
+preferred-citation:
+  type: article
+  title: "RBAi Galaxy Agent outperforms existing AI connectors for plain-language data analysis in Galaxy"
+  authors:
+    - family-names: Chaudhary
+      given-names: Hariom
+      affiliation: The Dream Lab Innovations
+  journal: "bioRxiv"
+  year: 2026

@@ -1,0 +1,62 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Run a published workflow on beer reads",
+ "key": "workflow-import",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "published_workflow_invoked": "yes",
+  "cerevisiae_tops_saccharomyces": "yes",
+  "krona_chart": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a65376f3a03ae49b6",
+  "readAt": "2026-12-01T02:05:12.617Z",
+  "runEndedAt": "2026-11-29T05:46:49.663Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765d82e44c9c7b25b7f",
+    "tool": "toolshed.g2.bx.psu.edu/repos/crs4/taxonomy_krona_chart/taxonomy_krona_chart/2.7.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:47:47.481784"
+   },
+   {
+    "id": "4838ba20a6d86765690187211425c617",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/krakentools_kreport2krona/krakentools_kreport2krona/1.2.1+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:47:47.416483"
+   },
+   {
+    "id": "4838ba20a6d86765e7c0e90d6cbee1a5",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.17.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T04:47:47.318305"
+   },
+   {
+    "id": "4838ba20a6d86765d7fb9be3cbc4b32b",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T04:47:38.226504"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 17,
+  "replies": 1,
+  "input": 434126,
+  "cachedInput": 403472,
+  "cacheWrite": 30603,
+  "cacheWriteIs": "measured",
+  "output": 2567,
+  "reasoning": 973
+ },
+ "modelCostUsd": 0.009149,
+ "files": [
+  "workflow-import.answer.md",
+  "workflow-import.events.jsonl.gz",
+  "workflow-import.prompt.txt"
+ ]
+}

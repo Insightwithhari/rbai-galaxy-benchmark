@@ -1,0 +1,54 @@
+{
+ "system": "Orbit",
+ "question": "Fruit-fly RNA-seq, reads to changed genes (expert wording)",
+ "key": "rnaseq-pasilla-fastq:expert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "reads_mapped": "no",
+  "genes_counted": "no",
+  "FBgn0003360_strongly_changed": "no",
+  "pasilla_changes_same_way": "no",
+  "cutadapt_quality_20": "no",
+  "cutadapt_min_length_20": "no",
+  "deseq2_two_factors": "no"
+ },
+ "values": {
+  "de": null,
+  "factors": []
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a55b083a1ca72df15",
+  "readAt": "2026-11-30T19:01:10.829Z",
+  "runEndedAt": "2026-11-30T15:34:38.599Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d867659a77ca5d4bb2736a",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-30T13:51:00.879377"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 57,
+  "replies": 1,
+  "input": 5692932,
+  "cachedInput": 4069487,
+  "cacheWrite": 1623292,
+  "cacheWriteIs": "measured",
+  "output": 37965,
+  "reasoning": 27974
+ },
+ "modelCostUsd": 0.262604,
+ "files": [
+  "rnaseq-pasilla-fastq-expert.activity.jsonl.gz",
+  "rnaseq-pasilla-fastq-expert.answer.md",
+  "rnaseq-pasilla-fastq-expert.events.jsonl.gz",
+  "rnaseq-pasilla-fastq-expert.notebook.md",
+  "rnaseq-pasilla-fastq-expert.pi-session.jsonl.gz",
+  "rnaseq-pasilla-fastq-expert.prompt.txt"
+ ]
+}

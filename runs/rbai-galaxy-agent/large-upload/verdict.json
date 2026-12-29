@@ -1,0 +1,42 @@
+{
+ "system": "RBAi Galaxy Agent",
+ "question": "Save a pasted genome exactly",
+ "key": "large-upload",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "saved_as_fasta": "yes",
+  "content_identical": "no"
+ },
+ "values": {
+  "pasted": 19956,
+  "got": {
+   "id": "40160950115d555e3c89bbb9f93b37b7",
+   "chars": 19957
+  }
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33af5e25ed9cb923ef0",
+  "readAt": "2026-12-01T00:18:29.518Z",
+  "runEndedAt": "2026-11-29T03:38:20.424Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 6,
+  "replies": 2,
+  "input": 154755,
+  "cachedInput": 103911,
+  "cacheWrite": 49585,
+  "cacheWriteIs": "derived from the charge",
+  "output": 12231,
+  "reasoning": 2520
+ },
+ "modelCostUsd": 0.013479,
+ "files": [
+  "large-upload.answer.md",
+  "large-upload.events.jsonl.gz",
+  "large-upload.prompt.txt"
+ ]
+}

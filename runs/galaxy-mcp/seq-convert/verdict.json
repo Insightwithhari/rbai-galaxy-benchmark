@@ -1,0 +1,36 @@
+{
+ "system": "galaxy-mcp",
+ "question": "Turn sequences into a table",
+ "key": "seq-convert",
+ "test": "the 42 questions",
+ "verdict": "wrong",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "table_of_the_3_sequences": "no"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33aea6167f4019715a1",
+  "readAt": "2026-11-30T22:40:07.923Z",
+  "runEndedAt": "2026-11-29T05:41:03.909Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 11,
+  "replies": 1,
+  "input": 347115,
+  "cachedInput": 270823,
+  "cacheWrite": 76259,
+  "cacheWriteIs": "measured",
+  "output": 1677,
+  "reasoning": 1194
+ },
+ "modelCostUsd": 0.013082,
+ "files": [
+  "seq-convert.answer.md",
+  "seq-convert.events.jsonl.gz",
+  "seq-convert.prompt.txt"
+ ]
+}

@@ -1,0 +1,3 @@
+I added all five supplied files to **“rbai-bench variants-stricter 1796061131910”**, but Galaxy has not processed them: the uploads remain **queued/new**, and no usable variant results were produced. The Snippy jobs I submitted did not resolve the reference and paired-read inputs correctly, so their pending outputs should **not** be treated as findings.
+
+I therefore can’t reliably report what differs in the mutant or the affected genes yet. The history contains the inputs and pending analysis entries, but the analysis needs to be rerun once Galaxy’s jobs are processing and the inputs can be selected correctly.

@@ -1,0 +1,83 @@
+{
+ "system": "galaxy-mcp",
+ "question": "MRSA genome assembly and genes (expert wording)",
+ "key": "assembly-mrsa:expert",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": "The assembly (2,911,512 bp, GC 32.77%) and annotation (2,718 CDS) meet the thresholds; the code could not trace them to the question's links because the reads were uploaded with automatic decompression. Their SHA-256 fingerprints equal the unpacked Zenodo files. See docs/how-each-question-was-judged.md.",
+ "checks": {
+  "assembly_size_and_gc": "no by the code, yes by hand",
+  "cds_annotated": "no by the code, yes by hand",
+  "shovill_genome_size": "yes"
+ },
+ "values": {
+  "asm": null,
+  "cds": null
+ },
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a303f24374b0b89e0",
+  "readAt": "2026-11-30T22:27:33.185Z",
+  "runEndedAt": "2026-11-29T06:05:15.976Z",
+  "analysisJobs": [
+   {
+    "id": "4838ba20a6d86765617aeb874adb6742",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/bakta/bakta/1.12.2+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T03:38:32.961468"
+   },
+   {
+    "id": "4838ba20a6d86765e5921ae90c4666c1",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/quast/quast/5.3.0+galaxy3",
+    "state": "ok",
+    "created": "2026-11-29T03:38:30.023629"
+   },
+   {
+    "id": "4838ba20a6d86765383f2e5ec598e800",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/shovill/shovill/1.4.2+galaxy1",
+    "state": "ok",
+    "created": "2026-11-29T03:38:13.199175"
+   },
+   {
+    "id": "4838ba20a6d8676558498390b14c5ef3",
+    "tool": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/1.3.7+galaxy0",
+    "state": "ok",
+    "created": "2026-11-29T03:38:04.559743"
+   },
+   {
+    "id": "4838ba20a6d86765894457776aa57d57",
+    "tool": "__ZIP_COLLECTION__",
+    "state": "ok",
+    "created": "2026-11-29T03:37:56.636249"
+   },
+   {
+    "id": "4838ba20a6d8676536590d0dd7211a1f",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T03:37:40.814588"
+   },
+   {
+    "id": "4838ba20a6d86765a98ef005a59afe23",
+    "tool": "__BUILD_LIST__",
+    "state": "ok",
+    "created": "2026-11-29T03:37:39.555479"
+   }
+  ]
+ },
+ "tokens": {
+  "modelRequests": 31,
+  "replies": 1,
+  "input": 3036048,
+  "cachedInput": 2914921,
+  "cacheWrite": 121034,
+  "cacheWriteIs": "measured",
+  "output": 7175,
+  "reasoning": 3586
+ },
+ "modelCostUsd": 0.047875,
+ "files": [
+  "assembly-mrsa-expert.answer.md",
+  "assembly-mrsa-expert.events.jsonl.gz",
+  "assembly-mrsa-expert.prompt.txt"
+ ]
+}

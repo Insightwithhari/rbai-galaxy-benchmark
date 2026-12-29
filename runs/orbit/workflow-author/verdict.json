@@ -1,0 +1,39 @@
+{
+ "system": "Orbit",
+ "question": "Write and save a workflow",
+ "key": "workflow-author",
+ "test": "the 42 questions",
+ "verdict": "correct",
+ "byHand": null,
+ "checks": {
+  "history_created": "yes",
+  "workflow_with_input_and_fastqc": "yes"
+ },
+ "values": {},
+ "galaxy": {
+  "server": "https://usegalaxy.eu",
+  "historyId": "11ac94870d0bb33a84db574ffc8ec700",
+  "readAt": "2026-12-01T02:04:18.912Z",
+  "runEndedAt": "2026-11-30T18:03:47.528Z",
+  "analysisJobs": []
+ },
+ "tokens": {
+  "modelRequests": 9,
+  "replies": 1,
+  "input": 287902,
+  "cachedInput": 238851,
+  "cacheWrite": 49024,
+  "cacheWriteIs": "measured",
+  "output": 1968,
+  "reasoning": 1121
+ },
+ "modelCostUsd": 0.009503,
+ "files": [
+  "workflow-author.activity.jsonl.gz",
+  "workflow-author.answer.md",
+  "workflow-author.events.jsonl.gz",
+  "workflow-author.notebook.md",
+  "workflow-author.pi-session.jsonl.gz",
+  "workflow-author.prompt.txt"
+ ]
+}

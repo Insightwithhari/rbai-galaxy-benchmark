@@ -1,0 +1,1 @@
+I submitted a bcftools filter for **QUAL ≥ 30**. The output, **“bcftools filter on dataset 1,”** is in the same history, but it’s still queued because the original `variants.vcf` is still processing. It hasn’t finished yet.
